@@ -1,0 +1,15 @@
+---
+source: ep0445_On-the-Move-Numbers-31-36-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** A concluding overview of Numbers 31–36 (On the Move: Conquest Begun), focusing on the Midianite war, transjordanian settlement, and the divinely ordered land allotment.
+
+**Thesis:** James Jordan argues that these chapters present Israel’s expansion and governance as a theocratic, sanctified program: the conquest is purposed to purge idolatries, purify the camp and spoils, and secure a holy homeland, with the deaths of Aaron and Eleazar framing a transition from wrath to grace that enables victorious settlement and temple-oriented stewardship of the land.
+
+**Key Themes:** conquest theology, holy war and purification, handling of spoils, land division and inheritance, transjordanian settlement, cities of refuge and blood-vengeance law, Levitical cities and priestly–Levite relations, cycles of wrath and grace, symbols of the house of God, astral interpretation of censuses (Jordan’s thesis).
+
+**Scripture:** Numbers 31–36; Exodus 30:12–16; Deuteronomy war laws (e.g., Deut 20:10–18); Numbers 33 (journeys); Numbers 32 (Transjordan settlement); Numbers 34–36 (land borders and inheritance); Numbers 27 (daughters of Zelophehad); Numbers 35 (cities of refuge); Numbers 20:28–29 (death of Aaron).
+
+**Concepts:** holy war, purification after battle, atonement money, spoils of war used to build the house of God, tithes to priests and Levites, land allotted by lot, Machir and Gilead (transjordanian tribes), cities of refuge, manslayer vs. murderer, blood guilt, death of the high priest as atonement, transition from wrath to grace, journeys as a theological framework, astral significance of censuses.
+
+**Summary:** James Jordan surveys the last six chapters of Numbers, detailing how Israel’s Midianite war leads to a broader program of conquest, then settles a Transjordanian portion of land for Reuben, Gad, and half-tribe Manasseh, with Moses guiding these arrangements under divine command. He emphasizes the ritual purity and judgment required in battle, the allocation of spoils to fund the house of God, and the system of tithes that ties the army to the priesthood and Levites. The account then outlines land division by lot, the borders and leadership for inheritance, and the ethical framework of cities of refuge and blood-vengeance law, illustrating the holiness and order demanded in the land. The death of Aaron marks a symbolic shift from wrath to grace that enables conquest, while the later death of Eleazar consummates the purification of blood guilt and secures the inheritance. The narrative culminates in rules guaranteeing tribal integrity (Zelophehad’s daughters) and a vision of inheritance as a perfected, incorruptible possession—pointing ahead to the Christian inheritance in Christ.

@@ -1,0 +1,15 @@
+---
+source: ep0783_Sardis-and-Philadelphia-Revelation-31-13-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Revelation 3's Sardis and Philadelphia as portraits of the remnant and restoration eras in church history
+
+**Thesis:** In Sardis, a church that bears a living name yet is dead in deeds must wake, repent, and cleanse its garments; in Philadelphia, the restoration era is depicted as an open door of opportunity and protection, with believers becoming pillars in God’s temple and bearing His name, anticipating the millennium. Together these chapters map a movement from the remnant’s prophetic witness to the restoration’s covenant renewal and eventual triumph.
+
+**Key Themes:** remnant era, restoration era, open door, cleansing by blood, ceremonial uncleanness, white/linen garments, washing in the blood of the Lamb, temple/pillars, guardians of the door, new name, keys of David, synagogue of Satan, oikamine, hour of testing, covenant renewal, divine judgment, heavenly court
+
+**Scripture:** Revelation 3:1-6; Revelation 3:7-13; Revelation 3:10; Revelation 7:14; Revelation 19:8; Numbers 19; Leviticus 11-15; Ezekiel 40-41; Hebrews 1; 2 Samuel 7; 2 Kings 25; Psalm 8; Daniel; Ezekiel; Galatians 2:9; Revelation 18-20
+
+**Concepts:** open door (opportunity and fellowship), seven spirits and seven stars (fullness of Spirit and prophetic spokesmen), book of life (covenant membership), white/Linen garments (priestly purity; cleansing from uncleanness), ceremonial uncleanness and washing ( Numbers 19; Leviticus 11-15 ), echo of the heifer/red ashes (washing in red and blood), guardians of the doorway (Yachin and Boaz), new name on the stone (Pergamum linkage), oikamine (the inhabited world/empire), synagogue of Satan (exclusion and inclusion in the new covenant), restoration temple imagery (Ezekiel’s temple), pillar imagery (Paul’s reference in Galatians 2)
+
+**Summary:** The talk interprets Sardis as the fifth-day remnant era, where the church has a reputation for life but is actually dead, needing to wake up, strengthen what remains, and repent lest God come like a thief. The garments motif, drawn from Levitical purification and Numbers 19, signals ceremonial uncleanness and the need to be washed—symbolically, by the blood of the Lamb—to receive white, linen garments and secure one’s name in the covenant community. Philadelphia is presented as the sixth-day restoration era, with Jesus possessing the key of David and opening a door of gospel opportunity; the restored church keeps the word of perseverance, gains protection from the hour of testing, and becomes pillars in God’s temple, bearing God’s name, the name of the new Jerusalem, and Christ’s own name. The two chapters together depict a transition from a dying remnant to a flourishing restoration, culminating in eschatological judgment and the millennium, with the open door and the guarding of the doorway serving as central motifs for covenant renewal and faithful witness.

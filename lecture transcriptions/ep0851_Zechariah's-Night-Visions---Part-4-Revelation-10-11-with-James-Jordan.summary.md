@@ -1,0 +1,15 @@
+---
+source: ep0851_Zechariah's-Night-Visions---Part-4-Revelation-10-11-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Zechariah’s night visions interpreted through Genesis 1 structure and Revelation, focusing on temple/altar, glory, and the true vs. false Jerusalem
+
+**Thesis:** James B. Jordan argues that Zechariah’s visions mirror Genesis 1 in a chiastic pattern (light, structure, filling) and anticipate Revelation: rebuilding the altar and temple brings God’s glory into the city (the true Jerusalem) while a counterfeit “Shinar/Babylon” temple and its anti-glory (house leprosy) are purged; as the gospel is published, the mystery of the kingdom and the mystery of iniquity are exposed to separate true worship from counterfeits.
+
+**Key Themes:** Genesis 1 chiastic structure, Zechariah visions (1–5, with day-by-day correspondences), true vs. false Jerusalem, altar and temple, glory in the midst vs. anti-glory/curse, flying scroll (judgment), house leprosy (Leviticus 14) as counterfeit glory, Shinar/Babylon, Ark of the Covenant and the opened ark, mystery of the kingdom vs mystery of iniquity, gospel as both life to some and judgment to others, Revelation connections (ark opened, Babylon/harlot imagery), church reform and rebuilding the altar
+
+**Scripture:** Genesis 1; Zechariah 1, 2, 4, 5 (and references to 3–6); Leviticus 14; Revelation 11:19; John 2 (cleansing of the temple); John 19 (temple cleansing context); references to Daniel/Ezekiel (contextual), Esther (narrative parallels)
+
+**Concepts:** chiastic structure, recapitulation, light/structure/filling sequence, true altar vs false altar, true temple vs false temple, glory in the midst, anti-glory, house leprosy, Ephah (flying scroll/false ark), wickedness, Shinar, Babylon, Ark of the Covenant, mystery of the kingdom, mystery of iniquity, gospel as fragrance of life/death, tabernacle/temple cleansing, Zerubbabel/Joshua imagery
+
+**Summary:** Jordan presents Zechariah as a key to reading Genesis 1 and Revelation in a unified, chiastic arc: light begins creation, then structure is established, then filling proliferates; this pattern recurs in Zechariah’s visions as the temple is rebuilt and God’s glory dwells in the midst of the city. The third vision envisions a multitudes-filled Jerusalem, while the fifth day vision introduces a flying scroll whose curse enters the house, illustrating house leprosy as counterfeit glory that corrupts the walls. This is tied to the dual temple imagery in Revelation, where the opened ark proclaims the gospel (the mystery of the kingdom) alongside the revealed mystery of iniquity (wickedness) embodied in the counterfeit Shinar/Babylon temple. The practical exhortation is for the church to rebuild the altar and worship rightly, so that God’s Spirit and glory would fill the true Jerusalem while the anti-glory in the false temple is purged. In short, true worship and ecclesial reform are prerequisites for societal renewal, with Zechariah foreshadowing Revelation’s final separation of the two Jerusalems.

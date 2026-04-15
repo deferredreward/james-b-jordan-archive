@@ -1,0 +1,15 @@
+---
+source: ep0793_At-the-Throne-Revelation-43-5-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Revelation 4 as the heavenly temple: throne-room imagery, Trinity, and the build toward the bride (table of showbread)
+
+**Thesis:** Revelation 4 presents a detailed heavenly temple where God the Father sits on the throne, with the Spirit (jasper) and the Son (sardius) manifested, surrounded by covenantal imagery (the rainbow) and Levitical symbolism (the 24 elders). This framework sets the book’s arc toward the church's formation as the bride, represented by the missing table of showbread (bread and wine) that will come through the Son’s work.
+
+**Key Themes:** heavenly temple, throne of God, Trinity imagery, jasper and sardius, rainbow/emerald, twenty-four elders, seven spirits of God, lampstand, sea of glass, bronze sea, altar of incense, Levitical imagery, baptism and ascent, table of showbread / face bread, the Bride, trumpets vs bowls, open door in heaven, worship and crowns, cosmic order and sanctuary architecture
+
+**Scripture:** Revelation 4:1-6; Exodus 19:16; 1 Kings 7:23; 2 Chronicles 6:13; 2 Chronicles 5:12; Revelation 1:10; Revelation 4:2-5; John 12:29; Acts 2:2-6; Revelation 8:5; Revelation 11:19; Revelation 16:18-21; Genesis 1:2; Matthew 28:3; Revelation 11:1-3; Revelation 21:10
+
+**Concepts:** heavenly temple; throne imagery; Trinity (Father, Spirit, Son); jasper as Spirit; sardius as the Son; rainbow as covenant/emerald (Levites); 24 elders as Levitical priests; seven spirits of God/ lampstand; sea of glass as heavenly firmament; bronze sea as the boundary between heaven and earth; altar of incense; baptism as crossing the firmament (waters above); table of showbread (face bread) and the bride; bread and wine representing the church; trumpets vs bowls structure; open door in heaven; living creatures; crowns and worship
+
+**Summary:** The speaker interprets Revelation 4 as a portrayal of the heavenly temple with God the Father on the throne, accompanied by the Spirit (jasper) and the Son (sardius), all encircled by a rainbow and the 24 elders—Levitical priests in white with crowns who cast their crowns before the throne in worship. The scene anchors the book’s architectural imagery: the seven lamps are the seven spirits, the sea of crystal stands as the heavenly firmament, and the living creatures echo the court of heaven. The ascent through the door in heaven and the speaker’s note about baptism (standing on the bronze sea) links the heavenly ascent to the believer’s baptismal crossing from earth to heaven. Revelation’s arc, Jordan argues, is the construction of the table of showbread—the bride—through the movement from the Father, Spirit, and Son imagery to the church’s formation, with Revelation’s four visions framed by trumpet- and bowl-driven sequences that culminate in the bride’s consummation. The discussion also highlights the typology of covenantal rainbows and Levitical mediation, the progressive unveiling of the bride, and the expectation that Jesus fulfills the roles that these symbols prefigure.

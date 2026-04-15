@@ -1,0 +1,15 @@
+---
+source: ep0481_The-Church-and-Power-with-James-Jordan-Biblical-Worldview.txt
+type: lecture
+---
+**Topic:** The church's power, governance, and discipline in a biblical worldview (centered on church discipline)
+
+**Thesis:** James Jordan argues that the church’s true power is ministerial and sacramental, exercised by ordained officers who admit or exclude people from the sacraments. This discipline, including excommunication, publicly manifests God’s wrath and safeguards the visible covenant community, while preaching remains important but subordinate to the sacramental means of grace within a properly governed church.
+
+**Key Themes:** threefold church concept (people of God, worship assembly, government), sacraments as the church’s power, role of church officers, ministerial vs. legislative power, reading vs. preaching, visible vs. invisible church, church rolls and membership, excommunication and discipline, the book of life vs. perseverance, church government and communion requirements, the importance of worship attendance ( Hebrews 10 )
+
+**Scripture:** Romans 13; Genesis 9; Luke 4:16-20; Luke 4:21; Acts 13:15; Matthew 16:19; Matthew 5:1; Matthew 26:55; Hebrews 10:25-29; Exodus 32:33; Revelation 3:5; Psalm 69:28
+
+**Concepts:** kahal (church as assembly), ada (church as government), visible church vs invisible elect, sacraments as visible words, ministerial power vs deposit theory of grace, officers vs deacons, excommunication, church roll, book of life, cathedra (throne for teaching), sitting enthroned to teach, the sword vs the rod, gospel and grace in sacraments, open vs closed communion issues, "reading vs preaching" distinction
+
+**Summary:** Jordan presents the church as a threefold reality—people of God, worship assembly, and government—with the sacraments as the defining locus of the church’s true power, held under the oversight of ordained officers. He distinguishes reading from preaching (the latter often seated on a throne as a kingly, wisdom function) and asserts that the sacraments are visible words of grace, whereas preaching, though essential, serves as exposition under ecclesiastical oversight. The core ecclesiological claim is that only those under church government may be admitted to the table or removed via excommunication, because the church’s power to admit or exclude is a ministerial, not legislative, authority that must align with Scripture. Excommunication is framed as a display of God’s wrath designed to preserve the covenant community and warn apostates, with the “book of life” and the church roll serving as dynamic records of who remains within the visible church. Practical notes address fuzzy edges of membership, the necessity of baptism and a profession of faith, and the requirement that individuals be under some form of church government to partake in the Lord’s Supper.

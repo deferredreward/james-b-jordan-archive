@@ -1,0 +1,15 @@
+---
+source: ep0834_The-Sixth-Trumpet-Revelation-913-21.txt
+type: lecture
+---
+**Topic:** Interpretation of the sixth trumpet (Rev 9:13–11:14) as the church’s prophetic army under angelic guidance, opposing the Judaizing heresy.
+
+**Thesis:** James B. Jordan argues that the sixth trumpet portrays the church as the righteous army (horses led by angelic horsemen) crossing the Euphrates to conquer by preaching the gospel, prayer, and warning; simultaneously a demonic locust army torments the unrepentant, exposing the false doctrine of salvation by works (the Judaizing heresy) and driving some toward conversion, while others remain in idolatry.
+
+**Key Themes:** sixth trumpet, church as army, Judaizing heresy, gospel as weapon, angelic leadership, incense/prayer, fire from the mouth, brimstone/warning, Euphrates boundary, Jordan boundary, two witnesses, little book, Pentecost, conversion vs. impenitence, Jerusalem as Sodom and Egypt, temple idolatry, Har-Mageddon imagery, sealing of the saints.
+
+**Scripture:** Revelation 9:13-21; Revelation 9:12; Revelation 11:3-6; Revelation 11:5; Revelation 16:12; Zechariah 13:7; Psalm 68:17; Deuteronomy 33:20-21; Matthew 23 (as referenced in context)
+
+**Concepts:** sixth trumpet; first/second woes; Euphrates and four winds; four angels; horses and horsemen; angels as horsemen; two witnesses; little book; incensed altar; tongues of fire; hyacinth (incense smoke); brimstone; Judaizing heresy (salvation by works); gospel as fire; prayer as incense; mortification of the old man; conversion; temple idolatry; wormwood; Har-Mageddon; crossing the Jordan; sealing of the saints; Pentecost timeframe.
+
+**Summary:** The sixth trumpet, read as a unity with chapters 9–11, depicts two simultaneous armies: a demonic locust host tormenting the unrepentant and a righteous, churchly army represented by horses and lion-headed riders, guided by angelic horsemen issued from the boundary Euphrates. The trumpet’s imagery preserves a Pentecostal motif—fire from the mouths (preaching), incense-like prayer (hyacinth), and warnings (brimstone)—as the gospel brings death to those who seek death by clinging to the Judaizing heresy of salvation by works, while converting others who repent. Jordan identifies the church’s army as the true “army from the rising sun,” crossing the Euphrates (the boundary of the land) and waging a spiritual conquest through proclamation and prayer, with the two witnesses and John’s reception of the little book illustrating the prophetic ministry of the church. The rest of humanity resists repentance, clinging to the temple-centered idolatry of Jerusalem, which the text portrays as Sodom and Egypt, while a portion of the Jews is refined and saved. Overall, the passage presents the sixth trumpet as a portrayal of the church’s mission in the Pentecostal-early Christian era, confronting false doctrine and calling sinners to conversion, with the promise of continued revelation in the subsequent section.

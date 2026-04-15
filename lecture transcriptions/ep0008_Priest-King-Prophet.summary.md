@@ -1,0 +1,15 @@
+---
+source: ep0008_Priest-King-Prophet.txt
+type: lecture
+---
+**Topic:** Fourfold structure of Scripture (priest, king, prophet, and the super-prophet age) mapped to canon, nations, and gospel portraits
+
+**Thesis:** James Jordan argues that the Bible unfolds through four interlocking ages—priestly law, kingly wisdom, prophetic boundary-crossing, and the completed, worldwide "super-prophet" era—each associated with the four cherubim faces (ox, lion, eagle, man) and the fourfold Gospel pattern; understanding this unity clarifies how the Old and New Testaments knit together and how the faith expands to the nations.
+
+**Key Themes:** fourfold biblical framework, priest–law, king–wisdom, prophet–boundary crossing, super-prophet era, four faces of the cherubim, fourfold Gospel correspondences, biblical canon unity, internationalization of faith, worship and jurisdiction (ear/hand/foot symbolism), Pentecost and Acts, Old Testament-to-New Testament continuity
+
+**Scripture:** Genesis 2:17; Genesis 1:26-28; Exodus 19-20; Leviticus 8; Deuteronomy (Mosaic law and priestly/covenantal context); 1 Kings 3:9-12; 1 Kings 3:28; 1 Samuel 16; 2 Kings 5; Amos 7:3-6; Matthew 5-7; Mark 1:9-11; Luke 4:14-21; John 1:1-14; Acts 2 (Pentecost, 2:1-4; 2:17-21); Ezekiel 1:10; Revelation 4:7
+
+**Concepts:** four faces of the cherubim (ox/priest, lion/king, eagle/prophet, man/totality); ear–hand–foot anointing (Leviticus 8) symbolism; circumcision as extension of blood; quiet/ministry of law vs. wisdom vs. prophecy; “super prophet” era; internationalization of faith; the fourfold Gospel (Matthew, Mark, Luke, John) and their distinctive emphases; the travel/missional arc (Luke-Acts); anticipated continuity between Old Covenant offices and New Covenant fullness
+
+**Summary:** James Jordan presents a fourfold hermeneutic for reading Scripture: priest (law and ritual purity), king (wisdom and judicial discernment), prophet (boundary-crossing interpretation), and the super-prophet age of the New Covenant. He links this to the four cherubim faces—ox for priest, lion for king, eagle for prophet, and man for the totality—mapping them onto the fourfold Gospel pattern (Matthew’s sermons, Mark’s kingly action, Luke’s travel narrative, and John’s incarnation). The talk traces how the biblical story moves from Moses and Levitical law through Solomon and wisdom literature to the prophetic voices and finally to Jesus and the Acts-era church, highlighting the internationalization of faith (prophets addressing other nations, Gentiles, and the worldwide mission at Pentecost). He emphasizes how the New Testament completes the pattern, with John presenting the Word made flesh and Acts describing the Spirit-driven travel of the church into all nations. The speaker urges readers to read the Bible within this overarching framework to see its unity and to understand how Nahum, Zephaniah, and other texts fit into the same fourfold cadence.

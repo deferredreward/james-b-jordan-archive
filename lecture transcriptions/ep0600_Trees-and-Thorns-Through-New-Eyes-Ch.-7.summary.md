@@ -1,0 +1,15 @@
+---
+source: ep0600_Trees-and-Thorns-Through-New-Eyes-Ch.-7.txt
+type: lecture
+---
+**Topic:** Trees and Thorns as the biblical matrix of plant imagery and symbol in biblical theology (chapter seven of James Jordan’s Through New Eyes)
+
+**Thesis:** The Bible embeds rich plant-based symbolism directly into creation, covenant, and redemptive history; Jord an’sTrees and Thorns shows how trees, gardens, and other botanical imagery function across narratives (from the garden to the temple to the cross) to reveal God’s glory and provoke a deeper, multi-layer reading of Scripture.
+
+**Key Themes:** biblical symbolism of plants, trees as emblems of empires, temple/tabernacle arboreal imagery, burning bush and divine presence, cross as tree/altar, thorny/cursed plants vs. fruitful growth, transformation of symbols across contexts, plants as sacramental imagery (bread/wine), walking trees and imperial judgment, creation as sign-system
+
+**Scripture:** Psalm 46:4; Psalm 84:3; Psalm 1:3; Genesis 1:11-12; Genesis 2:9; Genesis 3:18; Exodus 3:2; Exodus 15:27; Zechariah 1:8; Daniel 4:10-12; Jonah 4:7-10; Judges 9:7-15; Isaiah 5:1-7; Song of Songs 7:7-8; Mark 8:22-26; John 19:17-19; Revelation 22:2; Exodus 33:9-10 (and related temple/cedar imagery)
+
+**Concepts:** biblical botany, symbolism rooted in creation, arboreal theology, burning bush, temple as tree/ grove, imperial trees, bramble bush, thorns/thistles as curse, ladder to heaven, altars and trees, sacramental imagery (bread and wine), walking trees, Through New Eyes, Theopolis
+
+**Summary:** This episode centers on chapter seven, “Trees and Thorns,” in James Jordan’s Through New Eyes, arguing that biblical imagery is not a human projection but is embedded in creation itself. Plant life—trees, vines, thorns, and forests—functions as a dense network of symbols that span creation, humanity’s fall, covenant promises, temple architecture, empire, and the crucifixion, with specific trees and plants marking turns in Israel’s history (terebinths, cedars, palms, and more). The discussion emphasizes that the Bible’s plant images are transformed across contexts (burning bushes, the lampstand as a tree, and the cross as tree/altar), and that even negative plant imagery (thorns, brambles) carries moral and eschatological weight. Examples range from Genesis creation narratives to Daniel, Jonah, Judges, Isaiah, Zechariah, and the NT, including Mark’s two-stage healing and Jesus’ crucifixion, illustrating how a plant-centered reading illuminates passages that might otherwise seem opaque. The speakers argue that recognizing the creation-built symbol system opens Scripture as a lively matrix of interwoven meanings, where trees function as landmarks of history, theology, and worship, culminating in the cross as the supreme arboreal emblem.

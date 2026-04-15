@@ -1,0 +1,15 @@
+---
+source: ep0735_The-Book-of-Revelation-with-James-Jordan-Introduction.txt
+type: lecture
+---
+**Topic:** Introduction to the Book of Revelation: its Old Testament foundations, sevenfold structure, and immediate relevance to church history
+
+**Thesis:** Revelation is John’s eschatological discourse, deeply rooted in Old Testament patterns (Exodus, Leviticus, Genesis, Daniel) and organized around a sevenfold framework (seals, trumpets, bowls) that models the church’s history from AD 30–70 and points toward repeated cycles of judgment and renewal within the world, culminating in the kingdom of God.
+
+**Key Themes:** Old Testament typology, Genesis 1 sevenfold pattern, Leviticus 23 feasts, sevenfold structure (seals, trumpets, bowls), near-time prophecy, Daniel’s sealed/unsealed book, Acts’ Jew-Gentile synthesis, seven churches as model communities, Jerusalem and Rome as objects of judgment, the church as the vehicle for the kingdom, chalices and the blood of Christ, chiastic literary structure, the ongoing relevance of Revelation for local churches
+
+**Scripture:** Revelation 1:1; Revelation 1:3; Revelation 1:10; Revelation 22:7; Revelation 16:4–7; Revelation 8; Revelation 6; Matthew 24; Mark 13; Luke 17; Luke 21; Daniel (sealed/unsealed); Genesis 1; Genesis 2; Leviticus 23; Exodus; Song of Solomon; Esther; Ezekiel; Psalm 69; Acts
+
+**Concepts:** eschatological discourse, typology, sevenfold pattern, Genesis 1 pattern, Leviticus 23 calendar, Exodus motifs (plagues, exodus), Daniel’s sealed/unsealed book, the church as vehicle for the kingdom, Judaizers, Mystery Babylon/Jerusalem, lampstand symbolism, chalices (drinking/sacrificial bowls), chiastic structure, near-term fulfillment, Jew-Gentile unity in Acts
+
+**Summary:** James Jordan presents Revelation as the close of the biblical storyline, rooted in deep Old Testament foundations and structured around sevenfold patterns that echo Genesis 1 and Leviticus 23. He argues that Revelation functions as a detailed eschatological sermon akin to Matthew’s eschatological discourse, with near-term emphasis (the events of AD 30–70) that serve as a model for future church history: gospel expansion, apostasy, judgment, and renewal. The book’s seven churches, seals, trumpets, and bowls are read within a broad typological framework that also links Exodus, Song of Solomon, Esther, Ezekiel, and Daniel, with Daniel’s sealed book now opened in Revelation. The practical aim is to understand how local churches live in light of impending judgment and blessing, and how the church evolves as the true vehicle of God’s kingdom, while Jerusalem and Rome symbolize judgments that purge and renew. In short, Revelation is both a historical-typological map of church history and a timely exhortation for believers to repent, endure, and await Christ’s coming.

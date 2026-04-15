@@ -1,0 +1,15 @@
+---
+source: ep0096_Covenant-and-Apostasy-Part-2-with-Jeff-Meyers.txt
+type: lecture
+---
+**Topic:** Covenant theology, grace as relationship, and apostasy within a Reformed framework
+
+**Thesis:** Grace is a personal relationship, not a quantitative or substantive gift, and humans begin life in grace within a covenantal form. The covenant provides the boundaries and means (baptism, Lord’s Supper, doctrinal and ethical norms) by which God’s relationship with His people is mediated and continued, while biblical warnings about apostasy must be kept intact—balancing predestination with covenantal responsibilities rather than reducing one to the other.
+
+**Key Themes:** grace as relationship, covenant as form, begin in grace not neutrality, baptismal boundaries and paedo-communion, infancy baptism, infant/paedo reception of grace, clash between covenant and works, predestination and election within a covenant framework, apostasy warnings (Hebrews 6, 1 Cor 10), anti-systematic hermeneutic, regeneration and justification in biblical usage, boundaries of the covenant (sacramental, doctrinal, ethical), continuity between Old and New Covenant
+
+**Scripture:** Titus 3:5; John 15:1-8; 1 Corinthians 10:1-12; 1 Corinthians 11; John 6; Hebrews 6:4-6; Hebrews 6:9-12; Philippians 2:12-13; 1 John 2 (obedience and testing doctrine); 1 Samuel 16; Deuteronomy 29:29
+
+**Concepts:** grace as personal posture/relationship, covenant as the form of relationship, regeneration/justification usage beyond one-time events, ordo salutis, baptismal grace (baptismal regeneration debate), infant baptism/paedo-communion, covenant of works myth, creation covenant (vs. covenant of works), predestination/election/reprobation, apostasy and perseverance, boundaries of the covenant (sacramental, doctrinal, ethical)
+
+**Summary:** The speaker argues that Adam and humanity do not begin in a neutral state but in grace, within a covenantal relationship that is personal rather than substance-based. He contends that grace is relational—a status and posture before God—and that salvation is mediated through the covenant’s form, including baptism, the Lord’s Supper, doctrinal confession, and ethical living, which together establish boundaries and assurance. A central critique is of overly systematic, “covenant-of-works” readings and a rigid, purely judicial view of justification; instead, regeneration and perseverance must be read within covenantal realities, with infant baptism and paedo-communion illustrating grace from initiation. The discussion maintains that predestination and election are real and essential, but they do not negate the concrete covenantal obligations and dangers of apostasy described in Scripture (notably Hebrews 6 and 1 Corinthians 10). Ultimately, the talk defends a robust covenantal framework that harmonizes the Augustinian emphasis on perseverance with the biblical warnings to avoid apostasy, while warning against reducing God’s decrees to mere noumenal abstractions.

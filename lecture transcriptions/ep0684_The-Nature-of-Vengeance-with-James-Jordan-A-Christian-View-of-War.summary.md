@@ -1,0 +1,15 @@
+---
+source: ep0684_The-Nature-of-Vengeance-with-James-Jordan-A-Christian-View-of-War.txt
+type: lecture
+---
+**Topic:** A biblical-theological analysis of vengeance and defensive warfare from Genesis to the New Covenant, emphasizing maturation of civil authority and the distinction between holy war and just defense.
+
+**Thesis:** God trains his people for war and enforces vengeance, first through the ground and kin in the Old Testament and, in the New Covenant, by entrusting vengeance to the state within a framework of wisdom and de-emphasizing miraculous intervention; the cross fulfills ceremonial blood-vengeance, while the church is called to discern defensible, just-war conduct under proper authority.
+
+**Key Themes:** vengeance, just war, defensive warfare, Old Covenant vs New Covenant, maturation of humanity, ground as image of God, blood as defilement, city of refuge, altar imagery, role of the state vs kin, miracles vs wisdom, baptism and the Lord's Supper, anti pantheism/deism critique, prohibition of war of aggression (horses), magistrates, avenger
+
+**Scripture:** Genesis 9:5-6; Genesis 4:10-12; Genesis 2:7; Genesis 3:19; Psalm 144:1-4; Psalm 58:10; Psalm 149:6; Numbers 35:29-34; Deuteronomy 21:1-9; Numbers 19 (red heifer purifications); Romans 12:19-21; Romans 13:1-4; Galatians 4:1-7
+
+**Concepts:** just war, defensive warfare, blood vengeance, avenger, ground as image of God, land as a figure of divine judgment, city of refuge, altar with horns, high priest, cross as fulfillment of old covenant ceremonial law, baptism, Lord's Supper, maturation/wisdom vs miraculous intervention, anti-pantheism critique, deism critique, magistrate as minister of God
+
+**Summary:** James Jordan argues that Scripture presents two principal aspects of defensive warfare: vengeance and self-defense, with a clear distinction between aggressive holy wars in the Old Covenant and defensive action in general. He traces how God gradually trains humanity to wield judgment—from God delivering Egypt solo to enabling Israel to participate in Canaan’s conquest, and finally to the New Covenant where the state bears the sword under wisdom, not divine direct miracles. The lecture surveys the Genesis account of blood vengeance (Genesis 9:5-6; Genesis 4) and how the ground images God’s judgment, requiring blood for atonement in the pre-cross era via the land and kin, exemplified by Numbers 35 and Deuteronomy 21. He contends that with the cross, ceremonial blood-vengeance is fulfilled, the ground’s defilement is addressed through baptism and the Lord’s Supper, and Romans 12-13 shift vengeance to civil authorities. In this light, he distinguishes between holy wars God ordained in specific times and the ongoing Christian responsibility to pursue just defense under governmental authority, using wisdom and the gospel as guideposts.

@@ -1,0 +1,15 @@
+---
+source: ep0789_The-Heavenly-Temple-Revelation-41-3-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Revelation 4’s heavenly temple: throne, four living creatures (cherubim), and the surrounding angelic order in a typological link to the Old Covenant
+
+**Thesis:** Revelation 4 presents the heavenly temple with God on a throne, surrounded by four living creatures and twenty-four elders, mirroring the Old Covenant tabernacle/temple, so as to set the stage for the Lamb to open the scroll and inaugurate the new creation, with humanity’s rightful role clarified as the narrative progresses.
+
+**Key Themes:** heavenly temple, throne imagery, four living creatures (cherubim) with the four faces, twenty-four elders, seven spirits of God, sea of glass, lampstands, altar of incense, showbread absence and future fulfillment, old creation vs. new creation, tabernacle/temple symbolism, chariot/cherubim, east–west orientation, worship and praise, the Lamb and the scroll, transformation of governance from angels to humans
+
+**Scripture:** Revelation 4; Revelation 5; Ezekiel 1; Ezekiel 8–10; 1 Chronicles 28:18; Psalm 8; Revelation 21:9–14; Revelation 22:1; Daniel 7
+
+**Concepts:** cherubim vs. living creatures/beasts, the chariot, old creation vs. new creation, showbread, altar of incense, سب seven spirits of God, sea of glass/bronze sea, rainbow around the throne, throne room orientation (east/west/north/south), the Lamb, the scroll, 24 elders (angels versus humans in the culmination)
+
+**Summary:** The lecture centers on Revelation 4’s vision of the heavenly temple, where God sits on a throne surrounded by seven lamps (the seven spirits) and a sea of glass, with four living creatures (the true cherubim) and twenty-four elders in attendance. Jordan ties the four creatures to Ezekiel’s cherubim and to the Old Testament temple furniture, arguing that the arrangement encodes a moral-geographic map—man (south), lion (east), ox/bull (west), eagle (north)—that positions John (and the reader) within the old creation to anticipate its end and a shift toward the new creation. He emphasizes that the “altar of incense” and the showbread table are symbolically present but missing as human beings are not yet in heaven, anticipating Jesus’ work to create and elevate humanity into the heavenly order (as seen later with the 144,000, the harvest in Revelation 14, and the final city in Revelation 21–22). The speaker also contrasts the “good beasts” (cherubim) with the counterfeit beasts of Daniel and notes the rainbow around the throne as a sign of the 24 elders, who, in the broader Revelation arc, give way to the human tribes and apostles. The lecture invites readers to read Revelation’s imagery as a dynamic, transforming vision where angels initially mediate governance, but Christ’s work (the Lamb and the scroll) moves humanity into a culminating, enthroned role.

@@ -1,0 +1,15 @@
+---
+source: ep0377_Biblical-Worldview---The-World-of-the-Tabernacle-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Mosaic world view and the tabernacle as a model of the new heavens and earth
+
+**Thesis:** God repeatedly breaks down old orders and restructures creation, and the Mosaic arrangement—with the tabernacle as a heavenly copy and a five-environment cosmos (two heavens, garden, land, world)—prefigures a fuller access to heaven and a renewed polity centered on elders and judges, culminating in the new covenant realities in Christ.
+
+**Key Themes:** cosmology, breakdown and restructuring of creation, tabernacle as heavenly copy, two heavens and the firmament, five environments (heaven, firmament, garden, land, world), sanctuary theology, anticipation/prolepsis of the new heavens and earth, Abrahamic and Mosaic covenants, priest-kings and elders/judges polity, anticipation of central sanctuary (later temple), Edenic imagery (Goshen, garden), anticipation of Christ’s mediation
+
+**Scripture:** Genesis 1:1-2; Genesis 13:10; Genesis 45:8; Genesis 47:11-27; Exodus 14-15; Exodus 24:10; Exodus 24:14; Exodus 18:21; Exodus 33; Exodus 15:17; Isaiah 51:16; Exodus 25-40 (tabernacle pattern); Hebrews 8:5; Hebrews 9:1-5; Hebrews 9:23-24; Leviticus 1; Leviticus 25; Joshua 24:14; Ezekiel 1:26; Ezekiel 47:1-12
+
+**Concepts:** two-heavens cosmos (heights: highest heaven vs. firmament), firmament, Holy Place, Holy of Holies, altar of incense, lampstand, showbread, Ark, cherubim, veil, tabernacle, earthly sanctuary, heavenly copies/shadows, garden sanctuary, Eden, Goshen, land of Eden, patriarchal vs. Abrahamic vs. Mosaic polity, priest-kings, elders, judges, anticipation (prolepsis) of the new heavens and earth, pattern from heaven, central sanctuary in Sinai, portable tabernacle vs. temple, access to heaven through Christ
+
+**Summary:** James Jordan argues that the biblical cosmos is a changing structure in which God breaks down old orders and reconstitutes them to form a new heavens and earth at each major redemptive moment. The Mosaic arrangement, with the tabernacle as a copy of the heavenly sanctuary, presents a five-environment cosmos: two heavens surrounding a courtyard (the garden) and the land (Eden/Goshen), with the world beyond. This framework shows the tabernacle as a heavenly model whose curtains, colors, and cherubim symbolize the sky and the two heavens, and which grants Israel a unique access to worship and evangelistic ministry while anticipating fuller access through Christ. The polity shifts from patriarchal and tribal structures to elders in the heavens and judges in the land, culminating in the time of Samuel when the old heavens and earth break apart and a new order is anticipated. Throughout, the narrative ties the Exodus and Sinai events to Isaiah, Hebrews, and Ezekiel to illustrate how the earthly sanctuary reflects heavenly realities and how broader salvation history moves toward a fulfilled access to divine presence.

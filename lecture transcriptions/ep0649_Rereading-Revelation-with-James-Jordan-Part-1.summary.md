@@ -1,0 +1,15 @@
+---
+source: ep0649_Rereading-Revelation-with-James-Jordan-Part-1.txt
+type: lecture
+---
+**Topic:** Re-reading Revelation: hearing, rhythm, and ritual as guides to interpretation across generations
+
+**Thesis:** Revelation invites repeated rereading through multiple valid dimensions—auditory hearing, liturgical worship, and historic-ritual patterns—so that its meaning unfolds in every generation rather than collapsing to a single historical moment; the book links heavenly worship to earthly history and empowers the church to interpret and apply it anew.
+
+**Key Themes:** hearing the Word, prosody/rhythm/chanting, read aloud vs silent study, order of doctrine from worship, ritual versus history, Lord's Supper as liturgical theology, musicality of Scripture, microchronology vs macrochronology, last hour/day/week/month motifs, seven seals/trumpets/bowls, 24 elders vs church, angels vs pastors, generational rereading, Leviticus/Levitical calendar, preterism critique, repetition across generations
+
+**Scripture:** Revelation 1:1-20; Revelation 1:10; Revelation 4-5; Revelation 6; Revelation 19:11-16; John 1:1-4 (the Word); Genesis 40 (out loud reading example); Genesis 21; Matthew 24; Leviticus 23; Exodus 23:19 / Exodus 34:26 (referenced concepts)
+
+**Concepts:** rereading Revelation, order of doctrine from worship, prosody of Scripture, chanting/read-aloud translation, ritual vs. history, bread vs. wine (priestly vs. kingly) in the Lord's Supper, microchronology, macrochronology, last hour/day/week/month, liturgical calendar, seven seals/trumpets/bowls, 24 elders vs. church, angels vs. pastors, preterist reading, generation-to-generation interpretive renewal
+
+**Summary:** James Jordan argues that Revelation should be reread in multiple dimensions, beginning with hearing the text aloud to grasp its musical rhythm and prosody, which shape interpretation beyond mere word studies. He then links Revelation’s heavenly worship with earthly practice, showing how the book’s ritual sequence mirrors the biblical calendar (last hour, last day, last week, last month) and how the ocean of liturgical action—seals, trumpets, bowls, and the heavenly chorus—maps onto history. He suggests that the book’s angels in heaven function as ritual actors reflecting historical events, and that after AD 70 the church itself becomes the procedural agents (pastor-angels) who apply and unfold the divine pattern in history. Because Revelation continually invites rereading, Jordan contends that each generation should reinterpret the text in light of its own circumstances, rather than insisting on a single fixed eschatology. He closes by outlining how ritual acts distill life and history into manageable, repeated patterns, with the Lord’s Supper serving as a microcosm of the life of Christ and the church. The session ends by affirming the value of reading the Bible aloud and rereading Revelation as a living, generational dialogue.

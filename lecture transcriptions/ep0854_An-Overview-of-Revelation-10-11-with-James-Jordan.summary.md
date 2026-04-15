@@ -1,0 +1,15 @@
+---
+source: ep0854_An-Overview-of-Revelation-10-11-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** The sixth trumpet in Revelation as a threefold portrait of gospel witness and the Old-to-New Covenant transition
+
+**Thesis:** The sixth trumpet is not a time-sequence but three facets of one historical reality—the gospel's advance from Pentecost toward Jerusalem’s fall—initiated by Christ and culminating in the church’s sealing in the Holy of Holies, its mission through the two witnesses, and the accompanying persecution; this portrays the ongoing transition from the Old Covenant to the New Covenant.
+
+**Key Themes:** sixth trumpet, gospel witness, Old Covenant to New Covenant transition, angelic army, little book/eating the book, two witnesses, martyrdom, Holy of Holies, Jerusalem destruction, Antioch-to-Jerusalem dynamics, preterist/amillennial debates, covenantal eschatology
+
+**Scripture:** Revelation 9:13-21; Revelation 10:1-11; Revelation 11:3-7; Revelation 11:8-13; Psalm 68; Luke 3:1; Ezekiel 8-11
+
+**Concepts:** sixth trumpet, gospel army from the Euphrates, four angels as church commanders, horses as the church, heads of lions, fire/smoke/brimstone as gospel judgment and salvation, eating the little book (inspiration), dictation vs. inspiration, Holy of Holies, the outer court, the two witnesses (Moses and Elijah imagery), martyrdom and resurrection, wormwood/Apollyon, the transition from Old to New Covenant, Jerusa-lem/Judaizers, preterism/amillennialism/dispensationalism debates
+
+**Summary:** The lecturer argues that the six trumpets in Revelation are facets of one overarching reality—the church’s gospel witness across the period from Pentecost toward the destruction of Jerusalem, not a simple time sequence. The first vision portrays an angelic gospel army advancing from the Euphrates, whose fiery gospel saves some and judges others; the second vision presents Christ coming down with a little book, whose roar is interpreted by seven thunders and then eaten by John, symbolizing inward inspiration and the church’s subsequent proclamation. The third vision introduces the two witnesses in Jerusalem, whose preaching and miraculous power lead to martyrdom, resurrection, and a climactic demonstration of the church’s fidelity under persecution. Together these pictures illustrate the transition from the Old Covenant to the New Covenant, with the church sealed in the Holy of Holies while the outer life remains exposed to persecution, and they frame Revelation as both a historical account of early church conflict and a timeless paradigm for evangelism and covenantal transition. The lecture also engages broader eschatological frameworks, arguing for a covenantal, preterist-leaning reading that sees Revelation as primarily about the church’s last-phase struggle and triumph rather than a purely future timeline.

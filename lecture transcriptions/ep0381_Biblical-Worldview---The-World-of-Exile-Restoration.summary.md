@@ -1,0 +1,15 @@
+---
+source: ep0381_Biblical-Worldview---The-World-of-Exile-Restoration.txt
+type: lecture
+---
+**Topic:** Exile and restoration: Ezekiel’s vision and the post-exilic rebuilding of temple, land, and world order
+
+**Thesis:** Solomon’s fall initiates the Davidic collapse and exile, but God’s program through Ezekiel and the post-exilic prophets reconstitutes the cosmos by restoring a true temple in heaven, a renewed earth, and a gospel-powered world order that transcends the old temple’s glory.
+
+**Key Themes:** exile and restoration, Solomon’s fall, heavens and earth, true temple in heaven, Ezekiel 40–48 temple vision, altar and priesthood rebuild, land restoration and division, pattern vs copy, garden of Eden / Mount Zion imagery, Daniel’s world empires, Cyrus Ezra revival, Haggai and Zechariah’s temple rebuilding, gospel to the nations, Jerusalem expansion, light and water imagery, cosmic mobility of influence (chariots and winds)
+
+**Scripture:** 1 Kings 10; 1 Kings 11; Deuteronomy 17:16–17; 1 Kings 14; 1 Kings 10:14–27 (Solomon’s gold); Ezekiel 1; Ezekiel 8; Ezekiel 9:3; Ezekiel 10:18–19; Ezekiel 11:22–23; Ezekiel 40–48; Ezekiel 43; Daniel 2; Daniel 4; Daniel 5; Daniel 6; Ezra 1; Haggai 2; Zechariah 1–6; Nehemiah
+
+**Concepts:** worlds of exile and restoration, true temple in heaven, pattern vs copy, Garden of Eden / Mount Zion, outer court vs holy place vs Holy of Holies, altar of the Lord, four horns/four craftsmen, rebuilding of the altar, Joshua the high priest, Satan’s accusation, cleansing of robes, lampstand (49 lamps vs 7), Zerubbabel, the prince, land allotment by lot, the shift from city-state kingship to empire, Daniel’s beasts, Cyrus’s decree, post-exilic gospel expansion
+
+**Summary:** The lecture traces how the Davidic kingdom’s apostasy and Solomon’s accumulation of wealth precipitate the kingdom’s collapse and the exile, tearing apart the heavens and the earth. Ezekiel shows that the true sanctuary remains in heaven even as the earthly temple is destroyed, promising a new heavens and new earth initiated in exile through a rebuilt temple pattern. Ezekiel 40–48 presents a visionary, idealized temple and land ordering—centered on the altar, the holy place, and a glorified Jerusalem expansion—signifying a greater, more powerful restoration than Solomon’s era. The post-exilic books (Daniel, Ezra, Haggai, Zechariah, Nehemiah) depict the world restructured around empires and the renewed people of God returning to the land, rebuilding the temple, and spreading gospel influence, with Cyrus’s decree enabling return and Zechariah’s night visions illustrating a mighty, world-wide mission of light and blessing. In this framework, the exilic restoration is not a mere return to former glory but a transformative reordering that equips God’s people to renew the nations, culminating in the anticipation of the final heavens and earth brought in by the new covenant.

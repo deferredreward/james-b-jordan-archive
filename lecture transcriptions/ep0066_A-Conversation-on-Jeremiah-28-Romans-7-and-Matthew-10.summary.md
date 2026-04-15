@@ -1,0 +1,15 @@
+---
+source: ep0066_A-Conversation-on-Jeremiah-28-Romans-7-and-Matthew-10.txt
+type: lecture
+---
+**Topic:** Discussion of the Fourth Sunday after Pentecost readings (Jeremiah, Romans, Matthew) focused on divine sovereignty, submission to Gentile powers, gospel mission, and the law’s role in the life of faith.
+
+**Thesis:** God sovereignly ordains Gentile powers (like Babylon) to govern history and calls his people to faithful submission and welfare-focused witness, while Romans 7 analyzes the law’s inability to save in the flesh and points to life in the Spirit through Christ; together these texts teach a costly, faithful discipleship that includes cross-bearing and steadfast mission.
+
+**Key Themes:** divine sovereignty over history, Gentile powers as God’s instruments, the yoke and exile, submission vs. resistance, welfare of the city, gospel mission and persecution, cross-bearing, authority of the apostles, law and flesh, life in the Spirit, autobiographical Paul, Daniel/Judah/Jeremiah interplays, hope of Matthew 25.
+
+**Scripture:** Jeremiah 28:5-9; Jeremiah 29; Romans 7:1-13; Matthew 10:34-42; Matthew 25:31-46; Deuteronomy 25 (divorce/remarriage law) [as referenced]; Daniel (references to Nebuchadnezzar and Daniel’s faithfulness).
+
+**Concepts:** oikoumene (imperial/Gentile order), easy yoke vs iron yoke, Nebuchadnezzar as Yahweh’s servant, exile and welfare of the city, Constantinian order, cross-bearing, the two-husbands motif (law and Christ), flesh vs Spirit, life through the Spirit, gospel mercy and reward, apostolic authority, reception of ministers.
+
+**Summary:** The discussion centers on Jeremiah’s prophecy about Babylon’s dominance and Judah’s vocation to submit to God’s anointed ruler, viewing Gentile powers as instruments within God’s plan and exile as a setting for faithful witness and city welfare. The speakers connect Nebuchadnezzar and Daniel to a broader oikoumene framework and contrast the “easy yoke” of submission with the heavier, iron-yoke that follows resistance, highlighting Jeremiah 29’s call to seek the city’s good during a protracted exile. In the Gospel portion (Matthew 10), they interpret Jesus’ mission as creating division and requiring cross-bearing, with a promise of reward to those who receive the apostles as representatives of Christ and the Father, anticipating broader judgment scenes like Matthew 25. Romans 7 is read as a meditation on the law’s holiness and its power to kill in the flesh, with Paul’s autobiographical reflection illustrating how the commandment exposes sin and drives us toward life in the Spirit, rather than through the flesh. Overall, the discussion emphasizes that faithful discipleship involves patient submission to God’s instituted powers, enduring gospel witness in the face of persecution, and a hopeful move from law to Spirit-led life.

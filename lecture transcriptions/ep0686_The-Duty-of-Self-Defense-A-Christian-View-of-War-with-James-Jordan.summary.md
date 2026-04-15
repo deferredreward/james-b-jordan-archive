@@ -1,0 +1,15 @@
+---
+source: ep0686_The-Duty-of-Self-Defense-A-Christian-View-of-War-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** James Jordan’s theology of war, vengeance, and the church–state relationship across the Old and New Covenants
+
+**Thesis:** The Bible shifts from a ground/land-based vengeance in the Old Covenant to a New Covenant dynamic where the church intercedes and declares vengeance while the civil magistrate bears the sword; defense of the weak is legitimate, but the church’s sword is primarily declarative and symbolic, whereas the state enforces justice with coercive power. The narrative of Abram in Genesis 14 serves as a paradigm for how God trains his people in war, with altars signaling dominion and sanctuary.
+
+**Key Themes:** blood vengeance, avenger of blood, Old Covenant vs New Covenant, church and state, civil magistrate, self-defense, boundaries, sanctuaries/altars, kinsman-redeemer, just war, declarative/symbolic sword, intercession, dominion, biblical warfare training
+
+**Scripture:** Genesis 9:5-6; Romans 12:17-21; Romans 13:1-4; Luke 18:3; Revelation 6:9-11; Exodus 22:2-3; Genesis 2:15; Genesis 13:14-18; Genesis 14:1-24
+
+**Concepts:** blood vengeance, avenger of blood, ground as living image of God, land/territorial dominion, sanctuary/altar, kinsman-redeemer, intercession, church as minister of redemption, state as minister of vengeance, declarative/symbolic warfare, just war, boundaries, rising sun (power/judgment) interpretation
+
+**Summary:** James Jordan argues that biblical warfare operates on two intertwined tracks: in the Old Covenant the land and the ground cry out for vengeance, with the avenger of blood enforcing justice; in the New Covenant the land is cleansed by Christ, and the church—through intercession, declaration, and symbolic rites—cries out to God for vengeance, while the civil magistrate remains the minister who bears the sword. He cites Genesis 9:5-6 to establish vengeance as a divinely commanded principle, yet explains a shift in the New Covenant where individuals no longer execute vengeance, and where restraint and governance by authorities are emphasized (Romans 12-13). Self-defense is affirmed as legitimate when boundaries are violated and the weak are endangered (Exodus 22:2-3), and the concept of boundaries and sanctuaries (altars) recurs as a way of mapping dominion and protecting the vulnerable. The Genesis 14 narrative of Abram (the Hebrew) is presented as a typological example of God training his people in warfare, showing how worship (altars) and covenant allegiance translate into practical military action and territorial dominion, with the church and state operating in concert—church declaring and sanctifying, state enforcing with the sword. Jordan also engages practical questions about just war, intercession, and historical examples (e.g., interventions against tyranny) to illustrate how biblical principles can be applied to modern situations, while maintaining a rejection of pacifism and a wary stance toward “honor” codes that he deems unbiblical.

@@ -1,0 +1,15 @@
+---
+source: ep0747_Revelation-14-6-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Introduction to Revelation 1: symbolism, prophetic witness, and the church’s royal priesthood
+
+**Thesis:** Revelation is a symbolic, prophetic revelation given to a church that is itself a prophetic body; its meaning comes through hearing and public proclamation, not merely private reading, as the book sets the church in a prophetic conflict with counterfeits like the beast, Babylon, and the false prophet, while empowering believers as kings and priests.
+
+**Key Themes:** prophecy, symbolism, sevenfold Spirit, seven churches, public reading vs. silent reading, hearing and obedience, royal priesthood, image vs. word worship, beast/false prophet/Babylon, loosing/releasing, I AM name, Rome/Jerusalem axis
+
+**Scripture:** Revelation 1:1–6; Revelation 1:3; Revelation 5:2–9; Revelation 17:18; Revelation 9:14–15; Revelation 20:3; Jude 1; Acts 2; Exodus (I AM / I am that I am)
+
+**Concepts:** Word of God and testimony of Jesus; prophetic office (prophet/priests/kings); seven spirits before the throne; seven lampstands; beatitudes of Revelation; public reading aloud; authority in worship; image worship vs. word religion; loosing/releasing; true vs. counterfeit Christ (beast, false prophet, Babylon); royal priesthood; household slave (priest) imagery; textual variants in Revelation; I AM that I AM naming
+
+**Summary:** The lecture presents Revelation 1 as a theologically structured introduction in which revelation moves from God to Jesus to the angel to John to the churches, with Asia Minor’s seven churches serving as a microcosm of all churches and the book’s symbolic language signaling a cosmic conflict between true worship and idolatry. A key emphasis is that Revelation is meant to be heard aloud in worship, not merely read privately, because public hearing carries greater transformative power and authority. The opening greetings highlight a sevenfold pattern: God who is, was, and is to come; the seven spirits before the throne; and Jesus as the faithful witness, the firstborn from the dead, and the ruler of the kings of the earth, with believers constituted as a kingdom of priests who love and are released from sin. Jordan then links the book’s opening enemies—beast, false prophet, Babylon—with their counterfeit roles to the true Christ, showing how Revelation frames prophecy, worship, and political power as interwoven struggles between word religion and image religion. A discussion on textual variant (wa sh vs. released) leads to a broader motif of seven releases that structure the book: release of the church to rule and march, and release of Satan for ultimate defeat. The closing pastoral reflection emphasizes believers as royal priests in God’s palace, living under the glory and dominion of God, and hints at refining verse divisions (Amen placement) as part of the interpretive task.

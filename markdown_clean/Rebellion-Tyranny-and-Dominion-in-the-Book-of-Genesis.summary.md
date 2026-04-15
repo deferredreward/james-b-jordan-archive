@@ -1,0 +1,15 @@
+---
+source: Rebellion-Tyranny-and-Dominion-in-the-Book-of-Genesis.md
+type: book
+---
+**Topic:** The moral distinction between seizing power without warrant and receiving dominion bestowed by God, as demonstrated through patterns in Genesis.
+
+**Thesis:** God's fundamental design for human dominion requires that authority be *bestowed* through maturation in wisdom and righteousness, never *seized* prematurely; Adam's rebellion, Ham's conspiracy, and subsequent tyrants all exemplify the essence of original sin—grasping judicial office without God's investiture—while patriarchs like Jacob demonstrate righteous resistance through deception and avoidance, awaiting God's appointed timing.
+
+**Key Themes:** Dominion vs. tyranny, seizing vs. bestowing office, investiture and the robe of office, covenant obedience, deception against tyrants, judicial authority, maturation in wisdom, patience before God, the problem of premature power-seizure, the scale of being heresy
+
+**Scripture:** Genesis 1-3 (creation, covenant-making, Fall), Genesis 9 (Noah's covenant, Ham's rebellion), Genesis 13-14, 20, 26-27 (Abraham, Isaac, Jacob), Psalm 82, 1 Kings 3:9, 2 Samuel 14:17, Matthew 5:39-41, Exodus 1 (midwives), 1 Samuel 24 (David and Saul)
+
+**Concepts:** *Robe of office* (vestments of judicial authority), *bestowed* vs. *seized*, *investiture*, *covenant-acting*, *kingly function* (filling/cultivation), *priestly function* (separating/witnessing/measuring), *basilic* and *hieratic* duties, *prophetic command-word*, *scale of being* (pagan ontology), *deception as resistance*, *kinsman-redeemer*, *city of refuge*, *blood avenger*, *sabbatical rest from office*, *righteous avoidance*, *shrewd non-confrontation*
+
+**Summary:** Jordan argues that Genesis establishes the foundational typology of true dominion: man is created as God's image to function in kingly, priestly, and (after the Fall) prophetic capacities, but authority must be matured into through wisdom and time, never seized. Adam's primordial sin was grasping the robe of judicial office from God directly rather than awaiting investiture after acquiring wisdom—adopting a "scale of being" philosophy that denied his dependence on God. Ham later recapitulates this rebellion by attempting to strip his father Noah's authority, seeking to establish himself as judge. By contrast, the patriarchs (Abraham, Isaac, Jacob) model righteous resistance to tyranny through strategic deception, avoidance, and humility—never rebelling outright, but protecting the covenant seed and their own interests through wisdom while patiently awaiting God's promised dominion. The pattern teaches that those who seize power become slaves, while those who honor constituted authority and practice shrewd restraint eventually receive dominion from God's hand. This framework directly addresses the opening concern: American Christians facing internal anti-Christian tyranny are tempted to seize power through political activism rather than waiting for God to establish His kingdom, thereby repeating Adam's original sin.

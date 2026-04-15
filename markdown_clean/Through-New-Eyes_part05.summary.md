@@ -1,0 +1,16 @@
+---
+source: Through-New-Eyes.md
+type: book_chunk
+part: Part 5 of 7
+---
+**Topic:** A typological account of Zion, Temple, and the Restoration, tracing the shift from Mosaic-Davidic temple polity to the New Covenant world order.
+
+**Thesis:** James B. Jordan argues that the Temple era represents a culminating symbolic polity whose glory wanes when Solomon’s kingship falters, and that the Restoration era inaugurates a New Covenant order—symbolically vast yet spiritually renewed—where non-Levitical synagogues, world-empires, and a transformed temple focus on witness, gospel power, and a universal temple that transcends national Israel.
+
+**Key Themes:** Temple vs Tabernacle; symbolic polity; Davidic covenant; Restoration covenant; exile and return; world-imperial order; synagogues; witness-bearing; Paradox in Christ’s teaching; Eden/garden symbolism; New Covenant; heavens and earth renewal; visionary temples (Ezekiel/Zechariah) vs built temples; temple-king dualities (Jachin and Boaz); river/ocean imagery; cosmic temple-city-land typology.
+
+**Scripture:** 1 Kings 6 (Temple dimensions; Most Holy/Holy Place); 1 Kings 7:15-22 (Jachin and Boaz); 2 Chronicles 4:7-8; 1 Chronicles 28:18; Ezekiel 40-48 (vision of Restoration Temple; river in Ezekiel 47); Ezekiel 36:35; Ezekiel 43; Ezekiel 44; Ezekiel 47; Zechariah 1-6 (Night Visions); Zechariah 6:1; Haggai 2:4-9; Ezra 3; Ezra 3:12; Ezra  ((visionary temple references)); Daniel 7:27; Daniel 1, Esther 4-6 (witness in exile); Jeremiah 4:23-28; Jeremiah 29:4-7; Matthew 5:17-20; Hebrews 7:12; Galatians 4:4; Luke 9:31; John 8:1-11.
+
+**Concepts:** New Covenant, Restoration Covenant, symbolic polity, world imperial order, Eden/garden imagery, Chariot of God,  Jachin and Boaz, bronze sea/ocean, river vs. sea, heavenly temple, visionary temples (Ezekiel/Zechariah), sanctuary, High Priest Joshua, Zerubbabel, synagogues, Levitical cities, witness-bearing, paradox (wisdom-grammar in Christ), fulfillment of the law, continuity/discontinuity of old and new covenants.
+
+**Summary:** Jordan presents the Temple as a central symbolic polis that marks a shift from Tabernacle-era politics to a Davidic monarchy-centered order; the Davidic temple’s growth in glory was tied to kingship and to Israel’s spiritual fidelity. The Restoration, though outwardly modest, embodies a superior spiritual fullness—anticipating the New Covenant with a world-emperor framework, non-Levitical synagogues, and a smaller, visionary temple whose true glory is spiritual and missionary. Ezekiel’s and Zechariah’s visions recast the temple, land, and city into a cosmic restoration where rivers of life flow outward and witness-bearing expands beyond Palestine; in this light, the New Covenant declares a universal temple and a church that fulfills the old patterns in glory. The New Covenant is not a simple continuation but a transformative fulfillment of the old, with Jesus’ teaching and the parables illustrating paradox, the redefinition of law, and the expansion of God’s rule through witness, worship, and worldwide gospel activity. Thus, the Restoration era is portrayed as a climactic prelude to the New Covenant order, bridging covenantal economies and culminating in the eschatological renewal of heaven and earth.

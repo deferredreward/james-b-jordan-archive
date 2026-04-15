@@ -1,0 +1,15 @@
+---
+source: ep0379_Biblical-Worldview---The-World-of-the-Temple-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** The world of the temple: how the Mosaic cosmos collapses and a new heavens and earth emerges through temple architecture and Davidic governance
+
+**Thesis:** James Jordan argues that human sin precipitates the breakdown of every cosmos, and God restructures history by replacing the Mosaic order with a centralized kingly polity and a reconstituted sanctuary; the temple then stands as a glorious image and instrument of a new heaven and a new earth, with Zion and the river of life extending to the nations. This trajectory moves from the fall of Judges to the Ark’s captivity, to Saul and David’s reforms, to Solomon’s temple, and toward a future fulfilled in the covenantal renewal.
+
+**Key Themes:** Mosaic collapse, Ark/tabernacle desolation, rise of centralized monarchy, shift from seer/judge to prophet/king, land reorganization under Solomon, reestablishment of the sanctuary and temple, temple architecture and symbolism, Zion/Eden imagery, heavenly river/ocean and its outflow to the nations, ladder to heaven (Yachin and Boaz), Gehenna and eschatological hope
+
+**Scripture:** Judges 1; Judges 13; 1 Samuel 3; 1 Samuel 9–10; 1 Samuel 13; Joshua 24:25–26; 2 Kings 23; 1 Kings 6–7; 1 Kings 4; Numbers 2; Psalm 52; Psalm 92; Ezekiel 1; John 1:51; Revelation 4–5
+
+**Concepts:** new heavens and new earth, garden sanctuary, tabernacle, temple, holy of holies, Yachin, Boaz, brazen sea/ocean, ten chariots, heavenly river, ladder to heaven, pillar of cloud/fire, Zion, Gehenna, Eden, seer vs. prophet, monarchy vs. confederacy, Davidic covenant
+
+**Summary:** The lecture traces how the Mosaic world collapses due to Israel’s apostasy, with the Ark captured and the tabernacle desolated, signaling that heaven has withdrawn and sacrifices proliferate without a central sanctuary. God then restructures history by installing a more centralized monarchy—Saul’s rise, David’s conquests, and Solomon’s reorganization of land and politics—moving from a loose confederacy to a unified kingdom with defined provinces and a standing army. The reestablished sanctuary, culminating in Solomon’s temple, presents a glorified “new heaven on earth” where the Holy of Holies is elevated, the inner space is overlaid with gold, and the temple becomes a visible ladder to heaven (Yachin and Boaz) between the heavenly sanctuary and the earthly courtyard. The brazen sea and the ten chariots, supported by the twelve bulls representing the tribes, depict a river of life flowing from heaven to the nations, with Zion and Eden imagery showing the world’s maturation toward a fulfilled cosmos. The discussion culminates in the anticipation that the next lecture will address Israel’s fidelity and the ongoing movement toward the new covenant fulfillment.

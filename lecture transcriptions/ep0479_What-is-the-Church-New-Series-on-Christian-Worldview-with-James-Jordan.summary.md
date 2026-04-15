@@ -1,0 +1,15 @@
+---
+source: ep0479_What-is-the-Church-New-Series-on-Christian-Worldview-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** The nature and role of the church in shaping a Christian worldview, with an analysis of how the church is understood in three distinct senses and how that affects ecclesiology.
+
+**Thesis:** The center of the Christian worldview is the throne of God manifested on earth in the church, which must be understood in three overlapping senses—the people of God, the worship assembly, and the church as a government—and the visible church today is the primary object of governance, worship, and discipline, while on the Day of Judgment the elect who persevere will constitute the final church.
+
+**Key Themes:** center of culture, four spheres of life, three meanings of church, Catholic ecclesiology vs separatist ecclesiology, visible vs invisible church critique, eschatological vs historical church, perseverance, excommunication, baptism, governance
+
+**Scripture:** Romans 2:25; Romans 9:4-6; 1 Samuel 16:7; 1 Kings 8:39; Deuteronomy 29:29; 2 Timothy; Titus; Ephesians; 1 Corinthians; John 6; 1 Corinthians 10
+
+**Concepts:** kahal (church as the people of God), edah (church as government), ekklesia (church as worship assembly), church as people of God vs worship assembly vs government, visible church vs invisible church (and the critique of a strict visible/invisible dichotomy), Catholic ecclesiology vs separatist ecclesiology, eschatological vs historical church, perseverance, excommunication, elect, regenerate, baptism
+
+**Summary:** James Jordan argues that Christianity centers on God’s throne as it is manifested in the church, and that the church must be understood in three overlapping meanings: the people of God (ethical, every aspect of life), the worship assembly (sacred worship and preaching), and the church as a government (a visible, governing body). He critiques two common Protestant approaches—Catholic ecclesiology (focused on institutional church life) and separatist or regenerative-only models (which seek to limit membership to the elect or regenerate)—and insists that the Bible presents the church as broader than merely true believers, while also reserving ultimate perfection for the Day of Judgment. The church’s governing role (through discipline and governance) distinguishes it from other authorities such as the family, state, and individual, and Jordan emphasizes that the four spheres of life are equally ultimate under Christ. He argues for a historical (visible) church today as God’s current focus, not an abstract invisible church, and explains that perseverance determines the final church at judgment, while a person may be counted as a Christian in the visible church even if not elect, with excommunication serving as the ultimate corrective.

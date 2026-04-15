@@ -1,0 +1,16 @@
+---
+source: The-Sociology-of-the-Church.md
+type: book_chunk
+part: Part 4 of 8
+---
+**Topic:** A Catholic Reformed critique and program for the American church, addressing conversion, worship, ecclesiology, Pentecostalism, and Christian Zionism.
+
+**Thesis:** The true church must be catholic and Reformed, recovering institutional discipline, sacramental worship, and a mature, stage-based understanding of conversion, while rejects nationalist sectarianism, revivalist excess, and misguided forms of Christian Zionism.
+
+**Key Themes:** catholicity, church governance, sectarianism vs catholicity, conversion across life stages, sacramental system, Regulative Principle, Word and Mystery, Eucharist and Real Presence, pastoral care and confession, church splitting and ecclesiastical politics, revivalism and Pentecostalism, Four Spiritual Laws, evangelism and perseverance, covenant theology, biblical typology, Christian Zionism and Messianic Judaism.
+
+**Scripture:** Matt. 13:4-9, 13:18-23; Acts 2; Acts 8:14ff; Acts 10:44ff; Acts 18:7; Acts 19:1-6; 1 Cor. 14:5; 1 Cor. 14:21; Isa. 28:11; Gen. 9:27; Deut. 32:21; Jonah 1-4; Rom. 11; Ezra 4:8-6:18; Ezra 7:12-26; Dan. 2:4-7:28; Dan. 7:15, 28; Gen. 14:14; Gen. 17:10-14; Gen. 27:37; 2 Sam. 11; James 5:15; James 5:16; 1 John 4:18.
+
+**Concepts:** catholicity (Reformed Catholic), Regulative Principle, Word and Mystery, Real Presence, sacramental system (confirmation, Matrimony, Unction, Penance/confession), stage conversions, daily/crisis/stage growth, perseverance, Four Spiritual Laws, evangelicalism vs. churchly discipline, church splitters, pastoral counseling, covenant theology, biblical typology, Old Covenant vs New Covenant, messianic expectations, Christian Zionism and Messianic Judaism.
+
+**Summary:** James B. Jordan argues for a recovered catholicity within Reformational, confessional churches, contending that American Protestantism is too nationalist and sectarian and has fractured church governance. He reframes conversion as a life-long, stage-based process (initial, daily, crisis, and growth stages) rather than a one-off college experience, insisting that mature faith must move beyond youthful “abundant life” rhetoric toward persevering faith and pastoral guidance. He defends a sacramental framework—though within a two-sacrament Protestant pattern—emphasizing confirmation, pastoral care, confession, anointing, and liturgical beauty as a means to accompany the “stage conversions” of life, and critiques both revivalist and neo-Puritan approaches to evangelism (including Four Spiritual Laws) as incomplete without disciplined church life. He analyzes Pentecostalism with a critique of glossolalia, arguing for a historically grounded understanding of tongues, while calling for a balanced integration of Word and Mystery to mitigate rationalist and irrationalist extremes. Finally, he extends his critique to Christian Zionism and Messianic Judaism, arguing that covenantal identity is rooted in covenantal faith rather than race, and insists that a truly catholic Reformed framework must address these issues through a historical-typological reading of Scripture and a robust, shared ecclesial identity.

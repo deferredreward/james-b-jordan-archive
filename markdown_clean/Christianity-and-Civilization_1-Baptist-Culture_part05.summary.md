@@ -1,0 +1,16 @@
+---
+source: Christianity-and-Civilization_1-Baptist-Culture.md
+type: book_chunk
+part: Part 5 of 6
+---
+**Topic:** Calvin's covenantal theology and its application to infant baptism against Anabaptist objections.
+
+**Thesis:** Calvin's doctrine of infant baptism (paedobaptism) is fundamentally grounded in his understanding of the covenant's continuity across Old and New Testaments, wherein the covenant remains substantially one while differing only in external administration, thus justifying the baptism of believers' children just as circumcision applied to Jewish infants.
+
+**Key Themes:** Covenant continuity and discontinuity, letter-spirit distinction, election and human responsibility, covenant-breaking and hypocrisy, letter/lesser versus spirit/greater comparison, regenerate versus general covenant membership, typology and sacramental theology, covenantal obedience
+
+**Scripture:** Genesis 21:12 (Hagar/Sarah, Ishmael/Isaac), Romans 9:7, Galatians 4:30, Leviticus 26:40, Ephesians 2 (covenant exclusion), Colossians 2 (circumcision/baptism parallel), Micah 3:11-12, Zephaniah 1:2-3, Genesis 17:14, Genesis 9:10 (Noahic covenant), Romans 15 (Christ as minister of circumcision)
+
+**Concepts:** Covenant of grace, letter-spirit distinction (comparative vs. absolute), "general election," covenant-breaking, hypocrites, holy seed, comparison of lesser to greater, substance versus externals, sacramental sign, covenant stipulations, special election, "baptism as covenant contract," hereditary right to covenant, entrance conditions (faith for adults; birth for infants)
+
+**Summary:** This passage from James B. Jordan's work on Calvin demonstrates how the Reformer defends paedobaptism through rigorous covenantal argumentation against Anabaptist theology. Calvin insists upon one unified covenant of grace operating throughout Scripture—despite administrative differences between Old and New Testaments. The letter-spirit distinction functions not as absolute contrast but as comparison (lesser to greater), allowing Calvin to affirm that Old Testament saints possessed genuine spiritual blessing while acknowledging that New Testament saints experience fuller realization. Critically, Calvin recognizes the reality of covenant-breaking and hypocrisy even within the covenant community (illustrated through the Hagar/Ishmael versus Sarah/Isaac typology), meaning visible church membership includes both genuine believers and those who are "apparently" sons of God. Since children of Christian believers are participants in the covenant by hereditary right and the covenant itself remains firm, they possess the same claim to the covenant sign (baptism) that Jewish infants possessed through circumcision. This framework allows Calvin to answer Anabaptist objections: the change from circumcision to baptism reflects discontinuity in externals only; covenant membership depends on faith for adult converts but operates by birth-right for infants; and the promise to Abraham's seed (physical and spiritual) remains eternally valid. Despising the covenant sign constitutes covenant violation, making infant baptism not optional but obligatory for obedience.

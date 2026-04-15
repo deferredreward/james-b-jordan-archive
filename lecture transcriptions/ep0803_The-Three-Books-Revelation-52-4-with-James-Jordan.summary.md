@@ -1,0 +1,15 @@
+---
+source: ep0803_The-Three-Books-Revelation-52-4-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Revelation’s seals and the three heavenly books: destiny, life, and judgment in Jordan’s interpretation of the old creation and the AD 70 judgment.
+
+**Thesis:** James B. Jordan argues that Revelation centers on a sealed scroll—the book of judgment over the Old Creation (Adam to AD 70)—whose seven seals restrain both divine judgment and the outpouring of New Covenant blessings; when opened, the judgments fall on the wicked while the blessings flow to the righteous, all within a framework of three heavenly books (destiny, life, judgment) and heaven-earth witnesses.
+
+**Key Themes:** Revelation, Old Creation vs New Covenant, seals and judgments, book of life, book of destiny, book of judgment, heaven and earth as witnesses, the Lamb’s book of life, cross as cancellation of debt, forbearance of God, song of the covenant, covenantal witnesses, AD 70.
+
+**Scripture:** Psalm 139:16; Jude 4; Exodus 32:32-33; Psalm 69:28; Psalm 87:6; Isaiah 4:3; Daniel 12:1; Luke 10:20; Philippians 4:3; Hebrews 12:23; Revelation 3:5; Revelation 13:8; Revelation 17:8; Revelation 20:12; Revelation 21:27; Romans 3:25-26; Acts 17:30-31; Deuteronomy 4:26; Deuteronomy 30:19; Job 16:18-19; Colossians 2:14; Psalm 51:9; Genesis 31:48; Joshua 22:28; Joshua 24:27; Deuteronomy 31:19; Deuteronomy 32.
+
+**Concepts:** book of destiny, book of life, book of judgment, the sealed scroll, the eighth church (Old Creation Church), the Lamb’s Book of Life, heaven and earth as two witnesses, the song of the covenant, the law as a witness, forbearance of God, the veil of the old covenant, cross as canceling the certificate of debt, the foundation of the world (as cited in Revelation 13:8), the “two witnesses” motif (heaven and earth).
+
+**Summary:** Jordan outlines three heavenly books—the book of destiny (God’s predestination), the book of life (the covenant people), and the book of judgment (the record of sins and decrees against sinners)—to situate Revelation’s scroll of seven seals as the unfolding of the old covenant’s judgment in the context of the New Covenant. The sealed scroll, representing the book of judgment over the Old Creation (Adam to AD 70), is restrained by the seals until the appropriate time; their removal allows both judgment for the wicked and outflow of the divine blessings for the faithful, with the cross canceling the debt recorded against us. He emphasizes that heaven and earth serve as witnesses to every act, forming the record that will be opened on judgment day, and that the law and the song of the covenant function as additional witness to what is recorded. The seals thus prevent the full outpouring of judgment and blessing until the fullness of revelation (the completed Bible, the incarnate God-man, and the Spirit) is present, after which the old order is judged and the new order—freeing the church—begins to manifest. He ends with a prayer for Christ to come, urging repentance and renewal as the covenant is renewed in light of the fulfilled revelation.

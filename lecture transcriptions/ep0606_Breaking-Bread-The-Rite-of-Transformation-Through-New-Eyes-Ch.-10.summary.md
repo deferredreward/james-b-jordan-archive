@@ -1,0 +1,15 @@
+---
+source: ep0606_Breaking-Bread-The-Rite-of-Transformation-Through-New-Eyes-Ch.-10.txt
+type: lecture
+---
+**Topic:** Transformation in James Jordan’s Through New Eyes (Chapter 10: Breaking Bread, The Right of Transformation) and its implications for creation, liturgy, and history
+
+**Thesis:** Jordan argues that biblical history is structured around recurring patterns of God taking hold of creation, tearing it apart, renaming and reconstituting it, distributing, evaluating, and enjoying, and that this pattern is enacted in liturgy—especially the Lord’s Supper—through thanksgiving; thus, everyday acts and church rituals are participations in God’s transforming work, revealing a biblically grounded, glory-to-glory sense of progress that is cyclical rather than modernist.
+
+**Key Themes:** creation as symbolic pattern, history shaped by recurring patterns, typology, pattern of the creation days, transformation, Eucharist/Thanksgiving, Lord’s Supper ritual, liturgy shaping piety, glory to glory, Cainite line vs. image of God, sanctification, cultural renewal
+
+**Scripture:** Genesis 1; Genesis 4; Exodus (pattern of deliverance/ark of worship); 1 Kings 6-8; Ezra/Nehemiah; Ezekiel 40-48; Luke 22; 1 Corinthians 11; Romans 1; Hebrews 3-4
+
+**Concepts:** take hold — tear apart — rename — distribute — evaluate — enjoy pattern; furniture of creation; symbolic reality; three-tier universe; typology; pattern of history; Eucharist/Thanksgiving; glory to glory; imago Dei; Cainite line; liturgy; sanctification; post-liberalism (contextual mentions)
+
+**Summary:** James Jordan’s discussion centers on the idea that Scripture embeds a dynamic pattern in which God takes hold of creation, disassembles it, renames and reorganizes it, distributes gifts, evaluates their goodness, and invites enjoyment; this sequence recurs across the creation week and into redemptive history, shaping how the church reads Scripture and orders life. Typology is shown to be foundational: the biblical story repeats Adam-like patterns in Moses, David, and others, pointing toward the last Adam and a history oriented by God’s unfolding plan rather than a simple linear progress. The Lord’s Supper is presented not merely as symbolic elements but as a ritual enactment of this transformation pattern, with thanksgiving (eucharist) as the pivotal act that aligns human action with God’s creative and redemptive priorities, shaping everyday labor into acts of worship and social generosity. The discussion also emphasizes that “progress” in Scripture is best understood as a glory-to-glory maturation that can be cyclical and interrupted, including exile and restoration, temple-building, and the incarnation, all culminating in Christ; even mundane acts—such as baking bread or preparing a meal—are microcosms of creation’s pattern when done with gratitude and under God’s rule, thereby countering the Cainite tendency to misuse creation and fostering a culture of thanksgiving and shared blessing.

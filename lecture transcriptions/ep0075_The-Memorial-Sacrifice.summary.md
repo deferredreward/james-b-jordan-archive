@@ -1,0 +1,15 @@
+---
+source: ep0075_The-Memorial-Sacrifice.txt
+type: lecture
+---
+**Topic:** The Lord’s Supper as a memorial before God and the Bible’s broader theory of memorials in worship and sacrifice
+
+**Thesis:** James Jordan argues that the Lord’s Supper is not merely a reminder for believers but a memorial before God that calls on Him to keep the covenant; drawing on a wide range of biblical memorials, he shows that sacrifices in Scripture function as memorials that cause God to act, with the Lord’s Supper serving as a dramatized prayer and blessing in the covenant renewal process.
+
+**Key Themes:** memorials in Scripture, covenant renewal, Lord’s Supper as memorial, anamnesis, remembrance vs propitiation, sacrifices as ascensions/soothing aroma, visible words and worship, the name Yahweh as covenant-keeping memory
+
+**Scripture:** Genesis 8:1; Genesis 9:12-16; Ezekiel 1; Revelation 4:3; Revelation 10:1; Genesis 19:29; Exodus 2:24-25; Exodus 3:15; Exodus 12:14; Exodus 13:9; Exodus 20:8-24; Exodus 23:13; Joshua 4:7; Esther 6:1; Zechariah 6:14; Malachi 3:16; Psalm 20:3; Psalm 25:6-7; Psalm 74:2,18,22; Psalm 89:50; Psalm 106:4-5; Psalm 119:49; Luke 1:54; Acts 10:4; Luke 22:19; 1 Corinthians 11; Romans 1:9; Ephesians 1:16; 1 Thessalonians 1:2; Hebrews 10:3-4; Exodus 12:14; Exodus 38:28-29; Exodus 30:16; Leviticus 2:2; Leviticus 5:11-12; Leviticus 6:15; Leviticus 24:5-7; Numbers 5:15-18
+
+**Concepts:** memorial (zikr), to remember (zaker); anamnesis; memorial name Yahweh; covenant renewal; ascension offering; soothing aroma; visible word; dramatized prayer; propitiation vs. memorial/recall; offering/offspring of the law; memorial stones; book of memorials/remembrance; covenant-keeping God
+
+**Summary:** The talk centers on the idea that biblical memorials—especially the Lord’s Supper—are directed first and foremost to God, not merely to the worshiper. Jordan surveys numerous biblical texts to show how “remembering” in Scripture often means that God is reminded and, in response, acts to keep or renew the covenant. He connects the meaning of Yahweh as the covenant-keeping name to this reminder function and treats sacrifices as memorials that ascend to God, making Him recall His covenant and bless or discipline accordingly. The Lord’s Supper, like other memorials and ritual offerings, is presented as a dramatized prayer and blessing that proclaims the Lord’s death until He comes, but fundamentally functions as a way for the congregation to remind God to keep the covenant, rather than a mere evangelistic proclamation or a propitiatory act in the way modern propitiation-focused theology tends to imagine. Across Old and New Testament texts—from Noah, the rainbow, temple inscriptions, Passover, showbread, and high-priestly garments to Luke 22:19 and 1 Corinthians 11—the core claim is that worship is covenant renewal through memorials that ascend to God and elicit divine action, with the Lord’s Supper occupying a central, memorial role in this economy.

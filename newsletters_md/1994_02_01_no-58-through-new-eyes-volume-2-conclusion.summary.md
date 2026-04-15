@@ -1,0 +1,16 @@
+---
+source: 1994_02_01_no-58-through-new-eyes-volume-2-conclusion.md
+type: newsletter
+date: 1994-02-01
+---
+**Topic:** Overview and conclusion of Through New Eyes Volume II, outlining the four-spiral progression (Spiral I–III) and its implications for law, worship, and the Spirit-led church.
+
+**Thesis:** James B. Jordan argues that biblical revelation unfolds through a sequence of spirals centered on the Father, the Son, and the Spirit, with the Sabbath as a pivotal mid-point; the first three spirals lay the groundwork for the coming age of the Spirit, in which the Church becomes the true tribe and the gospel re-centers worship and witness around Christ, culminating in a renewed, international church rather than a Christianized state or empire.
+
+**Key Themes:** Sin against the Father, Son, and Spirit; the Sabbath and the Decalogue as central expression; from tribal/kingdom/emperor orders to the Church as true tribe; Tabernacle/Temple worship versus iconography and sacramentalism; fourfold gospel imagery (Ox-Lion-Eagle-Man) and the four-faced cherubim; the three Word framework (First/Second/Third Word); epochs of the Spirit (Early Church, Medieval Church, Protestant Church, Post-Protestant prospects); intermarriage, witness, circumcision, and the role of the state vs. church; the aim to deepen the doctrine of God without Plato.
+
+**Scripture:** Gen 2–3; Gen 4; Gen 23; Gen 39; Exod 20; Exod 32; Num 16; Judges (Gideon, Jephthah, Samson); 1 Sam 13–15; 2 Sam 11; 1 Kings 11; Nehemiah 4,5,13; Ezra; Esther; Acts 10–11; Ezekiel 1–10; Zechariah (crown); Matthew; Mark; Luke; John; Hebrews 4.
+
+**Concepts:** Spiral I–III framework; First/Second/Third Word (commandments focus); Sabbath as a God-given Word; Ten Commandments as central expression; Throneland; Tabernacle vs Temple worship; ox–lion–eagle–man symbolism; circumcision of Christ and the new creation; Era-shifting ages of the Spirit (Early Church, Medieval Church, Protestant Church, post-Protestant); intermarriage, witness, and proper marriage within restoration; the state vs church; “house of masks” imagery; the gospel as communal worship of the Church.
+
+**Summary:** The essay reiterates that history unfolds in spirals centered on relational dynamics with the Father, Son, and Spirit, with the Sabbath as a key turning point and the Decalogue grounding all three phases. Volume II’s Spiral II traces the Age of the Law at Sinai and the rise of tribal and kingly orders, highlighting refrains about worship, intermarriage, and the use and abuse of God’s name, culminating in a Christ-centered pivot (Spiral II:D) where Christ brings rest and a new creation. Spiral III marks the Age of the Spirit, detailing the Church’s emergence as its institution, the trials of medieval and Protestant developments, and the move toward a cosmopolitan church marked by witness and true worship, free from mere political power. The conclusion points to ongoing refinement of the argument and envisions a renewed church-centric gospel for a post-Protestant era, where worship and community define the faithful witness worldwide.

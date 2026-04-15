@@ -1,0 +1,15 @@
+---
+source: ep0538_Against-Gnosticism-Taking-Time-and-History-Seriously-Encore.txt
+type: lecture
+---
+**Topic:** Gnosticism, time, and history in a critique of preterism and Calvinistic trends
+
+**Thesis:** Gnosticism is a persistent tendency to dehistoricize and dephysicalize Christianity, and James B. Jordan argues that true biblical religion is history-grounded and material, expressed through physical means (baptism, the Lord’s Supper) and time-bound covenant life; preterist readings must be weighed against this anti-Gnostic impulse, especially within the Calvinistic tradition.
+
+**Key Themes:** Gnosticism as a tendency, importance of history and the physical world, sacramental realism, controversy over biblical chronology and time, critique of systematic theology as potentially anti-biblical, role of liturgy and ritual, anti-gnostic readings of Genesis and prophecy, the Apostles' Creed as a bulwark against dehistoricization
+
+**Scripture:** Matthew 1:18-25; Luke 1:26-35; Luke 24:39; John 20:17-27; John 21:9-14; Romans 16:16; 1 Corinthians 11:23-26; 2 Corinthians 13:12; 1 Thessalonians 5:26; 1 Peter 5:14; Psalm 95; Psalm 150; James 5:14; 1 Samuel 15? (contextual mentions of ritual); Leviticus 25 (Sabbath year); Exodus 20; Deuteronomy 5; Genesis 1-2; Genesis 37-50; Ezra; Nehemiah; Daniel 9 (70 weeks)
+
+**Concepts:** Gnosticism (as a tendency, not just a heresy), dehistoricization, dephysicalization, preterism, Apostles' Creed as anti-Gnostic symbol, religion of revelation vs. religion of ideas, sacramentalism vs. sacerdotalism, dischronologization, common places, natural law vs biblical law, liturgy and visible glory, covenant renewal in worship, the olive tree motif (anointing, unction), anti-emotionalism/Stoicism in theology, theonomy vs staged biblical law, ecclesiology (church as pattern, not merely a private individual faith)
+
+**Summary:** James B. Jordan frames Gnosticism as a longstanding tendency that replaces historical events with abstract ideas, downplays the physical creation, and treats history as secondary to ideology. He argues that the Apostles’ Creed serves as a historical-physical counter to this, affirming that the kingdom was inaugurated in real time and through real acts, not merely ideas. The talk defends a materially sacramental and time-bound Christian life—water, bread and wine, bodily worship, and covenant ritual—as essential means of grace, and critiques downstream theological trends (notably certain Calvinist approaches and Warfield’s sacerdotalism) that minimize physical means or chronological history. He also cautions against dischronologizing biblical events and urges a robust engagement with biblical chronology, liturgy, and the visible church as the context for salvation and renewal. Throughout, the aim is to exorcise Gnosticism by recovering a history-rich, sacramental Christianity that honors God’s physical creation and the concrete unfoldings of redemption.

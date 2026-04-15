@@ -1,0 +1,15 @@
+---
+source: ep0023_Priest-King-and-Prophet-as-a-Key-to-Bible-Reading-Part-II.txt
+type: lecture
+---
+**Topic:** A Theopolis lecture tracing the Bible’s overarching pattern of priest, king, and prophet to illuminate biblical history and reading practice
+
+**Thesis:** The Bible progresses through three successive orders—priestly worship, kingly governance, and prophetic guidance—interrupted and renewed across history, and recognizing this pattern helps readers understand the Bible holistically and respond rightly to God’s work in the world; in the present age the Holy Spirit enables the kingdom’s worldwide expansion while the Father remains the ultimate boss and the Son wrestles with rulers and peoples.
+
+**Key Themes:** priest-king-prophet, three historical orders, regulative principle of worship, tribal to national to empire, reading the Bible holistically, wrestling vs. co-ruling, exile and restoration, pattern of fall and renewal, Eden to land to nations, eschatology and the future prophetic moment
+
+**Scripture:** Genesis 2; Genesis 3; Genesis 4–11 (Cain and Abel, Noah, Tower of Babel); Genesis 10 (Table of Nations); Genesis 12–50 (patriarchs, Jacob, Joseph); Leviticus 13; Numbers 12; Joshua 24; 1 Samuel; Elijah and Elisha (1 Kings/2 Kings context); Jeremiah; Zechariah; 1 Corinthians 15
+
+**Concepts:** regulative principle of worship; priestly time; kingly time; prophetic time; co-ruling; wrestling; tribe/land/empire; Eden, Havilah, and Babel motifs; manna as daily provision; the threefold pattern of God as Father, Son, and Holy Spirit in history; ecclesial/historical stages (church as priestly/time; empire as prophetic expansion)
+
+**Summary:** James Jordan presents a historical-structural reading of the Bible organized around three successive orders—priestly worship (the central, rule-governed worship in Eden and the biblical priesthood), kingly governance (the rise of patriarchs and later kings who wrestle for and rule over peoples and lands), and prophetic guidance (the prophets who intercede and extend God’s rule to the nations). This pattern replays through Scripture from the Garden to the land, through Babel and the patriarchs, to Moses, the Judges, and the kings, then to Elijah/Elisha and the exile, and finally to the post-exilic synagogue and the NT era, culminating in 1 Corinthians 15’s eschatological vision. The talk emphasizes holistic reading—cosmically, musically, and historically—over disjointed rule-following, and argues that the regulative worship stance in the church is a necessary but not sufficient feature of the broader priest-king-prophet cycle. The Holy Spirit now operates as the primary driver of global expansion of the kingdom, while the Father remains the ultimate Lord and the Son’s kingship and wresting role shape how we respond to God’s unfolding plan.

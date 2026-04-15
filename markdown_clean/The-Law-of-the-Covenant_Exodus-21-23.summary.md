@@ -1,0 +1,15 @@
+---
+source: The-Law-of-the-Covenant_Exodus-21-23.md
+type: book
+---
+**Topic:** The Law of the Covenant as the organizing framework of Scripture and its application across covenants and ages.
+
+**Thesis:** The Sinai ordinances are not a novel civil code but a republication of the pre-Fall Adamic Covenant, designed to govern all of life under a covenantal order; while the New Covenant fulfills and reinterprets ceremonial forms, the Law of the Covenant remains the governing grammar for Christian civilization, applied through the church and pursued via gradual, non-violent cultural reform funded by a Melchizedekian tithe.
+
+**Key Themes:** covenant continuity, two tables of the Law, Old Covenant vs New Covenant, Old Creation vs New Creation, typology and redemptive-historical hermeneutic, oppression/deliverance pattern, substitutionary atonement, kinsman-redeemer, cities of refuge, sanctuary, tithe and worship, education, sphere sovereignty, theocracy, office-bearers, Zipporah and proleptic Passover, restitution (four- and five-fold)
+
+**Scripture:** Exodus 21-23; Hebrews 7-11; Romans 5:12-14; James 2:10; 1 Peter 2:25; Matthew 5:17; Luke 22:15-20; John 6:53-58; Genesis 2-3; Deuteronomy 6-11; Leviticus 11-24
+
+**Concepts:** Law of the Covenant; two tables of the Law; Old Covenant vs New Covenant; Old Creation vs New Creation; circumcision (adoption, dominion, glorification/justification/sanctification); oppression/deliverance pattern; livelihood symbolism; clean/unclean bipolarity; substitutionary atonement; kinsman-redeemer; cities of refuge; sanctuary/tabernacle; shoterim (deacons); Melchizedekian tithe; Levitical tithe; Love-Feast; covenantal typology; sphere sovereignty; office-bearer; Theocracy; third-day/third-year typology; Zipporah’s circumcision; proleptic Passover; restitution (four-fold, five-fold)
+
+**Summary:** Jordan presents the Law of the Covenant as the covenantal grammar that shapes Israel’s life—civil, ceremonial, and moral—rooted in the Adamic Covenant and republished at Sinai to govern all creation. He argues that the Sinai ordinances articulate a universal moral order while their ceremonial forms point to Christ, so that the New Covenant fulfills their typological logic without abolishing the covenantal framework. The book traces how covenant life unfolds across Old Creation and New Creation, emphasizing worship, education, and magistracy under a theocratic ethic, financed by a Melchizedekian tithe administered by the church. Through typology—including Zipporah’s blood, proleptic Passover, and marriage imagery—Jordan interlinks substitutionary atonement, sanctuary, and restitution patterns (four- and five-fold) as justice within power structures. In sum, the Law of the Covenant furnishes a holistic scriptural order for pursuing gradual, covenantal transformation of civilization under Christ, with the church serving as steward of worship, education, and civil counsel.

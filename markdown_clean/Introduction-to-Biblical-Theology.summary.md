@@ -1,0 +1,15 @@
+---
+source: Introduction-to-Biblical-Theology.md
+type: book
+---
+**Topic:** Biblical Theology as the study of Scripture's internal covenantal development through three progressive phases of human maturation (priest, king, prophet) grounded in the eternal trinitarian covenant.
+
+**Thesis:** Biblical Theology traces God's self-revelation through Scripture's own symbolic and covenantal language, demonstrating how humanity matures through three divinely-ordained phases—priestly childhood (obedience to law), kingly adulthood (wisdom in rule), and prophetic elderhood (counsel in God's council)—all grounded in the eternal Trinity and the Spirit's progressive sanctifying work across biblical history.
+
+**Key Themes:** Covenant as eternal living bond; Trinity as foundation for covenantal structure; covenantal maturation and progressive glorification; priest-king-prophet developmental phases; symbolic typology and transformation; sacrifice and servant-kingship; priestly obedience, kingly wisdom, prophetic mediation; faith-full obedience versus merit-earning; ritualistic microchronology; biblical symbolism and world models; deification/theosis; the Spirit's sanctifying work
+
+**Scripture:** Genesis 1-2, Exodus 4:22, Leviticus 10, 26, Deuteronomy 28, 30:14, 1 Kings 3, 8, Job, Psalm 82, 119, Isaiah-Malachi, Amos 3:7, 7:1-6, Malachi 2:7, Matthew 25, Galatians 4:1-7, Hebrews 3:1-5, 9:11-14, Colossians 1:16-17, Revelation 1:14, 3:21, 14:10, 22
+
+**Concepts:** Biblical vs. Ecclesiastical Theology; Covenant Theology; Literary Theology; Typology; Ritual Theology; symbolic furniture of creation; microchron (ritual as time-sequence encoding history); covenantal maturation; priestly obedience, kingly wisdom, prophetic counsel; deification/theosis; glorification as progressive process; Father-aspect/Son-aspect/Spirit-aspect; living bond; faith-full obedience; world models; symbolic geography and architecture
+
+**Summary:** Jordan establishes Biblical Theology as distinct from Ecclesiastical Theology, defining it as the study of Scripture's internal covenantal language and progressive development. The one eternal covenant—rooted in the Trinity's relational structure—governs all creation and humanity, maturing through three successive phases corresponding to priestly childhood (covenant obedience), kingly adulthood (covenant wisdom), and prophetic elderhood (covenant counsel in God's council). Covenantal Theology studies God's relational bonds; Literary Theology examines textual structure; Typology traces symbolic transformation of creation's "furniture" across covenantal eras; Ritual Theology understands worship as microchron encoding history and prophecy. The Spirit progressively sanctifies humanity from distance (Old Creation) through union with the Son (New Creation) toward final fellowship with the Father. Throughout, Jordan corrects common errors—including false merit-theology, improper conditional/unconditional dichotomies, and suzerainty-only covenant models—emphasizing instead that covenantal maturity requires faith-full obedience rather than merit-earning, reflecting God's own self-glorification through humility and exaltation.

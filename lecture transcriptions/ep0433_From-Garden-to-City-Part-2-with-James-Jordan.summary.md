@@ -1,0 +1,15 @@
+---
+source: ep0433_From-Garden-to-City-Part-2-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** The biblical progression from Garden to City and the theological implications for church, worship, and culture
+
+**Thesis:** James Jordan argues that the city is a real, Spirit-formed center of God’s renewed creation, not a mere symbol; moving from the Adamic land to the city involves a shift to a holy, diversified, economically interdependent social order where foreigners are integrated, labor is specialized, and languages multiply under the New Covenant. The Jubilee-driven push toward the city, the rise of a money economy, and the universal holiness of the New Covenant together reshape how worship, culture, and governance unfold in God’s city.
+
+**Key Themes:** Garden to City, elementary principles, Levitical cities, holiness of the city, division of labor, money economy, exchange / mutual service, polyglot languages, tongues and translation, Jubilee law, boundary markers, foreigners in the city, Jerusalem without walls, ark imagery, New Covenant city, gifts of the Spirit, liberal education, high culture vs folk arts
+
+**Scripture:** Genesis (Adam and animals; Tower of Babel), Leviticus 1, Numbers 35, Zechariah 2, Acts 2, Acts 27, Daniel, Revelation, 1 Corinthians 12-14
+
+**Concepts:** elementary principles (ABC’s), first world / Adamic world, Isha (wife of Yahweh), holy square, second order of reality, ark (Jerusalem without walls), Jerusalem without walls, mutual service / one anothering, servant capitalism, money economy, polyglot (many languages), tongues / translation, Jubilee law, boundary marks, liberal education
+
+**Summary:** James Jordan frames the city as a present, Spirit-formed reality rather than a symbolic dream, insisting that biblical history moves from the land and its “elementary principles” to a holy city where people live with diverse gifts, economies, and languages. He uses the Levitical cities (Numbers 35) and the concept of a holy square to explain how space becomes progressively more sacred, with the land giving way to an urban, boundary-enriched life where labor is specialized and exchange—especially money-based exchange—replaces simple barter. The rise of a polyglot city is tied to the Pentecost narrative, the translation of Scripture, and the gift of tongues, which Jordan reads as the Spirit-enabled transformation of all languages within the New Covenant city. The Jubilee law and the movement of people toward the city are presented as divinely designed dynamics that push culture toward urban centers, where foreigners settle and form a cosmopolitan, high-culture, gospel-centered metropolis that embodies the New Covenant’s universal holiness. Ultimately, the city becomes the arena in which God’s people renew worship, social order, and civilization, turning the world into an ark-like, global city governed by mutual service and the Spirit's gifts.

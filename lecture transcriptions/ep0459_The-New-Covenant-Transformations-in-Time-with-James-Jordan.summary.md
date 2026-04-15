@@ -1,0 +1,15 @@
+---
+source: ep0459_The-New-Covenant-Transformations-in-Time-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** The New Covenant and the ongoing, time-transformed progression of covenants in creation and redemption (James Jordan’s covenant-theology lecture).
+
+**Thesis:** Covenants are not static contracts but dynamic, time-bound transformations authored by the Triune God; each day of creation and each historical phase introduces a new covenant that expands glory and alters relationships, culminating in the New Covenant enacted by the second Adam through the Incarnation, with resurrection understood as progressive glorification rather than mere revivification.
+
+**Key Themes:** covenant theology, Trinity and mutual glorification, analogy and eminence, time as covenantal progression, creation as successive covenants, death and resurrection in time, bread-to-wine and priest-to-king transitions, remnant and restoration, the second Adam, maturation and holy war, vindication and purification in resurrection.
+
+**Scripture:** Genesis 1 (evening/morning, day progression, light/good), Genesis 1:29 (food given to humanity), Genesis 2 (humans, deep sleep tardemah, Eve’s creation), Genesis 3 (death, expulsion from the garden), Genesis 9:20–21 (Noah and wine), Leviticus 13 (ceremonial impurity/cleansing), 1 Kings 3 (two harlots and wisdom), 1 Corinthians 11:7 (woman as the glory of man), Galatians 4:1–7 (growth from children to sons), Hebrews 5–6 (milk to meat), Jeremiah 31:31–34 (new covenant/remnant/restoration), Acts 7:55–56 (Jesus standing in Stephen’s vision).
+
+**Concepts:** New Covenant; covenant theology; analogy and eminence; personal-structural bond; Trinity (mutual glorification, Spirit as matchmaker); three elements of a covenant (particular persons, bond, structure); garden vs. field; bread to wine; priest to king; maturation from milk to meat; holy war; remnant and restoration; second Adam; resurrection as glorification, vindication, and purification; tardemah (deep sleep); dominion and wisdom; vindication against false charges.
+
+**Summary:** James Jordan argues that covenants are ongoing, time-bound transformations produced by the Triune God, with each day of creation and each era of redemption introducing new covenantal relationships and increased glory. He frames the creation week as a pattern of death and resurrection in time, where each day introduces new covenantal relationships and greater light, ultimately connected to the Spirit’s ongoing work. The progression moves from garden to field, from bread to wine, and from priestly to kingly functions, culminating in the New Covenant realized in the incarnate Son (the second Adam) and the church’s remnant, with resurrection understood as progressive glorification, vindication, and cleansing rather than mere revival. New covenants, he contends, recur throughout history (daily life, marriage, culture, exile/restoration), and the ultimate aim is the full consummation of creation in Christ. He also emphasizes maturation and holy war as central biblical themes, illustrating how wisdom and prophetic leadership move history toward the final covenant.

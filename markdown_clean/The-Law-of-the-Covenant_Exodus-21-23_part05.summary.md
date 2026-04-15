@@ -1,0 +1,16 @@
+---
+source: The-Law-of-the-Covenant_Exodus-21-23.md
+type: book_chunk
+part: Part 5 of 7
+---
+**Topic:** Covenant theology and Christian Reconstruction in Exodus 23:20-33, Old/New Covenant, and tithe-based social reformation
+
+**Thesis:** James B. Jordan argues that biblical law is to be understood as a unified Law of the Covenant, unfolding through Old and New Covenant paradigms, with Christians living in the New Covenant within the Old Creation and pursuing gradual social conquest funded by a Melchizedekian tithe administered by the church (elders of the gate); this program emphasizes worship, education, and civic order as the foundation for cultural transformation.
+
+**Key Themes:** Christian conquest, gradualism, Old Covenant vs New Covenant, Old Creation vs New Creation, Melchizedekian tithe, Levitical tithe, elders of the gate, church/state advisory role, worship and liturgy, education, sphere sovereignty critique, civil magistrate, ecclesiastical specialists, love-feast, biblical typology, covenantal typology
+
+**Scripture:** Exodus 23:20-33, Leviticus 26, Deuteronomy 28, Judges 1-2, Exodus 32, Matthew 13:24ff, Genesis 14:18-20, Hebrews 7, 1 Corinthians 16:2, John 6:53-58, Luke 22:15-20, Psalm 110, 2 Samuel 7, 1 Chronicles, 2 Chronicles, Deuteronomy 6-11, Leviticus 11-24, Numbers 18
+
+**Concepts:** Angel of the Lord, Captain of the Lord’s hosts, pillar-chariot, Old Covenant, New Covenant, Old Creation, New Creation, Melchizedekal tithe, Levitical tithe, third-day/third-year pattern, elders of the gate, sphere sovereignty, church as Levites, Love-Feast, worship-centered civilization, Law of the Covenant, covenantal mode of life, civil reconstruction, paradocuments of typology
+
+**Summary:** The conclusion to the Exodus 23:20-33 study presents a program of Christian conquest grounded in a covenantal hermeneutic, urging gradual cultural influence rather than violent takeover, and highlighting the Torah as a progressive pointer toward the New Covenant fulfilled in the resurrection. Jordan argues that believers live in the New Covenant but remain in the Old Creation, performing Old Covenant tasks while the Holy Spirit overlays the New Covenant in history, a pattern he maps as a third-day/third-year cadence. In Appendices B and C he develops a typological framework where the Melchizedekian tithe undergirds the fully established New Covenant, with the Levitical tithe functioning as its Mosaic extension; the tithe is to fund ecclesial ministries, education, worship, and public counsel to the state, administered by the elders of the gate (local church) and, in times of apostasy, possibly by faithful parachurch bodies. He also lays out a practical scheme for applying tithe principles to modern economy, education, medicine, law, and worship, always subordinating civil and ecclesial life to the Word and stressing that social renewal rests on reforming worship and training a professional class of theologians and legal experts. Throughout, Jordan locates the Christian reconstruction project within a covenantal, typological reading of Scripture, where the central aim is the restoration of civilization through faithful adherence to the Word as mediated by the church and its governance.

@@ -1,0 +1,15 @@
+---
+source: ep0015_A-Branch-from-Jesse.txt
+type: lecture
+---
+**Topic:** Advent lectionary interpretation of Isaiah 7–11, Romans 1, and Matthew 1, focusing on Emmanuel, the axe at the root, and the branch from the stump of Jesse
+
+**Thesis:** God’s judgment on Israel proceeds by pruning to the roots, yetHe will raise up a Spirit-filled branch from Jesse to restore Davidic rule and renew creation; Advent thus points to both the incarnation and the coming renewal through Christ, culminating in resurrection and universal knowledge of the Lord.
+
+**Key Themes:** Advent, Emmanuel, stump of Jesse, branch of Jesse, Spirit (sevenfold), judgment and pruning, repentence, Davidic king, righteousness and justice, knowledge of the Lord, Eden-restoration (wolf and lamb), Jew–Gentile reconciliation, incarnation and resurrection, deforestation imagery (Assyria/Babylon/Rome)
+
+**Scripture:** Isaiah 7:14; Isaiah 10; Isaiah 11:1–10; Romans 1:1–7; Matthew 1:18–25; Matthew 3:10; Psalm 24
+
+**Concepts:** Emmanuel, Alma vs. Parthenos (virgin birth discussion), branch from the stump of Jesse, Spirit-anointed king, sevenfold Spirit, righteousness and justice as belt, knowledge of the Lord, “gates/doors” as future hope, pruning to roots, kingdom of heaven, obedience of faith, reconciliation of Jews and Gentiles, Eden imagery
+
+**Summary:** The discussion frames Advent readings around Isaiah’s sequence of threats to Judah (Aram, Israel, Assyria, Babylon) and the sign of the virgin birth as Emmanuel, both as assurance and as a sign that initiates a search for the coming deliverer. The sign is argued to be double-edged, pointing to a near fulfillment in Hezekiah or Isaiah’s son, while ultimately directing attention to the coming Messiah, Jesus, who is the true Emmanuel. The imagery of the axe—drawn against Israel and then aimed at the root of the tree—maps onto John the Baptist’s warning that the kingdom requires repentance and that judgment begins at the root, culminating in crucifixion and resurrection. Isaiah 11 then prophesies a Spirit-filled branch from the stump of Jesse, equipped with wisdom, counsel, and righteousness, who will restore creation (“wolf with lamb,” knowledge of the Lord filling the earth) and gather the dispersed. Jesus’ birth is thus presented as the fulfilled sign of Davidic restoration and the beginning of a renewed order, while the pruning that precedes it points to a ongoing process of transformation for God’s people, culminating in resurrection and the knowledge of the Lord spreading to all nations. The conversation ties Advent to Romans’ gospel (Son of David, obedience of faith among the Gentiles) and Psalm 24’s kingship imagery, reinforcing the vision of a king who brings justice and peace, and of believers being pruned to fruitful life through the Spirit.

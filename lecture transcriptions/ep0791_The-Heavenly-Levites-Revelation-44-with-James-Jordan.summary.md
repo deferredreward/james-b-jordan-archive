@@ -1,0 +1,15 @@
+---
+source: ep0791_The-Heavenly-Levites-Revelation-44-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Revelation 4 throne room interpreted through Genesis creation and tabernacle symbolism
+
+**Thesis:** James B. Jordan argues that the heavenly throne room in Revelation 4 mirrors the original structure of creation described in Genesis 1, with the four living creatures (ox, lion, eagle, man) and the corresponding furniture (altar, throne, table, lamp) forming the fundamental order. He further contends that the old creation ends with AD 70 and that the presence of humanity in heaven is secured through the restoration of a table of showbread via the harvest (the 144,000) and the Lamb, signaling the transition to a new covenant ruled by humans.
+
+**Key Themes:** Revelation 4 throne room, four living creatures/faces, Genesis 1 creation, tabernacle/temple symbolism, altar-throne-table-lamp correspondence, old creation vs. new creation, Levi/24 elders, emerald rainbow, heavenly tabernacle, table of showbread in heaven, harvest of the 144,000, angels vs. humans, the Lamb and the restoration of humanity in heaven, constellations and zodiac symbolism
+
+**Scripture:** Genesis 1:1-5; Exodus 28; Exodus 32; Numbers 3; Numbers 26; 1 Chronicles 24; Revelation 4; Revelation 5; Revelation 7; Revelation 14; Revelation 6:9; Hebrews 13:13
+
+**Concepts:** old creation / new creation, four living creatures (ox, lion, eagle, man), throne, lampstand, table of showbread, altar, ark of the covenant, mercy seat, emerald rainbow, Levites as guardians, 24 elders, cherubim, flaming sword, tongues of fire, harvest of the first fruits, 144,000, constellations as symbolic of the tribes
+
+**Summary:** The lecture presents Revelation 4 as a tightly structured image of creation itself, beginning with the four living creatures whose four faces correspond to the foundational elements of the world—light (eagle/lampstand), form (altar), fullness (man/table), and rule (lion/throne)—mirroring Genesis 1’s order. Jordan traces how the furniture around the throne expands this core structure, tying the lampstand to light, the table to fullness of life, the altar to shapeliness, and the throne to rule, all grounded in the creation of heavens, form, fullness, and darkness. He argues that the old creation ends with AD 70 and that the absence of a man in heaven is addressed by bringing in the table of showbread through the harvest (the 144,000) via Revelation 14, where the Lamb begins the procession of humanity into heaven. The 24 elders are read as Levites—emerald rainbow guardians—arranged in 24 groups to enact incense at the altar of incense, rotating in a symbolic yearly cycle that aligns with the human order and the seasons. Ultimately, Jordan posits that Revelation 4 sets up a transition from angelic judgment to human rulership in the new covenant, with the Holy Spirit’s tongues of fire and the “flaming sword” signaling the empowerment of believers to govern the new creation.

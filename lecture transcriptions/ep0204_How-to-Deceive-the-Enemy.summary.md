@@ -1,0 +1,15 @@
+---
+source: ep0204_How-to-Deceive-the-Enemy.txt
+type: lecture
+---
+**Topic:** Genesis 27: Jacob’s deception to secure the covenant and the covenant’s death-and-resurrection dynamic in James Jordan’s reading
+
+**Thesis:** In Genesis 27, Rebekah and Jacob deceive Isaac to preserve the covenant lineage for Jacob against Isaac’s appetite-driven plan to bless Esau; this episode exposes Isaac’s sin and anticipates the true Abrahamic blessing to come later in Genesis 28, revealing the death and resurrection of the Abrahamic covenant.
+
+**Key Themes:** covenant preservation, deception in service of the covenant, Rebekah as mother of the seed, ear vs. eye (hearing as the primary discernment), sacrificial ritual imagery (meal, wine, kiss), birthright and blessing, death and resurrection of the covenant, Nimrod/gibbor motif, queen mother (gibirah) influence, true vs. shadow blessing
+
+**Scripture:** Genesis 27:18–29; Genesis 25:23–25; Genesis 28:1–9; Genesis 49 (blessing narrative); Genesis 12:3; Numbers 15 (sacrificial imagery); Genesis 3 (the “two foods” motif); Genesis 27 (voice vs. appearance); Deuteronomy 6–8 (covenant/land imagery referenced in discussion)
+
+**Concepts:** Abrahamic Covenant, birthright, firstborn, gibbor (great man/Mighty One), Nimrod, queen mother (gibirah), Bethel (house of God) vs. Babel concepts, death and resurrection of the covenant, just lie in wartime/context of deceiving the enemy, ear as primary sense vs. eye, sacrificial imagery (meal, wine, kiss)
+
+**Summary:** James Jordan reads Genesis 27 as a dramatic crisis where Rebekah providentially intervenes to ensure the covenant passes to Jacob rather than being squandered by Isaac’s appetite and loyalty to Esau. Isaac, depicted as a righteous man corrupted by the “food of Esau,” ends up attempting to subvert the covenant, and Rebekah’s determination to preserve the seed shows her as “the mother of the seed” and agent of covenant renewal—even offering her life for the covenant’s sake. Jacob’s bold deception is framed as a righteous response to an evil act by the tyrant Isaac, and the text foregrounds the ear (not the eye) as the true means of discernment, since Isaac trusts his senses (smell, touch) while ignoring God’s word. The blessing Isaac pronounces contains agricultural and tribal dominion imagery that, while initially seeming to pass the Abrahamic blessing, is ultimately revealed to be a shadow of the true blessing that will be fully realized only in Genesis 28 with El Shaddai’s covenant blessing; thus the episode is read as a death and resurrection of the Abrahamic covenant. A Nimrod/gibbor motif and related royal language (be a great one over your brothers) situate Jacob within a larger biblical theme of true vs. counterfeit kingship and the eventual tower/Beth-El dynamic, pointing toward the true house of God and the true blessing to come.

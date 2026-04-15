@@ -1,0 +1,16 @@
+---
+source: 2007_12_06_the-case-against-western-civilization-parts-1-7.md
+type: newsletter
+date: 2007-12-06
+---
+**Topic:** A critical diagnosis of Western Civilization and a program to build a Bible-centered alternative through biblical worship and education
+
+**Thesis:** Western Civilization is effectively over due to its pagan-Christian synthesis; Christians should reject attempts to restore it and instead lay new foundations for a Biblical culture rooted in worship, Scripture, and free labor, with education reformed around liturgical church life rather than Greco-Roman philology.
+
+**Key Themes:** collapse of Western Civilization, Enoch Factor, Nephilim Factor, city of Cain vs city of God, garden/church paradigm, learning technique from pagans but not philosophy, critique of Greco-Roman philosophy in Christendom, church as foundation of civilization, liturgical-based Christian education, critique of classical Christian education, biblical social order (land, trade, tariffs), hope for a future outside Western influence
+
+**Scripture:** Genesis 1:29; Genesis 4:8; Genesis 4:17; Genesis 4:23-24; Genesis 6:2-4; Genesis 6:3; Jude 14-15; Exodus 23:27-28; Deuteronomy 6:10-11; Leviticus 25; Matthew 25:31-46
+
+**Concepts:** Western Civilization, Enoch Factor, Nephilim Factor, Garden-Church, City of Cain / City of Enoch / City of God, Abrahams, Josiah, homo adorans vs homo sapiens, ekklesia (biblical church), classical Christian education, liturgical education, real bread and wine in the Lord’s Supper, Christ-centered civilization
+
+**Summary:** James B. Jordan argues that Western Civilization is a failed synthesis of Greco-Roman paganism with biblical religion and is now collapsing; Christians should not strive to restore it but instead lay foundations for a new, Bible-centered culture grounded in true worship and voluntary, God-honoring labor. He explains the Enoch Factor, whereby pagan city-cultures advance first, often providing technical advances while lacking true worship, and the Nephilim Factor, the peril of mixing believers with pagans and thereby corrupting culture. He contends that genuine social order and political philosophy must arise from biblical worship and submission to God, not from Greco-Roman philosophy or city-centered power; learning from pagans in technique is acceptable, but not adopting their philosophy or worship. The essay critiques the compromise of Christendom with classical pagan philosophy, condemns the modern Christian education model’s neglect of liturgy and worship, and proposes a program for laying new foundations: a robust church life with full Bible teaching, psalm-singing, and the Lord’s Supper as the spiritual center, as well as a reformation of Christian education anchored in liturgy, psalmody, and biblical social ethics (including free land ownership and opposition to tariffs). The piece ultimately calls for abandoning attempts to revive Western Civilization and for building a biblical, Church-centered civilization instead.

@@ -1,0 +1,15 @@
+---
+source: ep0867_The-Mystery-of-God-Part-2-Revelation-107-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** The mystery of the kingdom and its anti-mystery in Revelation, and their fulfillment around AD 70
+
+**Thesis:** The mystery of God is the transfer and fullness of Christ’s reign over the cosmos, inaugurated at the ascension and completed in AD 70 with the destruction of Jerusalem and the establishment of the one body in Christ; accompanying this is the anti-mystery of lawlessness (the false church/Judaism) that is revealed and judged, with the mature gifts—Aaron’s rod (eldership), the Torah, and the manna—given to believers who have reached adulthood in Christ.
+
+**Key Themes:** mystery of the kingdom, anti-mystery of lawlessness, AD 70 judgment, unity of Jew and Gentile, tongues as language for the gospel, Aaron’s rod/eldership, Torah/law for governance, manna/life and power, maturity vs. childhood, temple/tabernacle imagery, completion of scripture, the one body in Christ
+
+**Scripture:** Revelation 10:7; Revelation 11:15; Romans 16:25-27; Colossians 1:25-27; John 1:14; Zechariah 5:5-11; 2 Thessalonians 2:3-9; Revelation 17:5-7; Galatians 4:21-31; Romans 11:25-26
+
+**Concepts:** mystery of God, mystery of the kingdom, anti-mystery, mystery of lawlessness, man of lawlessness, land beast/sea beast, Aaron’s rod (elder/overseer), knowledge of good and evil (maturity), Torah, manna, Emmanuel (God with us), incarnate tabernacle, one body in Christ, completion of the church and Scripture, tongues as translation of the word to all languages
+
+**Summary:** The lecture explains that the mystery of God is the transfer of the kingdom from Satan to the true Messiah and its full realization across the cosmos, a process inaugurated at the ascension and completed in AD 70 with the fall of Jerusalem and the rise of the fully formed church. This revelation goes hand in hand with the anti-mystery of lawlessness, the false church/Judaism, which is unleashed through the figure of the man of lawlessness and exposed in Revelation 17; yet the true mystery is reinforced by the gifts given to mature believers: Aaron’s rod (eldership and governance), the Torah (law for ruling justly), and the manna (life and power). The tongues gift denotes the gospel’s reach to all nations, and the inclusive reconciliation of Jew and Gentile into one body in Christ, as shown in Romans 16 and Colossians 1. The completion of the mystery is tied to the finished church, the completed Scriptures, and the final harvest of Israel, with AD 70 serving as the decisive turning point where the kingdom’s fullness is openly realized. All of this is framed within a deep use of temple/tabernacle imagery and the reality that believers now have direct access to the heavenly throne room through Emmanuel, the incarnate tabernacle.

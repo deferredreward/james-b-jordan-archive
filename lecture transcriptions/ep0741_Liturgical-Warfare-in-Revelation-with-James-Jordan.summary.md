@@ -1,0 +1,15 @@
+---
+source: ep0741_Liturgical-Warfare-in-Revelation-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Revelation as a liturgical warfare framework, viewing the book as a worship service that empowers the church to influence history.
+
+**Thesis:** James Jordan argues that Revelation is best understood as a liturgical, worship-centered warfare where the church, through prayer, preaching, and sacramental rites on the Lord's Day, wields God-given authority to contend with the world and effect history; the battles depicted are primarily spiritual and ecclesial, not merely political or military. This liturgical perspective explains the book’s structure, imagery, and ultimate aim of renewing the covenant people through worship.
+
+**Key Themes:** liturgical warfare, Lord's Day worship, worship service structure (call to worship, inspection, reading/preaching, offertory, chalices, marriage supper), procession of the Word, antiphonal/responsorial worship, sacraments and judgment, church’s authority to disciple the nations, imagery of armies as church warfare, creation pattern and Israel’s festival cycle, New Jerusalem from Babylonian spoils, binding of Satan, millennium.
+
+**Scripture:** Revelation 1:1-9; Revelation 4-5; Revelation 7; Revelation 8-9; Revelation 9:13-21; Revelation 14:13-20; Revelation 19:9; Revelation 19:17-18; Revelation 18; 1 Corinthians 11:29-30; Numbers 10:3-4; Leviticus 23:3; Exodus 19; Zephaniah; Genesis 1 (seven days); Ephesians 6; Matthew 28:18-20; Acts 1 (context for mission and worship)
+
+**Concepts:** liturgical warfare; Lord's Day / Day of the Lord; procession of the Word; introit; gradual; curiae (litany); offertory; antiphonal and responsorial worship; Te Deum / Gloria; golden altar angel; four horns of the altar; twenty-four elders; the keys of the kingdom; binding of Satan; marriage supper of the Lamb; New Jerusalem from Babylon; decreation/recreation pattern; interpretation of Revelation as worship and prayer-driven change; the Spirit and the Bride say, Come.
+
+**Summary:** James Jordan presents Revelation as a worship-centered drama of liturgical warfare, set on the Lord's Day, where the church moves through a structured worship service—call to worship, inspection of the churches, opening of the Word, preaching, offertory, the Lord’s Supper, and the ascending for mission. He argues the book’s battles are primarily spiritual, enacted through prayer and worship rather than conventional politics or warfare, with imagery often representing the church’s activity against the world (and sometimes the church itself) within a covenantal framework. The liturgical sequence mirrors creation and Israel’s festival pattern, culminating in the marriage supper of the Lamb and the gathering of God’s people to receive and extend His reign, ultimately bringing forth the new heavens and new Jerusalem from the defeated, symbolically destroyed old Jerusalem. In this view, worship has real power to bind Satan, change history, and equip the church to disciple the nations, with a carefully ordered, historically embedded liturgical form that includes postures, music, and antiphonal, participatory elements.

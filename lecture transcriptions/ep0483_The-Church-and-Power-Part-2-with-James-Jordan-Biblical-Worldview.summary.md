@@ -1,0 +1,15 @@
+---
+source: ep0483_The-Church-and-Power-Part-2-with-James-Jordan-Biblical-Worldview.txt
+type: lecture
+---
+**Topic:** The twofold structure of church authority (order and jurisdiction) and its implications for church life, membership, adjudication, and worship in a Reformed framework.
+
+**Thesis:** James B. Jordan argues that the church exercises two distinct powers—order (held by all Christians, including elders) and jurisdiction (exercised collectively by the elders)—which together govern membership, discipline, adjudication, and the appointment of liturgical and fellowship occasions, with worship arranged in an orderly, biblically guided pattern. This framework requires careful distinctions, proper due process, and a balance between primary (Lord’s Day) and secondary meetings, all rooted in Scripture and historic practice.
+
+**Key Themes:** church power, power of order, power of jurisdiction, elders, membership, excommunication, church courts, adjudication, liturgical form, liturgical occasions, koinoneal/fellowship occasions, diaconal occasions, primary vs secondary meetings, regulative principle, attendance, informal power structures, third-day pattern.
+
+**Scripture:** 1 Corinthians 6, Deuteronomy 19, 1 Timothy 5:19, Hebrews 10, 1 Corinthians 14:40, Numbers 19, Numbers 10:3, Judges 5, Revelation 20.
+
+**Concepts:** power of order, power of jurisdiction, joint power, church membership by baptism and church government, excommunication, church court, two or three witnesses, liturgical form, liturgical occasions (primary Lord’s Day worship; secondary meetings), koinoneal (fellowship) occasions, diaconal (work/diaconal) occasions, ad hoc Christian court, regulative principle, in-group/out-group dynamics, third-day pattern.
+
+**Summary:** James Jordan outlines two kinds of church power: the power of order, which all Christians share (including special officers) and which governs everyday shepherding and gospel proclamation, and the power of jurisdiction, a joint, collective authority held by the elders to determine membership, adjudicate matters, appoint occasions, and set liturgical form. He argues that church adjudication requires safeguards (two or three witnesses; restrictions on elders’ charges) and notes the need for available appeal processes, including potential ad hoc courts when necessary. The discussion then shifts to how churches schedule worship and meetings, distinguishing primary Lord’s Day worship from secondary meetings (fellowship, festivals, fasts, and diaconal work days), with an emphasis on order, biblical patterning, and the potential pitfalls of excessive meetings. Finally, Jordan introduces the third-day/ midweek worship pattern (via Numbers 19 and related biblical typology) as a biblical basis for midweek gatherings, while stressing attendance and the high privilege of corporate worship as central to Christian life.

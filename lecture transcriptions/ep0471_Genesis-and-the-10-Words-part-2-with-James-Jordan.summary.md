@@ -1,0 +1,15 @@
+---
+source: ep0471_Genesis-and-the-10-Words-part-2-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** A proposed grid linking Genesis structure to the Ten Words (Decalogue) through an evening/morning generational dynamic.
+
+**Thesis:** James Jordan argues that Genesis can be read as seven sections corresponding to the first seven words of the Ten Words, using an evening-to-morning pattern where each generation confronts a specific problem tied to a commandment; renewal comes in the following generation, and the last three words are accounted for by three falls in Genesis (Gen 3, 4, 6), yielding a ten-part framework that illuminates mediators, worship, and the role of law in covenant history.
+
+**Key Themes:** Genesis structure, Ten Words, evening/morning pattern, generations (Adam → Sethites → Noah → Abraham), firmament mediation (Sethites), worship and mediators, Sabbath and kingship, covenant renewal, law and covetousness, Exodus/Deuteronomy, Joseph as prophet, mimetic rivalry.
+
+**Scripture:** Genesis 1–7 (seven days), Genesis 3, 4, 6 (falls; Sethites; firmament), Genesis 34–38 and 37 (Dinah, Joseph), Exodus 1–18 (Pharaoh, plagues, Passover, wilderness), Deuteronomy 6–11 (first commandment; covenant renewal), Deuteronomy 12–16 (second/third commandments; Sabbath; laws), Numbers 12 and 16 (Miriam/Korah), Romans 7 and Galatians (covetousness and law).
+
+**Concepts:** Ten Words (Decalogue), evening/morning in creation, firmament (Sethites) as mediators, gathered and obedient multitude, Sabbath rest, mediation and true worship, law as boundary, covetousness/mimesis, refugee law, circumcision, hero vs. prophet (Jacob vs. Joseph).
+
+**Summary:** The speaker presents Genesis as seven sections that map onto the first seven words of the Decalogue, using an evening-to-morning rhythm to show how each generation faces a particular sin associated with a commandment and then moves toward renewal in the next generation. He traces a trajectory from Adam through the Sethites and Noah, framing the Sethites as a mediating firmament between God and humanity, and connects this to Deuteronomy’s emphasis on mediators and worship, as well as the need for a gathered, obedient multitude beginning with Abraham. As the narrative progresses through Jacob and Joseph, the pattern of failure and the need for higher prophetic witness is emphasized, with the suggestion that the last three words of the Decalogue arise from three falls in Genesis (3, 4, 6) to yield ten words in total. He further argues that the giving of the law provokes covetousness and mimetic rivalry (as discussed by Paul in Romans 7 and Galatians), tying this to the Exodus/Deuteronomy framework of worship, law, and covenant renewal, and offering a reading of how true mediation, Sabbath, and gathered worship emerge through the narrative and laws.

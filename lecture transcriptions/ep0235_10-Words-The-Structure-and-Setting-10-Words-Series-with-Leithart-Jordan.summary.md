@@ -1,0 +1,15 @@
+---
+source: ep0235_10-Words-The-Structure-and-Setting-10-Words-Series-with-Leithart-Jordan.txt
+type: lecture
+---
+**Topic:** A discussion of the Sinai giving of the Ten Words, their structure, and Adam/Eve imagery in the Theopolis podcast
+
+**Thesis:** The Ten Words are a composite speech-act given to a corporate Adam at Sinai that inaugurates a new creation. They argue for a five-plus-five literary pattern, a shift from an Adamic to an Eve/bride form of covenant, and a nuanced two-table framework that reflects temple symbolism and Exodus–Deuteronomy differences.
+
+**Key Themes:** Sinai setting, corporate Adam, Eve formation, five-plus-five structure, two tables of the law, grammar and second masculine singular, creation motif and third-day references, Sabbath in Exodus vs Deuteronomy, coveting order and shift from masculine to feminine emphasis, Numbers and the daughters of Zelophehad, temple/tabernacle symbolism, Pentecost as new Sinai, covenant sequence, orthodox vs Lutheran numbering debates, chiastic structure of the commandments
+
+**Scripture:** Exodus 19:1; Exodus 19:15-16; Exodus 20; Deuteronomy 5; Genesis 1 (creation by speech / “And God said”); Numbers 1-4 (census) and Numbers 27 (daughters of Zelophehad); Acts 2 (Pentecost)
+
+**Concepts:** Ten Words, Adamic vs Eve covenant, five plus five, two tables of the law, second masculine singular, grammar of Hebrew imperatives, chiasis, motive clauses, graven image vs image, tabernacle/temple symbolism, “new creation” motif, Pentecost as Sinai re-enactment, covenant sequence (Klein), Exodus vs Deuteronomy textual shifts, inheritance of daughters
+
+**Summary:** The hosts treat the Ten Words as a multifaceted speech-act delivered to a corporate Adam at Sinai, framing it as a new creation moment that resonates with Genesis 1 and is echoed in Pentecost and temple imagery. They defend a five-plus-five literary pattern and argue for a two-table framework while acknowledging debates over how to count the commandments and whether coveting and graven images should be separate or linked. They emphasize a shift from an Adamic to an Eve/bride form of covenant, suggesting the Tabernacle/Numbers narrative as a locus for Eve’s formation, and they examine Hebrew grammar (second masculine singular) and Exodus–Deuteronomy differences (Sabbath grounding, coveting order) to illuminate the text’s architecture. They connect the temple furnishings and liturgical motifs (bread, light, water) to a broader reading of the law’s influence beyond Israel to the nations, while also acknowledging ongoing debates about the distribution of the ten words between two tablets. The discussion concludes by asserting a five-plus-five chiastic structure and inviting further exploration of how Eve’s formation and covenant form emerge within Israel’s story.

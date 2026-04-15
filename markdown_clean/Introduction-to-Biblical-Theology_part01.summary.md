@@ -1,0 +1,16 @@
+---
+source: Introduction-to-Biblical-Theology.md
+type: book_chunk
+part: Part 1 of 1
+---
+**Topic:** Introduction to Biblical Theology as a distinct theological discipline focused on Scripture's internal language, categories, and symbolic structures.
+
+**Thesis:** Biblical Theology—encompassing Covenant Theology, Literary Theology, Typology, and Ritual Theology—presents God's self-revelation through Scripture's own terms and traces humanity's progressive covenantal maturation through three phases (childhood/priesthood, adulthood/kingship, full maturity/prophethood), with all theological development ultimately grounded in the eternal trinitarian covenant and the Spirit's sanctifying work across biblical history.
+
+**Key Themes:** Covenant as eternal personal-structural bond of life; Trinity as foundation for all reality; covenantal maturation and progressive glorification; priest-king-prophet as developmental phases; symbolic typology across covenantal eras; sacrifice and servant-kingship; merit versus maturity; Father-Son-Spirit distribution across covenant phases; biblical symbolism and world models; ritual as microchron of history
+
+**Scripture:** Genesis 1-2, Exodus 4:22, Leviticus 10, 26, Deuteronomy 28, 30:14, 1 Kings 3, 8, Job, Psalm 82, 119, Isaiah-Malachi (prophetic literature), Amos 3:7, 7:1-6, Malachi 2:7, Matthew 25, Galatians 4:1-7, Hebrews 3:1-5, 9:11-14, Colossians 1:16-17, Revelation 1:14, 3:21, 14:10, 22
+
+**Concepts:** Biblical vs. Ecclesiastical Theology; Covenant Theology; Literary Theology; Typology; Ritual Theology; symbolic furniture of creation; symbolic geography and architecture; covenantal phases (childhood, adulthood, full maturity); priestly obedience, kingly wisdom, prophetic council membership; deification/theosis; glorification as progressive process; microchron; world models; priestly service vs. kingly rule vs. prophetic mediation; living bond; merit versus maturity; Father-aspect/Son-aspect/Spirit-aspect of reality
+
+**Summary:** Jordan distinguishes Biblical Theology (studying Scripture's internal language and covenantal development) from Ecclesiastical Theology (how the Church applies biblical content through history, dogmatics, polemics, philosophy, and liturgy). The one eternal covenant—rooted in the Trinity's internal relational structure—extends to creation and humanity, maturing through three phases corresponding to priest (childhood, obedience to law), king (adulthood, wisdom in rule), and prophet (elderhood, counsel in God's council). This maturation reflects God's eternal self-glorification through humility and exaltation. Covenantal theology studies God's relationships; literary theology examines textual structure; typology traces symbolic transformation of creation's "furniture" across covenants; ritual theology understands worship as microchron (time-sequence encoding history and prophecy). The Spirit effects this maturation, progressively bringing humanity from distance (Old Creation) through union with the Son (New Creation) toward final fellowship with the Father. Jordan corrects errors regarding conditional/unconditional covenants, merit theology, suzerainty-only models, and the false "covenant of works" dichotomy, emphasizing maturation and faith-full obedience rather than merit-earning.

@@ -1,0 +1,15 @@
+---
+source: ep0742_Author-Date-and-Audience-of-Revelation-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Preterist interpretation of Revelation: author, dating, audience, and the Jerusalem destruction as the end of the old creation
+
+**Thesis:** James Jordan argues Revelation was given to John (the Apostle), written before AD 70, for the seven churches of Asia, and uses symbolic language to show the imminent destruction of Jerusalem as the end of the old creation; the book then teaches timeless lessons for the church by illustrating how God acts in history, with the new creation beginning through Pentecost and Christ’s heavenly enthronement.
+
+**Key Themes:** symbolic Revelation, near fulfillment, preterism, old creation vs new creation, destruction of Jerusalem as end of the old world, audience of seven churches in Asia, angels as revealers, “Babylon” as Jerusalem, persecution and martyrdom, 144,000, the temple/central sanctuary, Abel to Zechariah, times of the Gentiles, heavenly Jerusalem
+
+**Scripture:** Revelation 1:1; Revelation 22:7, 10, 12, 20; Matthew 24:34-36; Matthew 23:34-36; Matthew 23:37-39; Luke 21:20-24; Luke 21:24; Revelation 6:9-11; Revelation 11:8; Revelation 7:1-8; Revelation 14:1-5; Genesis 3; Abel to Zechariah (Matthew 23:35); Galatians (childhood vs. maturity); Hebrews 10:25; Hebrews 12:22-24; Hebrews 13:14; Zechariah 5 (the Ephah); Luke 24; Romans? (referenced conceptually)
+
+**Concepts:** preterist interpretation; near at hand; old creation vs new creation; overlap of ages (AD 30–70); angels as revealers; flaming sword and keys of the kingdom; central sanctuary / temple as world-center; Babylon/Sodom/Egypt as symbolic Jerusalem; 144,000 as Jewish witnesses; two witnesses; symbolic/readings in Revelation; Procrustean argument (rhetorical critique of forced readings); symbolic-then-literal hermeneutic; “the times of the Gentiles”; heavenly Jerusalem vs earthly Jerusalem
+
+**Summary:** James Jordan defends a preterist reading of Revelation, asserting the book was given to John the Apostle (through angelic mediation) and written for the seven churches of Asia, with the events depicted as near at hand and fulfilled by AD 70. He argues that the destruction of Jerusalem marks the end of the old creation, the overlap with the new creation beginning at Pentecost, and the transfer of sovereignty to the church, which now bears the kingdom’s keys. The author emphasizes that Revelation is symbolic rather than primarily predictive of a distant future, and he treats the city imagery (Babylon/Jerusalem) as a spiritual struggle between Israel’s old center and the rising new Jerusalem. The book is valuable for all ages as it teaches how God acts in history, how persecution and martyrdom culminate in divine judgment, and how the seven churches’ experiences illustrate enduring principles for the church today.

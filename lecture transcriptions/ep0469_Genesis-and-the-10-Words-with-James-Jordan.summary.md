@@ -1,0 +1,15 @@
+---
+source: ep0469_Genesis-and-the-10-Words-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Genesis and Exodus narrative structure (toledoth) and its relation to the Ten Words
+
+**Thesis:** The Genesis–Exodus narrative can be read as nine thematically linked blocks that anticipate the first nine Ten Commandments, with the toledoth formula organizing Genesis around a father–son generation framework; Jordan critiques the liberal “sources” thesis and argues for a unified, historically grounded reading that foregrounds creation, law, and the generation of new things.
+
+**Key Themes:** toledoth, generations, begetting, father–son theology, Genesis unity vs. documentary hypothesis, anticipation of the Ten Commandments, levirate law in Genesis 38, creation as death and resurrection/transfiguration, Yahweh vs. Elohim naming, Sabbath/kingship motifs, narrative generation across Genesis
+
+**Scripture:** Genesis 1:1–2:3; Genesis 2:4; Genesis 5:1; Genesis 6:9; Genesis 38 (levirate example); Genesis 10 (generations of Japheth/Ham/Shem); Genesis 11:27–25 (Terah); Genesis 12–50 (Abraham, Isaac, Jacob, Joseph); Genesis 13:10 (Goshen); Genesis 25:19–29 (Jacob and Esau); Genesis 49 (Jacob’s blessing/kingship motifs)
+
+**Concepts:** toledoth, yalad (generations/begettings), these are the generations of, generations/records/histories distinction, Levirate law (leveret marriage), Yahweh God vs Elohim, literary unity vs source-hypothesis, creation–death–resurrection pattern, seven_days/ten_sections, election and priestly line (Shem vs Joktanites)
+
+**Summary:** James Jordan argues that Genesis (and the early Exodus narrative) can be read as a sequence of nine linked narrative blocks that thematically anticipate the first nine Ten Commandments, with the ten toledoth sections arranged to echo a seven-day pattern of creation and generation. He defends a traditional, unified authorship against Carmichael’s liberal “deuteronomistic” backdated theory and Wiseman’s hypothesis, contending that the toledoth formula functions theologically to bind father–son relationships to the unfolding history of God’s people. The talk emphasizes that the word toledoth (generations) points to begetting and generation as a structural device, aligning biblical history with the pattern of creation, law, and the generation of new things, including the levirate example in Genesis 38 as an early hint of law-like thinking. He also links the narrative flow—from Adam through Noah, Shem, Terah, and Abraham to Jacob and Joseph—to themes of kingship, sabbath rest, and the multiplication of people and blessings, suggesting that the coming of the law is foreshadowed in Genesis and will be further developed in Exodus. Tomorrow’s session is promised to attempt to map these seven sections to the first seven commandments and to relate Exodus’ narrative to the Eighth and Ninth Commandments, extending the same structural reading.

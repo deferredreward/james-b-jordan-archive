@@ -1,0 +1,15 @@
+---
+source: ep0809_The-Black-and-Green-Horse-Rider-Revelation-65-8-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Revelation as the narrative of ending the Old Covenant and ushering in the New Covenant, with a pre-70 AD dating and Jerusalem-centered imagery
+
+**Thesis:** The book of Revelation functions as an internal, covenantal critique that ends the old creation (the Old Covenant era, mediated by angels and animal imagery) and inaugurates the new creation through Christ and the church; its signs (seals, trumpets, bowls) narrate a four-phase gospel progression—evangelism, division, decapitalization, and destruction of the old order—over a 40-year overlap (AD 30–70) rather than depicting events chiefly at the second coming after AD 70.
+
+**Key Themes:** Old Covenant vs New Covenant, Jerusalem as center, angels as mediators/judges vs. church as judge, four horsemen and gospel chronology, sacraments (bread, wine, oil) vs. sacrament administration, Asher/Levi symbolism, to the Jew first, Gentile mission, over-lapping ages (AD 30–70), covenantal eschatology, Joseph typology
+
+**Scripture:** Revelation 6 (seals and four riders), Ezekiel 4:16, Genesis 49:20, Deuteronomy 33:24, Luke 4, Acts, Hebrews, Matthew 24:7-11, Numbers 25 (Phinehas), 1 Samuel 15:33
+
+**Concepts:** Old Covenant mediated by angels through animal imagery; New Covenant person-to-person revelation (Jesus as Son of Man, then as church-centered judge); Lamb vs. Son of Man; four living creatures (lion, ox, man, eagle); Maranatha; sacraments and sub-sacraments (baptism, Lord’s Supper, laying on of hands, anointing with oil); the four horses as symbolic agents of gospel action; Asher sign (scales) and oil motif; Levitical judgment; the overlap period (40-year window) as a providential harvest
+
+**Summary:** James B. Jordan argues that Revelation should be read as an internal script signaling the end of the old creation and the onset of the new, with a strong emphasis on Jerusalem and the Old Covenant being judged and thus replaced by the church. The seals depict a progression beginning with the gospel going forth (white horse, Christ as King) and generating conflict (red horse) and sacramental reordering (black horse, bread/ wine/ oil), culminating in a Levitical, punitive judgment (green horse) against apostate Jews (while wine and oil symbolize new covenant blessings). The fourth seal introduces literal judgments (death and Hades) that begin with Israel and then expand outward, illustrating the 40-year overlap from AD 30 to 70, during which the gospel tests and purifies the people. Throughout, Jordan emphasizes internal biblical evidence over patristic dating, argues that angels function as mediators in the old covenant but the church will judge angels in the new covenant, and ties the imagery of Joseph (bread and cupbearer) and Levi to the sacramental economy and the shift from old to new. The overall pattern is evangelism, division, decapitalization of the old order, and eventual destruction of the old while the new remains blessed, with a closing vision of heaven opened and the saints vindicated.

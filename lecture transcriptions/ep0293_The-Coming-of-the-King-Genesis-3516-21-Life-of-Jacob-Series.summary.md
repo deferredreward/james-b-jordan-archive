@@ -1,0 +1,15 @@
+---
+source: ep0293_The-Coming-of-the-King-Genesis-3516-21-Life-of-Jacob-Series.txt
+type: lecture
+---
+**Topic:** Genesis 35:16-21 — Rachel’s death and Benjamin’s birth interpreted as a cue to kingship and gospel expansion in the Israelite narrative
+
+**Thesis:** James Jordan argues that Rachel’s death at the birth of Benjamin and the parallel strands in Genesis and Judges inaugurate a pattern where kings emerge from Benjamin and Bethlehem, signaling both a rising political kingship and the broader biblical arc of Israel dying (or being transformed) so the gospel can go to the world; the “on the way to Bethlehem” motif ties David, Saul, and the future Messiah into a single theological trajectory.
+
+**Key Themes:** birth and death as birth-points for kings, Bethlehem and Gibeah as ancestral birthplaces of kings, on the way to Bethlehem motif, typology of Rachel/Judah/Israel, kingly language (son of the right hand), cautionary view of kings and the bride, death/resurrection pattern in Judges and Ruth, Israel’s death to make way for the gospel
+
+**Scripture:** Genesis 35:16-21; Genesis 30:1; Genesis 30:22-24; Genesis 25:22-23 (parallel of twins in Rebekah); Genesis 3:16 (seed of the woman); Judges 19; Judges 21; Ruth; Revelation 12 (the travailing woman); AD 70 discussion
+
+**Concepts:** Ben-Oni (son of my affliction) vs. Benjamin (son of the right hand), Bethel, Ephrat/Bethlehem, Ramah, Gibeah, Levite, two D sections (biblical parallelism), pillar over a burial site, “kings will come from you,” Greater David, seed of the travailing woman, Israel dies to make way for the gospel, on-the-way-to-Bethlehem motif, Mary versus Rachel, oneness in Christ (Paul’s Gentile/Jew tension)
+
+**Summary:** Jordan reads Genesis 35:16-21 as a crucial hinge: Rachel births Benjamin as she dies, with the midwife affirming a son and Jacob renaming him, highlighting a dual significance—Benjamin as kingly heir and the continuation of the messianic line. He connects this to the earlier Rebecca/Jacob pattern and to the broader biblical arc where Bethlehem and nearby Gibeah become forward-looking loci for the later kings (Saul from Benjamin via Gibeah, David from Judah via Bethlehem) and where the birth of a king is tied to the death of the mother-figure, pointing forward to Israel’s death and the gospel going to the world. The discussion extends into Judges 19–21 and Ruth to illustrate a recurring pattern: cities associated with kingship and downfall (Gibeah, Bethlehem) produce both sin and salvation, destruction and resurrection, culminating in the rise of the king and the “Greater David” who fulfills the messianic promise. He argues that Rachel’s death on the way to Bethlehem foreshadows the necessity of Israel’s dying to bring forth the messianic seed, a motif echoed later in Mary and in New Testament transmission of the gospel beyond Israel. The episode culminates in a broader theological reading: kings emerge from these places, but true kingship requires a death-and-new-birth trajectory that enables the gospel to reach the nations.

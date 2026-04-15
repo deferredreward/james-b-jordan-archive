@@ -1,0 +1,15 @@
+---
+source: ep0814_Decreation-Revelation-612-14-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** The sixth seal of Revelation and the end of the old creation: cosmic unraveling, witnesses, and the transition to the new creation
+
+**Thesis:** Revelation 6:12-14 depicts the end of the old creation through a dramatic cosmic upheaval that is purposefully suspended for forty years until the Spirit and the church bear witness, after which Israel’s old order is replaced by Christ as mediator and the new creation begins symbolically (to be fulfilled physically at the end).
+
+**Key Themes:** sixth seal, end of the old creation, cosmic unraveling, two/three witnesses (Word, Spirit, Church), suspension of judgment for 40 years, old covenant vs new covenant, firmament as mediation, sun/moon/stars as signs, Jerusalem/Israel judgment, fig tree imagery, Pentecost as typology, replacement of constellations, symbolism vs physical reality, AD 70, new creation
+
+**Scripture:** Revelation 6:12-14; Revelation 6:12-17; Genesis 4:3; Numbers 16; Ezekiel 24; Zechariah 5; Matthew 24; Acts 2 (Pentecost); Psalm 19; Genesis 1; Daniel (70 weeks/chronology); Zechariah 5
+
+**Concepts:** end of the old creation, new creation, firmament/Heaven, the Word (Jesus) and the Holy Spirit as witnesses, three witnesses (Word, Spirit, Church), two witnesses principle, symbolism as ontology (design/essence) vs physical appearance, replacement of the old covenant with the new in Christ, the sign-figures of sun/moon/stars as rulers, fig tree imagery for Israel, mediation between God and man, AD 70 as limit of the old order
+
+**Summary:** Jordan reads Revelation 6 as the culmination of the old creation, shown through a triptych where the first panel declares Jerusalem’s destruction, the second delays judgment while the 144,000 are sealed, and the third anticipates a great multitude’s worship. He argues the six-seal sequence unfolds against a backdrop of cosmic symbolism—the sun, moon, stars, and firmament—representing rulers, signs, and the barrier between God and man, which are all peeled away as the old order ends and Christ becomes the sole mediator. The event is not merely physical but deeply symbolic: the collapse of the old covenant structure (firmament) and the reorientation of history around the person and work of Jesus, with the church, Spirit, and Christ as witnesses completing the “two witnesses” pattern that delays final judgment until the full number is called. The discussion connects Old Testament typology (Egypt plagues, Korah’s rebellion, Zechariah’s flying scroll) to New Testament fulfillment (Pentecost) and frames AD 70 as the climactic turning point, after which the new creation begins in symbol, with a future physical transformation anticipated at the return. He closes by contrasting the primacy of symbolic design over physical form and suggesting that the clocks of chronology no longer operate in the new creation, which completes only at the final consummation.

@@ -1,0 +1,15 @@
+---
+source: ep0797_Worship-in-Heaven-Revelation-46-10-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** An analysis of Revelation 4–5 throne-room imagery: seven spirits, a glass sea, and the four living creatures, and their significance for redemptive history and worship
+
+**Thesis:** James B. Jordan argues that Revelation 4–5 presents a structured, symbolic vision that frames the old-to-new creation arc, the Pentecost transformation of Israel, and heavenly worship; the sea of glass marks a barrier between heaven and earth pre-Pentecost that becomes the city walls after the new covenant, while the four living creatures symbolize stages of history (ox, lion, eagle, man) leading to the reign of the Son of Man, with worship conducted in an antiphonal pattern between the heavenly hosts.
+
+**Key Themes:** heavenly throne, sea of glass, seven spirits, four living creatures, eyes and judgment, Ezekiel comparison, old covenant vs new covenant, Pentecost, antiphonal worship, hermeneutics of symbolism, six-winged seraphim/cherubim, star imagery, 24 elders/archangels, liturgical structure
+
+**Scripture:** Revelation 4:1-11; Revelation 4:5; Revelation 4:6; Revelation 4:7-8; Revelation 5; Ezekiel 1; Ezekiel 1:18; Ezekiel 10:2; Revelation 15:2; Revelation 21:18-21
+
+**Concepts:** seven spirits of God; sea of glass like crystal; lampstands; eyes as judgment; hexapteruga (six-winged creatures); cherubim/seraphim; old creation vs. new creation; Pentecost; barrier vs. enclosure (glassy barrier becomes city walls); antiphonal worship; 24 elders as archangels; typology of animal faces (lion, ox/bull, man, eagle); interpretation vs literalism in visionary imagery
+
+**Summary:** Jordan reads Revelation 4–5 as a carefully structured heavenly liturgy that introduces the throne, the sevenfold Spirit, and a sea of glass, with the four living creatures watching and worshiping from the center of God’s throne. The creatures’ six wings and their four faces (lion, ox/bull, man, eagle) symbolize a historical progression from the old covenant through royal and prophetic eras toward the Son of Man, and he connects this to a broader history from the animal models of the old covenant to human fulfillment. He notes cross-textual echoes with Ezekiel and highlights how the barrier represented by the glass sea shifts in Revelation 21—from a barrier between heaven and earth to the enclosing walls of the heavenly city after the new covenant’s fullness, tied to Pentecost and the elimination of the old order. Worship in this unit is antiphonal: the living creatures lead with praise to the throne, followed by the 24 elders’ responsive worship, a pattern the lecturer uses to illustrate how worship should be creatively but biblically engaged rather than merely imitated. He also offers hermeneutical cautions about how literally to visualize these visions, emphasizing textual structure and rhythm, and he previews how the book’s subsequent sections (the book and the Lamb) will unfold from this throne-room setting.

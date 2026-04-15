@@ -1,0 +1,15 @@
+---
+source: ep0252_Jacob-Leaving-Laban-the-Exodus-Pattern-Life-of-Jacob-Series-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** The Exodus pattern in the Bible, using Jacob’s departure from Laban as a central example and tracing parallels to Israel’s exodus from Egypt and beyond.
+
+**Thesis:** James Jordan argues that Exodus is a pattern God uses to move his people from an old, lesser place to a new, better one, and that Jacob’s exodus from Laban embodies this pattern in miniature while prefiguring the broader exodus of Israel and, ultimately, the work of Christ and the church across Scripture.
+
+**Key Themes:** Exodus pattern, waters/baptism, wilderness/firmament, in-between places (Bethel, Shechem), head-and-body motif, spoils and covenant, divine appearances, Amalek tests, typology from Jacob to Israel to Jesus to the church, Bethlehem/Samuel/Judges as symbolic sites, prophetic progression through Genesis–Exodus–Judges–Samuel–Kings–Exile–New Testament.
+
+**Scripture:** Genesis 31:17-35; Genesis 32:1-32; Genesis 35:1-15; Genesis 28:10-22; Genesis 12-13; Genesis 15:18; Genesis 26; Genesis 34; Genesis 31:49; Exodus 14; Exodus 17; Exodus 1-2; Genesis 20:3-7; 1 Samuel 4-7; 2 Samuel 6:3-7; 1 Kings 19; Judges 19-21; Ruth 1-4; Luke 9:51; Acts 8:1; Genesis 14 (Melchizedek/Jerusalem); Rahab ( Joshua 2 ); 2 Samuel 5-6 (David/Ark); 1 Chronicles not needed.
+
+**Concepts:** Exodus pattern; baptism as exodus (water from above); firmament/wilderness; in-between places (Bethel, Shechem); head and body (leader goes first); spoils as covenant/theology of worship; Mizpah as boundary; divine appearances/warnings; Amalek motif; typology from patriarchs to Israel to Jesus to the church; Bethlehem as a symbolic site; teraphim; ark/covenant imagery; prophetic progression through biblical history.
+
+**Summary:** Jordan presents Exodus as a repeated divine movement from an old, less perfect place to a new, better one, with water and wilderness serving as key symbols. Jacob’s exodus from Paddan Aram to the land of Canaan—via Bethel and the in-between place of Shechem—illustrates this pattern, including interactions with a tyrant (Laban), divine appearances, and the transfer of covenantal blessing to a next generation. The pattern then expands outward: Abram’s call, Isaac in Philistia, Joseph’s journey, and the broader exodus from Egypt, all sharing motifs of spoils, divine intervention, boundary-formation (Mizpah), and tests from Amalek. Jordan traces how these motifs reappear in Israel’s history (Sinai, Peniel, Bethlehem, Judges, Samuel, and the Ark) and culminate in the climactic exodus of Jesus toward Jerusalem and the church’s exodus in Acts. The talk emphasizes that this is not only a narrative curiosity but a framework for reading Scripture, showing how Jacob’s experience foreshadows Israel’s, and how both point forward to Christ and the church.

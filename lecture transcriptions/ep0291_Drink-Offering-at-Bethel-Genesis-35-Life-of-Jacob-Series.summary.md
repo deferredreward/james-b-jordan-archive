@@ -1,0 +1,15 @@
+---
+source: ep0291_Drink-Offering-at-Bethel-Genesis-35-Life-of-Jacob-Series.txt
+type: lecture
+---
+**Topic:** Genesis 35 — God reaffirms the Abrahamic promises to Jacob (Israel) and inaugurates a royal/national dimension with Bethel’s pillar and oil/wine symbolism.
+
+**Thesis:** Genesis 35 marks a turning point where Jacob is renamed Israel and the promises expand from individual blessing to a future nation with kings; the Bethel pillar and offerings inaugurate a palace-theology in which Yahweh’s kingship governs the coming nation, foreshadowing the tabernacle and throne.
+
+**Key Themes:** Jacob to Israel, Abrahamic promises expanded (land, seed, name), El Shaddai vs. Yahweh, Bethel, pillar of stone, libations (oil and wine), nations and kings, near/far fulfilment, temple/palace imagery, nation formation and law, continuity from Abraham/Isaac to Moses and David.
+
+**Scripture:** Genesis 12:1-3; Genesis 28:10-22; Genesis 32:28; Genesis 34; Genesis 35:9-15; Genesis 35:12-15; Genesis 49:8-12; Hebrews 12:18-24 (general assembly / Sinai reference); Ezekiel 1 (chariot imagery); Acts 7 (God of the glory appeared to Abraham).
+
+**Concepts:** El Shaddai (God the Mighty One, giver of life and promises), Yahweh (the one who keeps the promises), Shaddai vs. Yahweh dynamic, Bethel (House of God), El of Bethel (mighty one of the house), pillar of stones, libation (wine) and oil (anointing), ladder/house-of-God symbolism, kahal vs. sabayoth (assembly vs. host), kingly symbolism (nations/kings), near/far fulfillment, tabernacle/palace imagery.
+
+**Summary:** In this episode, James Jordan analyzes Genesis 35, where God reiterates the promises to Jacob after he returns from Aram, renames him Israel, and declares that nations and kings will come from him. Jacob responds by erecting a pillar, pouring out a libation, and anointing it with oil, reinterpreting Bethel as the “House of God” and signaling a shift from a purely personal blessing to a nascent national/royal order. Jordan contrasts the two divine names—El Shaddai as the promise-giver and Yahweh as the promise-keeper—showing how the promise unfolds from Abraham to Isaac to Jacob, and then toward Moses, with the addition of kingly imagery that foreshadows a palace and temple where Yahweh’s sovereignty is visibly manifested. The passage moves toward a vision of a nation formed under God, with Benjamin’s near-future birth foreshadowing kingly leadership and the later centrality of Judah and David, while the altar-pillar dynamic anticipates the tabernacle and the king’s throne. The discussion situates these shifts within Genesis’s broader pattern of repentance and covenant faithfulness, arguing that the triple promise (land, seed, name) now acquires geopolitical and liturgical significance as Israel’s destiny moves from clan fidelity to national identity under the true King. Rachel’s impending death at Benjamin’s birth is flagged as symbolically significant for Israel’s future, setting the stage for the unfolding biblical drama of kingship, law, and temple worship.

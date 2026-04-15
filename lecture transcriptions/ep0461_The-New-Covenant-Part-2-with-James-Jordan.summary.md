@@ -1,0 +1,15 @@
+---
+source: ep0461_The-New-Covenant-Part-2-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** James Jordan on the New Covenant’s priestly phase, its universal expansion to the nations (the oikumenè), and the historical progression from remnant to Gentile mission.
+
+**Thesis:** The New Covenant unfolds in stages, beginning with a priestly phase that witnesses to all nations and expands the kingdom beyond Israel into the oikumenè, then moves into the kingly phase with Jesus; the gospels and early church history are best understood as this unfolding, including the fall and restoration of the covenant community. This framework explains the Incarnation, the role of the temple and priesthood, the witness to Gentiles, and the cosmic scope of salvation from exile to restoration.
+
+**Key Themes:** New Covenant, priestly phase, oikumenè (worldwide church), Gentile God-fearers, four winds of heaven, Elijah/Hazael anointing, Zadokite priesthood, Day of Atonement, abomination of desolation, worship as warfare, land and holy city, Jerusalem as bride city, universal witness, eschatological resurrection, incipient oikumenè mission.
+
+**Scripture:** Jeremiah 31; Ezekiel 36:26; Daniel 7, Daniel 8, Daniel 11; Zechariah 2:6; Zechariah 6; 1 Kings 19; Esther; Nehemiah; Numbers 7; Luke (oikoumene context); Acts (Paul’s mission to Gentiles); 1 Corinthians 15; Revelation; Hebrews (Pentecost context).
+
+**Concepts:** New Covenant (priestly phase vs. kingly phase), oikumenè/oikumen, four winds of heaven, Gentile God-fearers, remnant covenant, Zadokite priesthood, Day of Atonement, abomination of desolation, anointing (Elijah→Hazael), worship as warfare, land/holy city, Yahweh of hosts, temple as house of prayer for all nations, national restoration and diaspora, transformation of the heart (Ezekiel 36), double death/resurrection imagery.
+
+**Summary:** Jordan argues that the New Covenant begins with a priestly phase whose job is to bless the nations and extend Israel’s witness beyond its borders, with Gentile believers and God-fearers central to this expansion. This expansion is framed by biblical patterns: Elijah’s anointing of Gentile kings (e.g., Hazael), the rise of the oikumenè, and a gradual shift from a geographically bounded temple system to a universal witness (the four winds of heaven disseminating covenant life). The later phases are fulfilled in Jesus, who embodies the priestly work within this extended covenant context and prepares for the kingly phase, with the destruction and renewal of Israel giving way to a transformed, worldwide people of God. The talk weaves together Jeremiah 31, Ezekiel 36, Daniel’s visions, Zechariah’s imagery, and contemporary New Testament thought to show that worship, priesthood, and witness are central to the New Covenant’s meaning, not merely personal salvation but global occupation of the world by God’s kingdom.

@@ -1,0 +1,15 @@
+---
+source: Worship-as-Warfare.md
+type: book
+---
+**Topic:** Worship as covenant renewal and holy war in James B. Jordan’s biblical typology framework
+
+**Thesis:** Sacramental worship is covenant renewal that enacts liturgical warfare; as the royal priesthood seated with Christ in the heavenlies, the Church wields psalms, singing, and the Eucharist to persuade God to change the world, rather than merely performing a religious ritual.
+
+**Key Themes:** covenant renewal, liturgical warfare, priesthood of all believers, psalms as weapons, temple/tabernacle imagery, heavenlies and enthronement, seating for the Supper, use of musical instruments in worship, critique of modern worship trends, boundary/arena of worship, biblical typology of Israel/Church, church authority (keys of the Kingdom)
+
+**Scripture:** Hebrews 10:11-12; Hebrews 7 (Melchizedek and priesthood); Hebrews 1:3; Ephesians 5:18-20; Luke 18:1-8; Revelation 6:9-10; Revelation 8:3; Revelation 4-5; Psalm 94; Genesis 10; Leviticus 16:29; Numbers 6:9; Judges 5:2; 2 Kings 1:8; Esther 5:5-8; Esther 7:1-10; Psalm 149; Psalm 123:1-3; Zechariah 14:16-21; Acts (worship with instruments); Matthew 14:17-19; Matthew 26:20; Luke 9:14-15; John 6:10
+
+**Concepts:** covenant renewal, liturgical warfare (holy war), priesthood of all believers, Melchizedek, High Priest imagery, temple/tabernacle boundary, heavenlies, enthronement, warbow / rainbow army, psalms as weapons, imprecatory psalms, use of instruments in worship, high language vs. contemporary worship, boundary/dislocation from secular culture, “seated” meal ( Eucharist ) and the New Covenant, the Church’s keys of the Kingdom, Esther as model petition, boundary-ritual ecology (wilderness/tabernacle/Temple)
+
+**Summary:** Jordan presents worship as covenant renewal that reorients the entire people of God toward their royal mission, framed as liturgical warfare. He argues that psalms—especially when sung with instruments—are weapons in the Holy War, with the Church acting as the world’s priesthood to intercede and to seek divine justice, grounded in the New Covenant where all believers are united with Christ as enthroned kings and priests. Central to his vision is the posture and practice of worship: the Supper must be received seated, as a symbol of our heavenly authority and participation in Christ’s rule, rather than as a standing, purely ritual act; this seeding reflects Hebrews’ teaching that Christ’s sacrifice replaces the old Levitical standing of priests. The boundary-discipline of worship—distinct ritual space, high language, chant, and a warlike musical culture—distinguishes biblical worship from modern “bluejeans” forms and is presented as essential for effectively changing the world, since only liturgical worship that appeals to God can cause real transformation. In Jordan’s broader covenant-typological framework, these practices echo the temple/Tabernacle pattern, the king-priest theme of Melchizedek, and the cosmic drama of Revelation, where worship and judgment are tightly bound and where the Church’s worship is the instrument by which God’s kingdom advances.

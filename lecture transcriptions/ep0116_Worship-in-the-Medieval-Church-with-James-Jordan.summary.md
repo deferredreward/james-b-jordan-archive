@@ -1,0 +1,15 @@
+---
+source: ep0116_Worship-in-the-Medieval-Church-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Worship in the medieval Western Church: Latin liturgy, Eucharistic theology, and shifts in worship practice
+
+**Thesis:** James Jordan argues that after Constantine the Western church developed a highly dramatic, Latin, and uniform form of worship shaped by mystery-religion influences, refocusing worship from covenant renewal to spectacular ritual; this diminished congregational participation and clarity about baptism and the Lord’s Supper, a trajectory the Reformation sought to correct by returning to simple baptism, biblical Eucharistic understanding, and active, participatory worship.
+
+**Key Themes:** early church worship, Constantine and liturgical shift, Latin uniformity, Lord's Supper theology (receptionist vs consecrationist), baptism practice and simplicity, monastic/preaching orders, mysteriological piety, congregational participation, confession-centric worship, outer court of the church, reformational shift toward preaching
+
+**Scripture:** Luke 22:19; 1 Corinthians 11:23-26; 1 Corinthians 10:16-17; Matthew 28:19
+
+**Concepts:** receptionism (receptionist) vs. consecrationism; mysteriological piety; hocus pocus; outer court of the church; liturgical uniformity; dramaturgic worship; congregational participation; sacramental fear and left-over concerns; Easter baptism and vigil practices; canon law vs. liturgical law; preaching-centered Reformation
+
+**Summary:** The episode surveys worship in the medieval Western Church, tracing how Constantine’s era seeded a shift toward a highly dramatic, Latin-laden liturgy that aimed for uniformity across the church. Jordan argues this era fostered mysteriological piety, elevating ritual spectacle and confessional focus (often at the expense of covenant renewal and active participation), including fears about the Eucharist and the removal of laity from the cup and of children from communion. He contrasts the receptionist understanding of the Lord’s Supper (receiving Christ in the act of eating) with various consecrationist theories that overemphasized the elements themselves, leading to procedural and symbolic excesses such as wafer bread and ritual “hocus pocus.” He notes that Latin worship diminished congregational participation, while Eastern practice preserved vernacular participation, and that the medieval church’s emphasis on uniform liturgy and confession shaped the era until the Reformation, which redirected worship toward preaching, doctrinal clarity, and, in Jordan’s view, a return to biblically grounded sacraments and active worship. The Reformation, arising from preaching orders in the Middle Ages, reoriented worship from passive observation toward action and trust in justification by faith, a shift Jordan views as essential to correcting the medieval trajectory.

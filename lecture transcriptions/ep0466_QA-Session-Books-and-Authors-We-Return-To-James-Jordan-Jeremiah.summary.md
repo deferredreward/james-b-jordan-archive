@@ -1,0 +1,15 @@
+---
+source: ep0466_QA-Session-Books-and-Authors-We-Return-To-James-Jordan-Jeremiah.txt
+type: lecture
+---
+**Topic:** Discussion of James B. Jordan's influence, theology, and related questions (canon, time, deification) in a Theopolis Q&A
+
+**Thesis:** The conversation argues that Jordan's work provides a durable, shape-shifting influence on Christian thought—especially through his emphasis on time, sacramental imagination, and biblical reading—while also defending a robust, Christ-centered view of the closed canon and urging thoughtful engagement with Scripture rather than mere proof-texting.
+
+**Key Themes:** James Jordan's influence, time and liturgy, sacramental theology (bread to wine), canon closure, deification/theosis and glorification, Scripture as actor in redemptive history, seed/morphic-resonance ideas, leavening of church thought, Theopolis as conduit for Jordan's work, hermeneutics and imaginative reading
+
+**Scripture:** 2 Peter 1:3-4; Jeremiah 31:22 (and context in 31:21-22); John 12:24; John 1:14; 2 Corinthians 3-4; 1 John 3:2; Revelation 22:18-19; 1 Corinthians 13:10
+
+**Concepts:** priest-king-prophet paradigm, bread to wine, microchron(s)/microchronos, liturgical time, canon formation as punctuated clusters, theosis/deification and glorification, Word of God taking flesh, epistles of Christ, morphic resonance, reading Scripture imaginatively
+
+**Summary:** The episode centers on James Jordan's influence and how his ideas—especially his time-focused, sacramental reading of Scripture—shape Theopolis’ approach to theology and cultural renewal. The speakers emphasize Jordan’s book From Bread to Wine and its integrated view of sacramental theology, crisis moments in life, and the priest-king-prophet paradigm, arguing that his attention to time reshapes liturgy, biblical interpretation, and Christian discipleship. They suggest Jordan’s ideas will continue to germinate and influence broader Christian thought, even if not always visible or formally credited, comparing his lingering impact to a seed that germinates over time and across contexts. The discussion then turns to canon and the question of closure, arguing that the New Testament revelation, culminating in Christ, establishes a final cluster of authoritative writings rather than leaving room for a subsequent macro-revelation, with Scripture’s progression from external word to incarnate Word and its witness supporting the idea of a closed canon. They address deification (theosis) as glorification and moral renewal through knowledge of God—avoiding a pantheistic absorption—while recognizing its continued place in Catholic, Orthodox, and even Protestant thought. The conversation closes with personal reading habits and translations, noting preferred Bible versions (e.g., NKJV, ESV) and a slate of rereadings from Augustine, de Lubac, Milbank, Shakespeare, and contemporary scholars, illustrating a broad appetite for conversation partners in Scripture and theology.

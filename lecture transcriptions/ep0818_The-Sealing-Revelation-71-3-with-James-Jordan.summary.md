@@ -1,0 +1,15 @@
+---
+source: ep0818_The-Sealing-Revelation-71-3-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Sealing of the elect in Revelation 7 and the saints’ prayer-empowered rule over history
+
+**Thesis:** Revelation 7 shows the sealing of the 144,000 as a prerequisite for completing the judgment, with the saints’ prayers functioning as an incense army that governs the timing and extent of destruction; the sealed represent the new covenant, while the old book’s unsealing parallels the sealing of living epistles.
+
+**Key Themes:** sealing, four winds of the land, prayer as power, incense army, old covenant vs new covenant, Passover imagery, holy to Yahweh, tribal enumeration, Dan and the ten lost tribes, millennial kingship, angels as sealer, Israel/Gentiles/angelic hosts, restraint and judgment
+
+**Scripture:** Revelation 6:9-11; Revelation 7:2-3; Revelation 7:4-8; Revelation 8:3-7; Ezekiel 9:4; Exodus 28:36; Luke 2:36; Judges 17-18; 2 Chronicles 30:6; Zechariah 2:6; 2 Thessalonians 2; Revelation 10; Revelation 14:6; Revelation 18:1
+
+**Concepts:** four winds (saints as the army), four corners of the land (altar/earth imagery), sealing of the bondservants, holy to Yahweh (forehead marking), living epistles vs external old covenant book, Passover symbolism, high priestly mark, the “incense” of prayers, the millennial rule of the saints, the restrainer (2 Thessalonians 2), Dan as Judas (tribal symbolism), the myth of the Ten Lost Tribes, Israel/Gentiles/angelic powers as the three enemies to be dealt with
+
+**Summary:** The lecture explains that at the sixth seal the final judgment of the old creation is held in abeyance until the elect are sealed and the firstfruits gathered. The four winds of the land, representing the army of the saints, are restrained by four angels so that the prayers of the saints can be offered and later unleashed to bring about judgment, beginning with the land (Israel), the sea (the Gentiles), and the trees (the celestial powers). The sealing of the saints occurs as the newly formed "book" of the living (the living epistles) is sealed, linking to Old Testament imagery of the high priest’s holy mark and Passover protection, and drawing on Ezekiel’s sealing of the faithful before Jerusalem’s destruction. The speaker argues that the 12 tribes in Revelation symbolize a counted, not literal, array, with Dan excluded as a sign of apostasy; he also repels the notion of Ten Lost Tribes, showing how history and scripture tie the tribes to a restored Israel. Throughout, James B. Jordan frames Revelation as presenting the saints’ prayers as the practical mechanism by which history is bent toward God’s purposes, with Christ acting as the “other angel” whose ascension, gospel proclamation, and judgment pattern the sealing and the eventual judgment of Jerusalem. The result is a vision in which the church rules the world not by coercion but through petition and worship, awaiting God’s timely response to the elect’s number being completed.

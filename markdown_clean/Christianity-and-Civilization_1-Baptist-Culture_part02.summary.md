@@ -1,0 +1,16 @@
+---
+source: Christianity-and-Civilization_1-Baptist-Culture.md
+type: book_chunk
+part: Part 2 of 6
+---
+**Topic:** Biblical law as the foundation for Christian social action, versus humanistic "human rights" rhetoric and pragmatic compromise.
+
+**Thesis:** The Christian social movement must abandon unbiblical concepts like "human rights" and "neutrality," rejecting pragmatic compromise in favor of theonomic appeals grounded exclusively in God's law and Word, since all facts, history, and reasoning presuppose either Christian or humanistic ultimacy.
+
+**Key Themes:** Theonomy, the non-neutrality of facts, rejection of "human rights" language, the covenant-breaking nature of unregenerate man, Reformed apologetics, two-fold social strategy (reductio ad absurdum followed by Christian grounds), the authority of biblical law for social reconstruction, exposure of humanistic presuppositions
+
+**Scripture:** Romans 5:12, 3:23, 6:21-23, 13:8-10, 1:18-25, 1:28, 2:15, 8:7, 10:14-17; Deuteronomy 4:40, 28:2, 9:4-5; Micah 4:4; Proverbs 26:4-5, 31:5-9; Isaiah 5:23, 55:10-11, 46:10; Psalm 19:1-4, 119:46; John 3:3, 8:43, 14:17; 1 Corinthians 2:13-14, 12:3; Ephesians 2:5; Hebrews 4:12; Judges 21:25; James 2:20; 1 Kings 19:10; Exodus 21:23
+
+**Concepts:** Theonomy, "human rights" (critiqued as unbiblical), covenant-breaker, social action deism, the myth of neutrality, practical compromise, presuppositional apologetics, Reformed methodology, atomic energy of Reformed methodology, the non-neutrality of facts, humanistic ultimacy vs. Christian ultimacy, point of contact, the image of God, theonomic reconstruction, judicial laws (abiding validity), two-fold apologetic strategy
+
+**Summary:** Jordan critiques the "Religious Right's" embrace of unbiblical "human rights" language as a humanistic substitution that removes God as Law-Giver and grants the State unlimited power to define rights. He argues that true blessings—security, peace, safety—are not man's "right" but God's conditional gift for obedience to biblical law. Drawing on Van Til's presuppositional apologetics, Jordan exposes four myths: (1) that "human rights" language is legitimate (it is not—only duty to obey God's law); (2) that one can appeal to "neutral" history, science, logic, or public consensus (all are non-neutral, presupposing either Christian or humanistic ultimacy); (3) that facts and reasoning are neutral rather than revelatory of God (Psalm 19, Romans 1); (4) that pragmatic compromise—appealing to humanistic grounds rather than Scripture—is necessary for political effectiveness. Jordan proposes instead a two-fold social apologetic: first, reduce humanism to absurdity on its own grounds (following Proverbs 26:5); second, present the Christian case from biblical grounds alone (Proverbs 26:4), calling legislators to implement specific Old Testament law. The unregenerate mind suppresses truth about its covenant-breaking status and God's ultimacy; Christian social action must explode this presuppositional stronghold rather than accommodating it, relying on the Spirit's power rather than rhetorical compromise.

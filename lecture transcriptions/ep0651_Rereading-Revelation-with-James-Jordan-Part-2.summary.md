@@ -1,0 +1,15 @@
+---
+source: ep0651_Rereading-Revelation-with-James-Jordan-Part-2.txt
+type: lecture
+---
+**Topic:** James Jordan’s ritual-historical interpretation of Revelation and its connection to Genesis, Israel’s sacrificial calendar, and the life of the church
+
+**Thesis:** Revelation should be read as a ritual-chronology in which micro-chronic rites reproduce macro-chronic history (and ultimately proto-chronic patterns from Genesis 1), with bread and wine, temple imagery, and sacrificial cycles tying together creation, Israel’s liturgy, and the church’s life and mission.
+
+**Key Themes:** ritual time sequences, proto/micro/macro-chronology, Genesis 1 as pattern, temple as heaven’s microcosm, Israelite sacrificial calendar, Passover to Day of Atonement to Gentile inclusion, bread and wine symbolism, Lord’s Supper as memory and renewal, priest-king imagery, patriarchal history, church history and Revelation, Gentile inclusion and the olive tree, millennial/eschatological themes
+
+**Scripture:** Genesis 1; Genesis 22; Genesis 27; Genesis 37; Genesis 49; Exodus; Leviticus 1; Leviticus 16; Leviticus 23; Numbers 20/19; Psalms/Prophets (general reference to Zechariah/Ezekiel); Melchizedek (Genesis 14) and Hebrews 7; Matthew 23; Matthew 24; Mark 11; John 12; Acts 9; Acts 11–12; Romans 11; Revelation
+
+**Concepts:** proto-chronic, micro-chronic, macro-chronic; archetype, macrocosm, microcosm; sanctuary/temple as heaven-made small model; sevenfold Spirit; Sabbath; Passover lamb; Day of Atonement goats (Azazel); loaf/bread; wine; priest-king; Melchizedek; olive tree; grafting of Gentiles; Lord’s Supper as ritual memory; covenant history; apostolic age; millennial eschatology; Theopolis/Theopolitan (newsletter context)
+
+**Summary:** James Jordan argues that all rituals are miniaturized repetitions of larger time-sequences that mirror creation and history. He treats Genesis 1 as a proto-chronic pattern—space and time mirrored in the sanctuary and in the world—repeated throughout biblical history through sevenfold patterns and ritual cycles, especially as seen in Leviticus’ calendar (Passover, Firstfruits, Pentecost, Trumpets, Day of Atonement, Ingathering). The sacrifices reenact history to rejoin singers, farmers, and communities to the Spirit’s work, and he links Isaac/Israel’s sacrifices to the progression from Passover to the Day of Atonement, drawing parallels with the gospel going to the Gentiles. The life cycle of individuals—bread (formation), wine (rest and rule), and the final pouring out—maps onto Jesus’ life as priest-king and to the church’s corporate life, culminating in Revelation’s cosmic ritual that replays patriarchal history in a macro-, micro-, and proto-chronological frame. Ultimately, Revelation is read as a ritualized retelling of history—from creation through Israel’s calendar and the apostolic era to the kingdom—so that the church can align itself with the divine pattern and anticipate ultimate renewal.

@@ -1,0 +1,15 @@
+---
+source: ep0787_An-Overview-of-the-Structure-of-Revelation-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Structural analysis of the book of Revelation, focusing on its fourfold and fivefold rhythms and their connections to Ezekiel and Old Covenant worship.
+
+**Thesis:** James B. Jordan argues that Revelation is deliberately structured as a fourfold progression (seven letters, seven seals, seven trumpets, seven bowls) intertwined with a fivefold worship sequence, and that the seven churches function as anticipatory foreshadowings of the book’s full arc; the text is a midrash on Ezekiel in which Jesus is the greater Son of Man who fulfills Ezekiel’s imagery.
+
+**Key Themes:** Revelation structure, fourfold rhythm, sevenfold sections, fivefold worship sequence, anticipation by the seven churches, midrash on Ezekiel, Jesus as Son of Man, symbolic figures (Babylon, dragon, beast, harlot), Old Covenant feasts and temple imagery, interpretation vs. literal geography, worship and eschatology.
+
+**Scripture:** Revelation 1:14–16; Revelation 2–3 (seven letters); Revelation 4–5 (throne scene); Revelation 6 (seals); Revelation 7; Revelation 8–9 (trumpets); Revelation 11 (two witnesses); Revelation 12–14; Revelation 15–19 (bowls); Revelation 17–18 (Babylon); Revelation 19 (saints and return); Revelation 20–22 (New Jerusalem); Ezekiel (temple, city, four living creatures, 12 gates); Leviticus 23 (Feasts: Firstfruits/Pentecost, Trumpets, Tabernacles).
+
+**Concepts:** four living creatures (lion, ox, man, eagle); fourfold rhythm; sevenfold rhythm; midrash on Ezekiel; Nicolaitans and Balaamites (synagogue of Satan/Judaizers imagery); hidden manna and white stone; open door (Philadelphia); morning star; swarms (cosmic imagery); structure of temple/tabernacle symbolism; Old Covenant feasts (Pentecost, Firstfruits, Tabernacles) and their fulfillment in Revelation.
+
+**Summary:** Jordan illuminates Revelation as a deliberately crafted, dual-rhythm structure: a fourfold framework (the four major sections shaped by sevenfold patterns) and a fivefold worship progression that culminates in the Lord’s Supper and mission. He insists the seven churches are not isolated historical curiosities but foreshadow the book’s entire arc and are tied to the book’s broader symbols (Babylon, dragon, beast, harlot) and to Ezekiel’s temple imagery, with Jesus cast as the greater Ezekiel—“Son of Man.” The lecture treats Revelation as a midrash on Ezekiel, linking Old Covenant feasts (Firstfruits, Pentecost, Tabernacles) and temple patterns to Revelation’s scenes of worship, judgment, and the New Jerusalem. He also offers a layered mapping between the churches and the book’s sections, noting how the descriptions of Jesus in Rev 1 echo and organize the book’s seven-fold structure, and stressing that the result is a covenant-renewing drama that ends in the rest and rule of God’s kingdom.

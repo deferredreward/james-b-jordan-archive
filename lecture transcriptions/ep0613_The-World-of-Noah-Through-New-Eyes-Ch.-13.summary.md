@@ -1,0 +1,15 @@
+---
+source: ep0613_The-World-of-Noah-Through-New-Eyes-Ch.-13.txt
+type: lecture
+---
+**Topic:** The world of Noah in James Jordan’s Through New Eyes: the ark as a three-story, sanctuary-like microcosm and seed of a new creation within the movement of biblical history
+
+**Thesis:** In chapter 13, Jordan treats Noah’s world as a structured, three-story cosmos instantiated by the ark, illustrating how beginnings and endings mark successive covenant orders, and showing how Noah prefigures Eden, inaugurates a new humanity as a new Adam, and points forward to the tabernacle/temple and ultimately to Christ and the New Covenant.
+
+**Key Themes:** world models, symbolism, three-story universe, ark as sanctuary-like microcosm, covenant discontinuities, eschatology (endings and new beginnings), measured spaces and times, holy people, New Adam, exodus/wilderness pattern, Eden-Ararat symmetry, tabernacle/temple prefiguration, macrocosm/microcosm, mosaic portrait of Jesus
+
+**Scripture:** Genesis 1-9 (esp. Genesis 8:13; Genesis 9), Genesis 10, Genesis 8:13, Exodus 40, Numbers (census themes), Matthew 28:1, Acts 20:7, 1 Corinthians 16:2, Luke 24:1, John 20:19, John 20:26, Revelation 7:4, Revelation 14:1-5, Revelation 21:16, 1 Corinthians 15:45, Romans 5:12-21, Ezekiel 40-48 (temple), Genesis 8:4 (Ararat)
+
+**Concepts:** Through New Eyes methodology, movement of history, furniture of the world, three-story cosmos, ark as microcosm and sanctuary, Eden-Ararat symmetry, new Adam, seed of a new world, measured spaces (cubits), holy space/time/people, tabernacle prefigured, end-times/eschatology (endings and recreations), covenant discontinuities, exodus/wilderness motif, mosaic portrait of Jesus (Irenaeus reference)
+
+**Summary:** James Jordan’s chapter on Noah presents the ark as a crafted microcosm that mirrors the three-story structure of the cosmos and serves as a sanctuary-like space inaugurating a new creation. Noah’s world is read as the first in a sequence of covenant orders that move from glory to glory, yet always involve beginnings and endings, judgments, and renewed life, with notable discontinuities between covenants. The ark’s architecture, dimensions, and even its movement through waters are read in tandem with the tabernacle and temple pattern found later in Exodus and Ezekiel, foreshadowing the sanctuary-centered economy of the New Covenant. Noah is treated as a new Adam—not a mere repetition of creation but an elevated, seed-form of humanity who receives a commission and faces a new fall, foreshadowing the Christ-like culmination of all covenants. Throughout, the discussion emphasizes eschatology as a pattern of endings and new beginnings, and it highlights how time, space, and people are measured in sanctified ways that culminate in the New Jerusalem and the renewed world in Christ.

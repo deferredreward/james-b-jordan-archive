@@ -1,0 +1,15 @@
+---
+source: ep0553_Psalm-134-with-James-Jordan-Psalms-of-Ascent-Series.txt
+type: lecture
+---
+**Topic:** Psalm 134 and the priestly blessing in the Psalms of Ascent, with New Covenant implications for prayer and worship
+
+**Thesis:** Psalm 134 presents a drama of blessing from Zion through the standing, night-time service of the priests, which Jordan interprets as illustrating the priesthood of all believers in Christ and the ongoing pattern of morning and evening worship; he further traces this pattern through biblical and early church practice as a discipline for believers today.
+
+**Key Themes:** evening sacrifice, priesthood and blessing, Zion/the throne of God, prayer posture (standing, lifting hands), public vs. private worship, daily hours of prayer, monastic and Reformation developments, Melchizedekian priesthood, church as continuation of temple worship
+
+**Scripture:** Psalm 134; Psalm 132; Psalm 133; 1 Chronicles 9:33; Psalm 92:2; Numbers 6:24-26; 1 Timothy 2:8; Daniel 6:10; Psalm 119:147-148; Psalm 119:164; Psalm 119:62; Acts 3:1; Acts 10:1-9, 27-30; Ruth 2:4; Revelation 8:3-4 (incense); Daniel 6:10
+
+**Concepts:** evening sacrifice, Aaronic benediction, Zion as throne of God, the temple/tabernacle imagery, Levites and priests, Melchizedek, high priest, priesthood of all believers, full bucket difficulty, hours of prayer (matins, lauds, prime, terce, sext, none, vespers, compline), morning/evening prayer pattern, public worship vs. worship by proxy, Benedict’s rule and monastic office, “two or three are gathered” theory
+
+**Summary:** Jordan interprets Psalm 134 as a responsive psalm spoken by pilgrims arriving for the evening sacrifice, with the priests in the temple blessing them and the people blessing the Lord in return, highlighting the Levites’ role and the Aaronic benediction. He then connects this to a broader biblical pattern: God’s throne is Zion, and blessing flows from the heavenly throne through the temple to the people; with Christ’s mediation, believers are now all part of a royal priesthood, able to approach the throne directly. The talk then traces the historical and biblical development of set hours of prayer—Daniel, Psalm 119, Acts 3 and 10, and early church practice—leading to the medieval/Reformation and modern discussions of morning and evening (and other fixed hours) as a disciplined, teaching, public-private worship pattern. He argues for practical adoption of morning and evening prayer in contemporary life, stressing that worship patterns are for our good and that all believers, not just clergy, participate in the ongoing sacrifices of prayer and praise. The discussion closes with reflection on the value and limits of “worship by proxy” and notes the ongoing relevance of these patterns for spiritual formation, catechesis, and church life today.

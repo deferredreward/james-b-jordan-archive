@@ -1,0 +1,15 @@
+---
+source: ep0100_Death-and-Sacrifice-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** The relationship between Old Testament sacrifices (Leviticus) and the New Covenant Lord’s Supper: parallels, differences, and the logic of nearness to God.
+
+**Thesis:** James B. Jordan argues that Levitical sacrifices and the Lord’s Supper share a common memorial structure and ritual logic, but the old sacrifices could not remove sin and functioned as memorials reminding God to act; with Christ’s finished sacrifice in the New Covenant, the Lord’s Supper becomes the fulfilled memorial that prescribes a proper, congregational participation and signifies the end of animal sacrifice.
+
+**Key Themes:** Leviticus sacrifices, Lord's Supper as memorial, flesh and blood symbolism, uncleanness and purification, Old Covenant vs New Covenant, nearness to God, propitiation vs placation, korban/memorial, congregational principle, tabernacle as shrine of the law, substitutionary death, death as judgment.
+
+**Scripture:** Hebrews 10:4; Hebrews 10:11; Hebrews 10:17-18; Psalm 40:6; Leviticus 1; Leviticus 11-15; Leviticus 12; Leviticus 13; Leviticus 15; Romans 7:7-25; Genesis 3; Genesis 9:3; Exodus 19-24; Exodus 25-40; Hebrews 10:19-22.
+
+**Concepts:** korban (sacrifice), memorial offerings, Eucharistic sacrifice, intincture, congregational/table fellowship, nearness of God, uncleanness (ritual death/impurity), flesh vs. blood, substitutionary death, propitiation vs placation, Old Covenant vs New Covenant, tabernacle as shrine of the law, “death body” / the flesh, the law drawing near and sin revival.
+
+**Summary:** Jordan begins by detailing the Levitical pattern—flesh divided, blood treated separately, and the Lord’s Supper laid out as bread first, then wine, with no intinction or mixed meals—and argues for a congregational, glorified meal. He then contrasts the Old Covenant sacrifices with the Lord’s Supper, asserting that the former could not remove sin and functioned as memorials that reminded God to act; the blood and flesh of sacrifices pointed to a future propitiation. Using Hebrews 10 and Psalm 40, he suggests the sacrifices did not truly placate God but symbolically indicated forgiveness to come, while the law’s nearness (Sinai/tabernacle) intensifies the flesh’s manifestation and the related judgments in Leviticus’ laws of uncleanness. He connects Romans 7’s flesh struggle with Leviticus’ focus on the flesh’s proximity to the law, arguing that the tabernacle and the law served as a “shrine” for near-judgment when flesh is manifested. Finally, with Christ’s finished work, animal sacrifices end; believers now draw near through the flesh of Christ, and the Lord’s Supper memorializes the completed death, not a repeating sacrifice, while retaining the same ritual logic in symbol and meaning.

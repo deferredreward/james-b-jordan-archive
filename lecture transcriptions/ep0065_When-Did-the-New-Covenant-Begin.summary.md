@@ -1,0 +1,15 @@
+---
+source: ep0065_When-Did-the-New-Covenant-Begin.txt
+type: lecture
+---
+**Topic:** When the New Covenant began: a remnant/restoration view of biblical history
+
+**Thesis:** The New Covenant begins after the exile, first in a priestly form during the Restoration, moves to a kingly form at the Ascension, and finally culminates in a climactic prophetic-rule, with Israel as a microcosm of world history and the latter days beginning with the Restoration.
+
+**Key Themes:** remnant covenant, restoration covenant, former days vs latter days, priestly/kingly/prophetic progression, exile and return, prophetic initiators, abomination of desolation, Spirit outpouring, typology of Israel and the nations, Jesus as king and priest, eschatological culmination
+
+**Scripture:** Jeremiah 31; Zechariah 3–4; Ezekiel 36–37; Ezekiel 40; Isaiah 2; Jeremiah 30; Jeremiah 49; Esther; Daniel; Genesis 1–3; 1 Samuel; 2 Kings; Deuteronomy (nation vs. tribes/nations); Luke/John (John the Baptist as prophetic initiator); Ezra/Nehemiah (restoration context)
+
+**Concepts:** remnant covenant, restoration covenant, New Covenant, former days vs latter days, priestly/kingly/prophetic phases, abomination of desolation, desolating sacrilege, Zadokites, high priest vs. true priest, sun/sons (sonship in covenant), oikoumene/nations, typology (Israel as world microcosm), Spirit outpouring (Zechariah 3–4), hidden vs visible temple, Mount of Yahweh, Great Commission parallel
+
+**Summary:** James Jordan argues that the New Covenant begins after the exile, first in a priestly phase within the Restoration, then in a kingly phase at the Ascension, and finally in a climactic prophetic form as the Spirit is poured out. He presents biblical history as three successive epochs—priestly (food/household obedience), kingly (public governance and restraint), and prophetic (creative speech shaping the future)—repeating across covenants: Sinai (priestly), the dynasty (kingly), and the remnant/prophetic renewal (remnant covenant). The restoration is the proper starting point for the latter days, with Israel serving as a microcosm of world history and the nations progressively drawn under blessing through prophetic outreach, culminating in the universal rule of the Son. Key texts cited include Jeremiah 31, Zechariah 3–4, Ezekiel 36–37, Isaiah 2, and passages on the abomination of desolation (Daniel; Ezekiel 8–11), among others, to illustrate how the New Covenant emerges through successive renewals and how the world-wide mission expands from a remnant to all nations. Notable claims include the insistence that abominations of desolation are primarily priestly sins, that the Restoration Covenant inaugurates the New Covenant in a disguised, prophetic-kingly form, and that Israel’s history serves as a template for world history, with final judgment and universal governance fulfilled in the end.

@@ -1,0 +1,15 @@
+---
+source: ep0501_Biblical-Worldview-Review-and-Summary-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Review of basic Christian worldview foundations: education, providence, and the knowing–submitting framework as it applies to worship and culture
+
+**Thesis:** James Jordan argues that a biblical worldview begins with priestly submission to God's covenant government, which preconditions true knowledge and good works; education must integrate information, ritual, and discipline, and a proper understanding of miracle and providence should be grounded in covenant patterns rather than natural law, with prophecy guiding culture rather than serving as a mere preface to faith. He critiques Protestant and Catholic missteps and sets up a framework where worship, education, and culture are governed by faith-driven submission.
+
+**Key Themes:** Christian worldview, education, ritual/liturgy, worship, miracle and providence, knowing and doing, submission/faith, priestly and kingly offices, covenant government, prophecy, church and state, regulative principle, altar call, negative Sabbatarianism, Protestant/Catholic critique, culture, art
+
+**Scripture:** Genesis 2:15-17; Genesis 8:22; Genesis 9; Exodus 19-24; 1 Kings 10:25; 1 Kings 4:29-34; Proverbs; Psalm 89; Psalm 88
+
+**Concepts:** hieratic (priestly) vs. basilic (kingly) tasks; knowing and doing; submission/faith; covenant government; prophecy; liturgy and catechesis; regulative principle; altar call; negative Sabbatarianism; Christian science; miracle vs. providence; chiastic literary structure; pattern maintenance after the Flood
+
+**Summary:** The talk reviews core elements of a basic Christian worldview, emphasizing three modes of education (information transfer, ritual repetition, and rewards/punishments) and arguing that all three are essential in church and state alike. Jordan then develops a biblical anthropology centered on the two primary tasks given to humanity—cultivate (kingly) and keep (priestly)—with knowledge (naming, understanding) and doing (cultivating) bound to, and ultimately grounded in, submission to God's covenant government. He argues that true faith is inseparable from right knowledge and good works, and that priestly submission is the precondition for both knowing and doing; thus, salvation comes by faith, not by works, but the faith that saves is never alone. The discussion critiques both Roman Catholic and Protestant distortions—Catholicism making prophecy merit-based through works, and Protestantism making knowledge or doing the precondition for grace—while calling for a restored balance where worship, teaching, and works flow from faith. He also links these patterns to culture and worship, warning against altar-call-driven ritualism and negative attitudes toward liturgy, and sets the stage for broader discussion of how biblical principles shape culture, art, and society.

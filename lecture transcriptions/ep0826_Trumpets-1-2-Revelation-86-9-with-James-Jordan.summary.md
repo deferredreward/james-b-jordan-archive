@@ -1,0 +1,15 @@
+---
+source: ep0826_Trumpets-1-2-Revelation-86-9-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Exegesis of Revelation 8 (the trumpets) as the gospel’s content and its role in the transition from the old creation to the new creation
+
+**Thesis:** The seven trumpets in Revelation 8 function as the gospel content proclaimed by the church, with the first six trumpets describing the ongoing, two-edged work of the Spirit—bringing both life and judgment—as history moves from the old creation (culminating in AD 70) toward a renewed creation in Christ; Jesus intercedes, the prayers of the saints are united with the Spirit, and the sealed elect endure while the ungodly face judgment.
+
+**Key Themes:** gospel as content, trumpets as two-edged prophecy, Spirit-fire presence, old creation vs new creation, Pentecost imagery, Israel (land) vs Gentile world (sea), martyrdom and blood as invocation of vengeance, sealing of the elect, intercession of Christ, typology of Egypt/Sodom, firmament and altars
+
+**Scripture:** Revelation 8:1-5; Revelation 7:3; Exodus 9 (plagues); Psalm 18 (hail and fire imagery); Genesis 1 (creation week; last three days as blessing); Daniel 2; Ezekiel (altar as Mount Par-el); Hebrews (veil of flesh as firmament); Acts 27 (ship as Gentile culture allegory); Revelation 10 (great city as Sodom and Egypt); Revelation 9:4
+
+**Concepts:** seals and trumpets; old creation vs new creation; Pentecost/Spirit coming; fire as God’s presence; hail as judgment/presence; altar of incense and prayers of the saints; firmament as boundary between God and creation; two-edged gospel (life to life vs death to death); sealing of the elect; blood of martyrs calling for vengeance; Israel (land) vs Gentile (sea); mounting/city imagery (Sodom and Egypt)
+
+**Summary:** The preacher reads Revelation 8 as centering on the trumpets, which convey the gospel content that has been withheld until the seals are opened. The first six trumpets depict the Spirit’s presence and the two-edged effects of the gospel—bringing empowerment and blessing to some, while bringing judgment to others—as it unfolds from AD 30–70 and beyond, with the old creation being reinterpreted and reconstituted in Christ. Fire from the altar and the incense of the saints symbolize the Spirit’s operation and Christ’s intercession, as Jesus takes the prayers of the saints and adds his own, sending them up with divine power that manifests as thunder, lightning, and earthquake—images tied to Pentecost and Mount Sinai. The judgment includes the blood of martyrs, representing the vindication of the church and the avenging of wrongful persecution, while the sealed elect are protected as the new creation emerges from the old. The imagery of land (Israel) and sea (Gentile world) shows the spread of the gospel to Jew and Gentile alike, with the old order collapsing into a transformed creation governed by Christ.

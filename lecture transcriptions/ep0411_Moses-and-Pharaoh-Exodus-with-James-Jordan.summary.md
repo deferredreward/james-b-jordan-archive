@@ -1,0 +1,15 @@
+---
+source: ep0411_Moses-and-Pharaoh-Exodus-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Moses' call and early encounters with Pharaoh in Exodus (chapters 2–7) as analyzed by James Jordan
+
+**Thesis:** Exodus frames deliverance primarily as worship under God’s covenant, not political liberation; God verifies Moses’ mission with signs and the name I Am / the Lord, empowers Moses with Aaron as his prophet, and engages Pharaoh in a legal-theological contest over who truly owns and frees Israel for worship.
+
+**Key Themes:** call of Moses, burning bush, holy ground, covenant name (I Am / the Lord), worship vs political deliverance, signs and miracles, covenant faithfulness, blood/circumcision and blood atonement, avenger of blood, Passover foreshadowing, Moses and Aaron as God and prophet, hardening of Pharaoh's heart, lawful basis for deliverance, plunder as gift, power of God vs Egyptian magicians
+
+**Scripture:** Exodus 2:11–15; Hebrews 11:24–26; Acts 7:22–25; Exodus 3:1–12; Exodus 3:14–15; Exodus 3:18; Exodus 4:1–9; Exodus 4:10–17; Exodus 4:24–26; Exodus 5:1–9; Exodus 6:1–13; Exodus 6:6–8; Exodus 7:8–13; Exodus 7:10–12; Exodus 7:14–25; Deuteronomy 15:13; Numbers 17; Genesis 32:29
+
+**Concepts:** burning bush, holy ground, I Am Who I Am, the Lord (memorial name), covenant faithfulness, I will be with you, I will deliver/redeem, tabernacle of worship vs political rule, the avenger of blood, blood atonement, circumcision as sacrifice, Passover imagery, blood on doorposts, substitute blood, staff as self/leader, signs and wonders (staff-turned-serpent, leprous hand, Nile to blood), Aaron as prophet, Moses as God to Pharaoh, hardening of Pharaoh’s heart
+
+**Summary:** James Jordan traces Moses’ call at the burning bush and the ensuing signs, emphasizing that the Exodus mission centers on worship under God’s covenant rather than political independence. God reveals His name—I Am and the Lord—and promises His presence, while Moses, aided by Aaron, is prepared to confront Pharaoh with a legal-theological case: Israel’s mistreatment under bondage violates God’s covenant and warrants release so they may worship. The signs (staff, leprous hand, Nile water) authenticate the call, and the dynamic with Pharaoh—who claims dominion over the Israelites—frames the deliverance as God’s assertion of rightful ownership and worship. A key thread is the covenantal basis for liberation, including circumcision/blood-atonement motifs and the foreshadowing of Passover, which together reveal that the Lord keeps His promises even as He defeats Egypt’s gods. The episode culminates in Moses and Aaron presenting God as deliverer and lawgiver, set to bring Israel out to worship at Sinai, with the burning questions of leadership, faith, and divine sovereignty moving toward the plagues.

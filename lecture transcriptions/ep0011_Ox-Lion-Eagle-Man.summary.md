@@ -1,0 +1,15 @@
+---
+source: ep0011_Ox-Lion-Eagle-Man.txt
+type: lecture
+---
+**Topic:** James Jordan's framework for reading the Bible as four super-testaments organized by priestly, kingly, and prophetic offices
+
+**Thesis:** The Bible is coherently arranged into four testaments that map onto distinct offices (priest, king, prophet) and developmental stages (learner-doer-teacher; child-adult-elder), so understanding this structure reveals how worship, governance, and mission unfold across biblical history and into the New Testament.
+
+**Key Themes:** four testaments, priestly/kingly/prophetic offices, oil as glory, blood rituals, learner-doer-teacher pattern, child-adult-elder progression, worship as central, crossing boundaries (Luke-Acts), gospel-typology mapping (Matthew/Mark/Luke/John), cherubim faces symbolism, Psalms as war/king songs, Holy Spirit as key, New Age and Incarnation in John
+
+**Scripture:** Leviticus 8; Leviticus 4; 1 Samuel 16:13-14; 1 Kings 3:16-28; 2 Kings 5:2-14; 2 Chronicles 36:22-23; Ezra 1; Luke 1:1-4; Acts 1:1-2; John 1:1-14; Mark (gospel rhythm of "immediately")
+
+**Concepts:** four testaments, ear-hand-foot symbolism, oil is glory (liquid light), blood before oil, anointing as transformation (healing to martyrdom), learner-doer-teacher pattern, child-adult-elder, priest/king/prophet, cross-boundary Spirit-work, cherubim faces (eagle, man, ox, lion), gospel-typology mapping (Matthew-priestly, Mark-action, Luke-travel/spirit, John-incarnation), the “New Age” emphasis in John
+
+**Summary:** The lecture argues that the Bible is not a random anthology but a structured sequence of four super-testaments, each corresponding to a distinct biblical office—priest ( Genesis–Joshua), king (the Davidic/warrior tradition and Psalms), and prophet (Kings–Chronicles–Ezra–Nehemiah) with Luke–Acts signaling the mission to the Gentiles—culminating in the New Testament with John’s explicit revelation of the incarnation. Jordan ties these sections to concrete patterns: priests hear and enact with blood and oil, kings wield dominion and bear the cost of leadership, and prophets travel beyond borders to expand God’s people; this is reinforced by the triadic developmental pattern of learner-doer-teacher and child-adult-elder. He illustrates with scriptural cases—Leviticus’ ordination and the priestly ritual (blood then oil), Solomon’s wisdom test (1 Kings 3:16–28), and the Saul–David dynamic (1 Samuel 16:13–14)—to show how the offices function in practice. He also argues that Psalms function as kingly war songs, that Chronicles preserves worship-centered history, and that Luke–Acts extend the story through the Spirit’s crossing of boundaries, while John presents the full, incarnate God in the “new age.” The result is a unified, strategic reading of Scripture, emphasizing worship, mission, and the Spirit-as-key to understanding the Bible’s overarching plan.

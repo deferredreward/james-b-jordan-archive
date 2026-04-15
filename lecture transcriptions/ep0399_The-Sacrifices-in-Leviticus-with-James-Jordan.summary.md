@@ -1,0 +1,15 @@
+---
+source: ep0399_The-Sacrifices-in-Leviticus-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Overview of Leviticus sacrifice systems and their meaning within the tabernacle
+
+**Thesis:** James Jordan argues that Leviticus 1–7 presents a progression of sacrifices—whole burnt, cereal, and peace offerings—before and after the tabernacle, culminating in two new rites (purification and reparation) that regulate God's house and restore worship; together they model how humans are reconciled to God, incorporated into His people, and held accountable within the covenant structure.
+
+**Key Themes:** Leviticus sacrifices, tabernacle worship, substitutionary atonement, purification and reparation, altar symbolism, covenant structure, priestly administration, symbolic transfer of sin, divine transcendence and human fealty
+
+**Scripture:** Leviticus 1 (whole burnt offering), Leviticus 2 (cereal offering), Leviticus 3 (peace offering), Leviticus 4 (purification offering), Leviticus 5 (reparation offering); Leviticus 6; Leviticus 9; Genesis 8:20–21; Exodus 33; Numbers 6; Revelation 3:16; Ephesians 5:2
+
+**Concepts:** whole burnt offering (substitution/food for God), soothing aroma, food offering, incorporation into the body of Christ, purification offering (cleansing the tabernacle), reparation offering (debt restitution to God), hierarchical ritual structure, symbolic defilement of altars (altar and holy place), covenant creation structure, transcendence/eminence/administration, tabernacle as symbol of the people, ceremonial impurity and purification, altar blood ritual
+
+**Summary:** The lecture surveys the initial Levitical offerings prior to full tabernacle regulation—the burnt, cereal, and peace offerings—explaining how each one progressively brings the worshiper into fellowship with God: the burnt offering as a substitute that makes the worshiper acceptable to God; the cereal offering as tribute once the substitute is accepted; and the peace offering as a fellowship meal with God and the priests. With the tabernacle’s establishment, two new sacrifices—the purification offering to cleanse the tabernacle (and thus the nation) and the reparation offering to repay sins against God—are added, with a hierarchical pattern showing greater defilement when sin stems from priestly or collective leadership versus ordinary individuals. Jordan emphasizes how these rites symbolize the transfer of sin to the sacrifice, the cleansing of divine space, and the restoration of covenant community, while also foreshadowing Christ’s work and the church’s inclusion through substitution, worship, and communion. He frames the five sacrifices within a covenantal, five-fold model (transcendence, hierarchy, stipulations, evaluation, succession) and previews the priestly administration as the next phase in God’s kingdom.

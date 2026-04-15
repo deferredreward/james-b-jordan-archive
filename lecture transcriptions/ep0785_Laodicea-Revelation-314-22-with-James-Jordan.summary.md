@@ -1,0 +1,15 @@
+---
+source: ep0785_Laodicea-Revelation-314-22-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Laodicea in Revelation 3 and its link to creation week, old covenant history, and Revelation’s eschatology
+
+**Thesis:** James B. Jordan argues that Laodicea represents a lukewarm, Restoration-era church that unwittingly embodies the abomination of desolation through corrupt priestly leadership, illustrating how the seven letters map onto the covenants and foretaste the broader drama of the new creation in Christ; true faith requires repentance and participation in Christ’s meals, clothing, and sight-giving grace.
+
+**Key Themes:** Laodicea, covenants, creation week, old covenant history, abomination of desolation, Zadokite priesthood, Maccabees, Day of Atonement, repentance, eye salve, white garments, gold refined by fire, communion, new creation, eighth church, book with seven seals, millennium
+
+**Scripture:** Revelation 3:14-22; Genesis 1-3; Genesis 8:22; Leviticus 18:24-28; Daniel 8-11; Matthew 24; Revelation 19; Revelation 21-22; 1 Maccabees; Leviticus 16 (Day of Atonement)
+
+**Concepts:** hot vs cold (covenantal functioning), covenant, creation order transformed in Christ, land/new land, vomit out of my mouth (expulsion from creation), eye salve (right perception), white garments (righteousness in Christ), gold refined by fire (wisdom/true wealth), knowledge of good and evil (authority/power/wisdom), Zadokite priesthood, abomination of desolation, Maccabees/Hasmoneans, Day of Atonement, eighth church (Babylon/Jerusalem), book with seven seals, the marriage supper of the Lamb, millennium
+
+**Summary:** Jordan reads the Laodicean letter as the culmination of a pattern linking the seven churches to the week of creation and to the arc of the old covenant, culminating in the abomination era under corrupt leadership after the restoration. Laodicea’s lukewarmness reflects a people who think themselves rich but are truly wretched, naked, and blind, needing three gifts from Christ: refined gold (true wisdom/power in God), white garments (righteousness in Christ), and eye salve (correct sight). He links these to Genesis themes (the garden, nakedness, shame) and to Leviticus’ warning that the land will vomit out defilers, arguing that in the New Covenant the “land” is now Christ and his church, and to be out of covenant is to be vomited from the creation. The historical digression on Antiochus Epiphanes and the Hasmoneans explains the Laodicean era as the long abomination of desolation after the restoration, when the temple and priesthood were corrupted and the Day of Atonement could not be properly offered, foreshadowing the need for Jesus as the true High Priest. The lecture closes by situating the seven letters as a blueprint for Revelation, with Laodicea foreshadowing the eschatological wedding feast and throne succession, and foreshadowing the larger eighth-letter motif—the book with seven seals opened by Jesus, the true pastor of the eighth church.

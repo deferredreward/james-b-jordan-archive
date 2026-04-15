@@ -1,0 +1,15 @@
+---
+source: ep0013_The-Spirituality-of-Wine-with-Gisela-Kreglinger.txt
+type: lecture
+---
+**Topic:** Advent lectionary readings and a conversation on the spirituality of wine with Gisela Kreiklinger
+
+**Thesis:** The lectionary readings for the second Sunday of Advent emphasize the Spirit-filled judgment and the gathering of Jews and Gentiles into one people through the Messiah, while Kreiklinger’s book argues that wine, as a crafted part of creation, opens a holistic, communal, and contemplative path to worship, culture, and technology that honors place, craft, and restraint.
+
+**Key Themes:** Advent; lectionary readings; John the Baptist; Spirit and fire; judgment; threshing floor; temple imagery; Gentiles; second exodus; Isaiah 11; Romans 15; unity of Jew and Gentile; Branch / Netzer; Jesus as root of Jesse; spirituality of wine; creation; craft; table fellowship; festivity; intoxication versus drunkenness; holy intoxication; community; technology; senses; slow food
+
+**Scripture:** Isaiah 11:1-10; Romans 15:4-13; Matthew 3:1-12; Psalm 72:1-7; Psalm 105:4-8
+
+**Concepts:** parousia (the coming/arrival of the Lord); threshing floor; winnowing fork; Spirit and fire; second exodus; new exodus; Gentile inclusion; root of Jesse; branch (Netzer / Nazarene); holy intoxication; midwife/shepherd metaphor for vintners; techne (craft/technology); creation as community; ecclesial table; senses (smell/taste) in worship; discernment in technology
+
+**Summary:** The episode opens with the Advent lectionary discussion, highlighting John the Baptist’s wilderness ministry and the eschatological judgment tied to the Spirit and fire, with imagery of threshing floors and trees to signal judgment on the temple and the call to prepare for the coming Messiah who will gather Israel and the nations. The conversation connects these texts to Isaiah’s broader context (the stump of Jesse, the branch, and the preview of a Gentile-inclusive kingdom) and to Romans’ insistence on accepting one another across Jew-Gentile lines, all pointing to the universal reach of the gospel in the first coming. In the second half, Gisela Kreiklinger discusses The Spirituality of Wine, arguing that wine reveals God in creation and calls for attentive, craft-bearing stewardship of the land, community, and technology, with a careful theology of intoxication (holy intoxication) that favors communal joy over solitary immersion or excess. She ties wine to creation, abundance, and eschatological hope (the wedding feast, abundance of vines), and she uses winemaking as a lens on craft, culture, senses, and the responsible use of technology. The dialogue emphasizes that Christianity should reclaim the table, communal celebration, and the embodied practices of tasting and hospitality as integral to faith, while advocating discernment in technology and a balanced view of alcohol within community.

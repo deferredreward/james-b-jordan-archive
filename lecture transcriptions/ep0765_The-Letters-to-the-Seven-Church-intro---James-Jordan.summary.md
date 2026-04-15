@@ -1,0 +1,15 @@
+---
+source: ep0765_The-Letters-to-the-Seven-Church-intro---James-Jordan.txt
+type: lecture
+---
+**Topic:** Revelation 2–3 as a Passover-style survey of the seven churches with Genesis/Exodus echoes in a 3+4 structural pattern
+
+**Thesis:** James B. Jordan argues that Revelation 2–3 function as a Passover-oriented diagnostic of the churches, calling for removal of leaven (old ways), trust in the blood of the Lamb, and perseverance to receive distinct rewards, all organized around a Genesis-informed 3+4 rhythm that frames history from creation through the Old Covenant toward Christ’s kingdom.
+
+**Key Themes:** Passover, unleavened bread, blood of the Lamb, removal of leaven, doors/overcoming, seven churches, 3+4 structure, Genesis 1 parallels, Leviticus 23 feasts, Old Covenant recapitulation, Davidic monarchy, Jezebel, open door, white garments, morning star, temple/pillar imagery
+
+**Scripture:** Revelation 2–3; Revelation 1; Revelation 12:11; Hebrews 10:4; Exodus 12:15; Leviticus 23:3, 4–8; Genesis 1 (days 1–7; 3rd day bread/grain; 4th day sun/moon/stars); Genesis 1:22, 28; Genesis 2:3; Zechariah 3:5–9; Ezra 4; Nehemiah 4; Daniel 11; Revelation 22:16
+
+**Concepts:** Passover symbolism (blood on the door, leaven removal), overcoming as perseverance in faith, “kingdom leaven” vs old leaven, door/Passover imagery, 3+4 vs 4+3 rhythm, 4 living creatures (symbolic foundation), morning star (Revelation 22:16), open door and the key of David, pillar in the temple, white garments, creation-recreation typology, recapitulation of Old Testament history
+
+**Summary:** The talk frames Revelation 2–3 as the second part of Revelation, reading the seven letters as a structured Passover event where Christ examines the churches, calling them to purge leaven and rely on the blood of the Lamb to be passed over. Jordan links each church to specific Genesis/Exodus imagery and Old Testament motifs (Ephesus with Eden/fall, Smyrna with death/resurrection, Pergamum with Balaam and wilderness motifs, Thyatira with Davidic monarchy, Sardis with Joshua/garments, Philadelphia with the return from exile and the open door, Laodicea with lukewarmness and the Lord’s Supper), arguing that the sequence surveys biblical history from creation through the Old Covenant to Christ. He emphasizes a 3+4 rhythmic pattern (threefold God, fourfold creation) that shapes Revelation’s seven-part structure, contrasting it with the book’s overall four-plus-three progression in other sections like the seals and trumpets. The sermon also notes the liturgical progression—confession (2–3), then trumpets/lecterns (sermon) and chalices (sacrament)—as part of the Passover framework, and stresses that overcoming is tied to the blood of the Lamb (Revelation 12:11) and to specific rewards associated with each church. Overall, the passage is read as a historically recapitulative survey of the old covenant in light of the coming kingdom, inviting the church to repentance and perseverance in Christ.

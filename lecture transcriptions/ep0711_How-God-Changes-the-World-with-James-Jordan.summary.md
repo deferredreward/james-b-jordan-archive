@@ -1,0 +1,15 @@
+---
+source: ep0711_How-God-Changes-the-World-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** How God changes us and the world through separation and reunification, and death and resurrection, across creation, covenants, and sacrifice
+
+**Thesis:** God acts in history by first tearing things apart and reassembling them into higher, more glorious relationships, a pattern seen from Genesis through the biblical covenants and sacrificial system, culminating in the resurrection in Christ. This pattern—separation, death, and renewed union—repeats in creation, human life, national covenants, and the sacrificial rites, shaping both God’s work in the world and our formation in faith.
+
+**Key Themes:** separation and reunification, death and resurrection, creation’s progression from day to day, liturgical dialogue, covenant formation and the new covenant, Jew-Gentile unity in Christ, sacrificial ritual and propitiation, land and life as divine scaffolding, death sleep and deep darkness, glory from even­ing to morning
+
+**Scripture:** Genesis 1; Genesis 2:7; Genesis 15; Genesis 17; Romans 9–11; Leviticus (sacrificial system); Ezekiel 37; Ruth; Daniel; Deuteronomy
+
+**Concepts:** glorification, death and resurrection, death sleep (radam), evening and morning, tearing apart and putting back together, liturgical dialogue, covenant and new covenant, propitiation, Jew–Gentile unity, sacrificial ritual, land as image of people, ascent from glory to greater glory, Trinity-related speculation
+
+**Summary:** James Jordan argues that the Bible presents God’s activity as a pattern of separating things and placing them into new, more glorious relationships, followed by cycles of death and resurrection that elevate what exists. He begins with Genesis 1, showing creation advancing from light to land to life as each stage becomes “lighter” and more glorious through new relational orders, and he notes humans are made from earth, with Eve created to be a liturgical partner who is later reunified with Adam. This pattern repeats throughout history: covenants involve dying to old arrangements and rising to new ones (e.g., Abraham’s cutting of animals in Genesis 15, the death of Moses to inaugurate Deuteronomy, Elijah’s new covenant implications), and the sacrificial system in Leviticus enacts tearing apart, burning, and reunification as a symbol of repentance and restoration to the land. He further connects these motifs to the grand arc of Scripture—Jew and Gentile unity in Christ, the dry bones of Ezekiel, and the repeated emphasis on death and resurrection in Ruth, Daniel, and other narratives—arguing that God’s method of transformation is always from death to higher life. Ultimately, this pattern undergirds not only biblical theology but personal faith, as believers move through darkness toward morning and expect resurrection as the final consummation of God’s renewing work.

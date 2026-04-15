@@ -1,0 +1,15 @@
+---
+source: ep0387_Partying-with-Solomon-Eat-Drink-and-be-Merry-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** Ecclesiastes and the gift of eating, drinking, and being merry in a fallen world (“partying with Solomon”)
+
+**Thesis:** In a world that often feels meaningless under the sun, Ecclesiastes teaches that there is nothing better than eating, drinking, and enjoying one’s labor as a gift from God when grounded in faith and worship; true rest and merriment arise not from human planning but from reliance on God, and this worshipful enjoyment is to be shaped by Scripture (especially the Psalms) rather than mere secular gratification.
+
+**Key Themes:** Ecclesiastes vs. Proverbs, under the sun, vanity/meaninglessness, eat/drink/be merry, rest as divine gifts, faith over works, two wisdom-lit horizons, suffering and unpredictability, eternity in the heart, dark night of the soul, labor and its futility, the role of worship (Psalms) in merriment, Deuteronomy 14:26 (tithes to make merry), wine/strong drink, Sabbath/rest
+
+**Scripture:** Ecclesiastes 1:3-11; 1:14-18; 2:18-24; 3:12-13; 5:18-20; 8:14-17; 9:7-8; Luke 12:16-21; Psalm 88; Psalm 19; Ecclesiastes’ under the sun concept; Deuteronomy 14:26
+
+**Concepts:** under the sun; vanity/meaninglessness; eat/drink/be merry; rest as a gift; two books of wisdom (Proverbs and Ecclesiastes) and their balance; eternity in the heart; dark night of the soul; suffering and birthing wisdom; faith amid unpredictability; Psalms as worship and form of merriment; covenants and the new covenant horizon; wine/strong drink as biblical imagery; Sabbath as divine gift
+
+**Summary:** Jim Jordan interprets Ecclesiastes as presenting two truths: life under the sun often appears meaningless and cannot be fully mastered by human wisdom or planning, yet God sovereignly gives the daily gifts of food, drink, and enjoyment as a proper response to that reality. He contrasts Proverbs’ promise of predictable prosperity with Ecclesiastes’ sobering claim that much of life cannot be figured out, urging trust in God even amid suffering and perplexity. In this framework, “eat, drink, and be merry” is not reckless indulgence but a faithful acknowledgment of God’s provision and a form of worship—especially when tied to the practice of rest and to the Psalms, which shape genuine merriment and prayer. He argues that true meaning arrives not from controlling the future or accumulating fortune, but from worshipful enjoyment within the covenant framework (as illustrated by Deuteronomy 14:26 and the biblical pattern of wine, feasting, and rejoicing), all of which culminates in the Psalms as the language of the people who suffer and praise. The talk closes with a pastoral emphasis: in the midst of life’s pain and unpredictability, God’s gift to us includes meaningful rest and the opportunity to sing God’s words back to Him, thereby making our merriment a spoken worship rather than mere pleasure.

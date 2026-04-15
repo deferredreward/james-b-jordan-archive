@@ -1,0 +1,15 @@
+---
+source: ep0465_The-New-Covenant-and-Acts-with-James-B.-Jordan.txt
+type: lecture
+---
+**Topic:** A structured exploration of Acts and Paul within James B. Jordan’s New Covenant framework, focusing on covenant progression from land-centered Israel to a global church (the oikumené).
+
+**Thesis:** Acts presents two intertwined trajectories—the twelve apostles’ land-centered ministry and Paul’s mission to the oikumene—arguing that the New Covenant unfolds in stages from Israel’s land paradigm toward universal witness, with Luke-Acts drawing deliberate parallels to reveal this progression and the ultimate transference of center from Jerusalem to Antioch and beyond.
+
+**Key Themes:** Luke-Acts parallels, land to oikumené; covenant progression (Adam, Noah, patriarchs, Sinai, kingdom, remnant, restoration, eighth); bi- vs mono-covenantalism; Nazarite/holy war symbolism; olive tree, Mount of Olives, Holy of Holies imagery; death and resurrection as covenantal pattern; prophetic time and end-times context; the shift from Jerusalem to Antioch; Israel’s old covenant believers as harvest; regeneration/new creation; the conquest motif (Jericho) paralleled in Acts.
+
+**Scripture:** Genesis 1; Numbers 6; 1 Kings 17–19; 2 Kings 2; Joshua 1–6; Luke 1–4; Luke 3; Luke 4; Acts 1–2; Acts 7; Acts 12; Acts 13–28; Habakkuk 2:4; Zechariah 4; Revelation 20; John 4; John 21.
+
+**Concepts:** New Covenant; covenants (bi- vs mono-covenantalism); oikoumene (world/worldwide inhabited land); land vs city motif; remnant and restoration; Nazarite vow; holy war; olive tree / Mount of Olives / olive wood imagery; regeneration / new creation; Martyrdom as governance (overcoming); prophetic time and end-times orientation; conquest motifs (Joshua/Jericho) and parallel church history.
+
+**Summary:** James B. Jordan argues that Acts comprises two concurrent narratives: the twelve apostles carrying the gospel to the land and Paul pushing the gospel into the oikumené. He reads Luke-Acts as a crafted parallel to Luke’s gospel, illustrating a transition from Jesus’ ministry in Judea to the church’s global mission, with key turning points such as Judas’s replacement by Matthias, Peter’s movement from Jerusalem to Antioch, and the shift from land-centered fulfillment to universal expansion. Central to his view is covenantal progression—from Adam through an eight-covenant framework—showing that the New Covenant universalizes Israel’s vocation and moves from “land” to “city” as the central motif, culminating in the end-times prophetic pattern of death and resurrection. He emphasizes symbolic strands (Nazarite vows, olive imagery, Mount of Olives) to link Jesus’ and Paul’s ministries to the temple inauguration and the Holy Spirit’s expanding witness. The discussion culminates in a reading of Acts as the bridge to the oikumene, with Jerusalem as initial center and Antioch as the launching pad for Gentile churches, shaping how the church perceives witness, endurance, and the prophetic timeline toward AD 70 and beyond.

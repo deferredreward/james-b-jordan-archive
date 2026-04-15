@@ -1,0 +1,17 @@
+---
+source: From-Creation-to-Solomon-Biblical-Chronology-2.md
+type: book
+---
+# From Creation to Solomon: Biblical Chronology
+
+**Topic:** Establishing a complete biblical chronology from Creation through Solomon's Temple using genealogical analysis and textual criticism.
+
+**Thesis:** The genealogies of Genesis 5 and 11, combined with careful analysis of judge periods and the 480-year formula in 1 Kings 6:1, provide a precise chronological framework from Creation (AM 0) through Solomon's Temple (AM 2993), requiring recognition that genealogical gaps do not imply chronological gaps, that multiple judges ruled simultaneously in different regions, and that textual variants (especially the second Cainan) are later scribal corruptions rather than original texts.
+
+**Key Themes:** Genealogical vs. chronological distinction, textual criticism and manuscript reliability, covenant theology as chronological framework, regional simultaneity of judges, typological chronological ordering, patristic interpretation recovery, primeval lifespan patterns, population growth mathematics, typological roles and spiritual regnal formulas
+
+**Scripture:** Genesis 5, 11, 12, 15; Exodus 6, 12:40-41; Numbers 1, 26:59; 1 Kings 6:1; 1 Samuel 13:1; Acts 7:4, 13:17-21; Judges 11:26; Luke 3:35-36; Galatians 3:17; 1 Chronicles 1:18, 6:3-14
+
+**Concepts:** Anno Mundi (AM), genealogy vs. chronology, foundational vs. derivational genealogies, reductionism, Law of First Mention, chronological breaks as covenant markers, second Cainan as scribal insertion, replacement of firstborn patterns, chiastic genealogical ordering, regional judge simultaneity, locative/dative case (Greek), spiritual adoption, regnal formulas (literal vs. spiritual), typological coordination
+
+**Summary:** Jordan systematically reconstructs a complete biblical chronology by dismantling twentieth-century evangelical skepticism toward Genesis 5 and 11 as intentional chronologies. He establishes that the consistent notation of fathers' ages at sons' births marks these genealogies as fundamentally chronological, distinguished from other biblical genealogical forms, and that genealogical gaps do not necessitate chronological ones. Working from Creation (AM 0) through the Exodus (AM 2513) to Solomon's Temple foundation (AM 2993), Jordan corrects textual corruptions—particularly the second Cainan, a scribal addition in later LXX manuscripts and Luke 3:36 unsupported by Hebrew texts or early Church Fathers—and resolves controversies surrounding chronological "breaks," which he identifies as theological covenant transition points. He demonstrates that the Egyptian sojourn lasted 215 years (not 430) through genealogical proof that Levi was Moses' grandfather, that the 430 years of Exodus 12:40 and Galatians 3:17 measure Abraham's covenant to Exodus, and that the 480-year span from Exodus to Solomon's Temple is recoverable by recognizing Acts 13:20's 450 years encompasses Isaac through Joshua (not the judges era) and that multiple judges ruled simultaneously in different geographic regions. Jordan's methodology privileges the Hebrew Masoretic text, applies rigorous exegetical principles aligned with patristic consensus, and demonstrates that Scripture's genealogies require no hermeneutical violence to yield chronological precision while simultaneously serving genealogical, theological, typological, and symbolic functions.

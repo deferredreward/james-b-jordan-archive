@@ -1,0 +1,15 @@
+---
+source: ep0619_The-World-of-the-Temple-Through-New-Eyes-Ch.-16.txt
+type: lecture
+---
+**Topic:** Chapter 16, The World of the Temple — the monarchy, temple worship, and Israel’s progression from Mosaic order to Davidic-Solomonic glory with expanded Gentile mission
+
+**Thesis:** The shift from the Mosaic tabernacle order to the Solomonic temple is a movement of greater glory, not a decline; it centralizes worship, expands Israel’s mission to the Gentiles, and introduces new literary and artistic forms (wisdom literature, liturgy, architecture) while crises mark transformative transitions rather than mere restorations.
+
+**Key Themes:** temple monarchy, covenantal orders, Gentile mission, tabernacle to temple transition, central sanctuary, glory vs. decline, wisdom literature, Edenic/creation-recreation imagery, crisis and transition, intergenerational continuity, humanization of worship, liturgy and music, architectural symbolism, Ark’s exile and revival
+
+**Scripture:** Genesis (creation/Eden imagery), Exodus (tabernacle/Temple progression), 1 Samuel 4–7 (Ark removal/exodus motif), 1 Kings 3 (Solomon’s wisdom), 1 Kings 8 (Temple dedication), 1 Kings 9–10 (Solomon’s fleet, Queen of Sheba), 2 Chronicles 6–7 (Solomon’s prayer/dedication), Deuteronomy 17 (kingship), Job, Proverbs, Ecclesiastes, Song of Songs, Psalms, Malachi (turning hearts to fathers/sons)
+
+**Concepts:** World of the Temple, Covenantal orders, Amphictyony (Amphicdione), glorification, crisis as transition, creation and recreation, Edenic imagery, central sanctuary, light to the Gentiles, wisdom literature, humanization of worship, royal symbolism, intergenerational continuity
+
+**Summary:** The episode centers on James Jordan’s chapter on The World of the Temple, arguing that the move from the Mosaic order to the Davidic-Solomonic temple represents an ascent in glory rather than a decline. The temple age intensifies worship, expands Israel’s mission to the Gentiles (through Solomon’s wisdom, ships, and royal symbolism), and introduces a richer literary world (the five wisdom books and Psalms) alongside more elaborate artistry in worship. Symbolically, the transition from tabernacle to temple echoes a new creation narrative—Edenic imagery revived at a higher stage, with human wisdom and design playing a larger role in divine hospitality toward the nations. The discussion also covers the death of the Mosaic order evidenced by the Ark’s removal and the crisis-driven transitions that reshape Israel’s political and religious life, including intergenerational continuity issues that reappear with Saul, David, Solomon, and Rehoboam. Overall, the monarchy and temple are portrayed as a forward-moving, crucible-like transformation toward greater glory and a broader, wiser embodiment of Israel’s vocation among the nations.

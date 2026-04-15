@@ -1,0 +1,15 @@
+---
+source: ep0519_The-Temptations-of-Christ-Part-6-with-James-Jordan.txt
+type: lecture
+---
+**Topic:** The temptations of Christ (as narrated in Luke and Matthew) and their implications for dominion, suffering, and the church's perceived weakness.
+
+**Thesis:** Jesus resists the three temptations by relying on Scripture and God’s plan, choosing submission over power; this demonstrates that true dominion comes through suffering and obedience, not through worldly displays, and the church should embrace weakness and perseverance as the path to God-glorifying victory.
+
+**Key Themes:** Temptation of Christ, Second Adam, investiture at age 30, probationary 40, fasting, wing of the temple, test vs. faith, submission vs. rebellion, Jubilee/Year of the Lord, domination through suffering, church weakness/limp, reconstructionist orthodoxy, cross and abandonment, Davidic exile parallels.
+
+**Scripture:** Luke 3:21-22; Luke 4:1-13; Luke 4:16-21; Matthew 4:1-11; Luke 22:40-44; Hebrews 12:4; Isaiah 61:1-2; Deuteronomy 6:13; Deuteronomy 8:3; Deuteronomy 6:16; Psalm 2; 2 Samuel 15:30; 2 Samuel 16:5-14; 2 Samuel 19:16-23; Genesis 3:6 (brief reference); Leviticus 25 (Jubilee background).
+
+**Concepts:** Second Adam; investiture; probationary 40; wing of the temple; four corners/cherubim imagery; under God’s wings; be not tempted to test God; man shall not live by bread alone; only God is God (submission to divine authority); Jubilee/land restoration; cross as abandonment; strength through weakness; war of the gods; Serpent Treader (publication reference); orthodoxy and dominion through suffering; limping church.
+
+**Summary:** James Jordan explains that Luke’s account presents Jesus as the second Adam who, fresh from baptism and a 40-day fast, endures three temptations that parallel Adam’s fall but are resolved through Scripture and fidelity to God’s plan. The stones-to-bread temptation shows the temptation to seize God-given good gifts unlawfully; the temple wing temptation presses Jesus to test God by visible display of power; and the temptation to seize the kingdoms of the world highlights the false promise of instant dominion. Jesus answers with “You shall worship the Lord your God and serve Him only,” underscoring that true dominion comes through submission and the cross, not through rebellion or spectacular displays. The talk then connects these temptations to the church’s own tensions—desiring power, visibility, and quick results—and argues that genuine strength comes after resisting temptation and walking in weakness, aligning with the Jubilee and the cross. Jordan closes by illustrating parallels with David’s exile to show that God sustains a wounded, limping people who nevertheless possess an uncrushed head in God, and that the path to dominion is through suffering, not through dramatic displays of power.
